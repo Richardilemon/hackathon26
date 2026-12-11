@@ -1,0 +1,3 @@
+# install the right torch first (see README section 4), then:
+ultralytics>=8.4.200
+huggingface_hub>=0.30

@@ -1,0 +1,15 @@
+# keys
+.env
+# hackathon-only imagery and everything cut from it
+data/oblique/
+data/*.gpkg
+work/
+*.tif
+*.tif.part
+# model weights
+*.pt
+*.safetensors
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
