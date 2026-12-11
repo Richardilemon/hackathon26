@@ -50,6 +50,10 @@ To view the result: `cd work/block1/demo && python -m http.server 8000`
 
 ## 4. SAM 3 window outlines (optional)
 
+**No NVIDIA GPU?** Open `sam3_colab.ipynb` in Google Colab (File → Upload notebook), switch to a T4 GPU and run the cells top to bottom. It installs everything, downloads SAM 3, runs a 20-wall test with pictures, then all walls, compares with Mistral and gives you `windows_sam_sam3.csv`.
+
+On your own machine:
+
 1. `pip install -r requirements-sam.txt`. Install the PyTorch build for your machine first. With an NVIDIA GPU: `pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126`. Without one: `pip install torch torchvision`.
 2. Log in at huggingface.co, accept the SAM License on the **facebook/sam3** page, and download the checkpoint as `sam3.pt`.
 3. Test on 20 walls, then look at the masks in `work/block1/walls/sam_sam3/`:

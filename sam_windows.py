@@ -92,11 +92,16 @@ def main():
     ap.add_argument("--upscale", type=float, default=3.0, help="enlarge walls before SAM (they are small)")
     ap.add_argument("--files", nargs="*", help="only these wall files (for a test)")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--sample", type=int, help="test on N random house-size walls (area > 12 m2, mostly visible)")
     a = ap.parse_args()
 
     rows = list(csv.DictReader(open(os.path.join(a.walls, "walls.csv"))))
     if a.files:
         rows = [r for r in rows if r["file"] in set(a.files)]
+    if a.sample:
+        import random
+        pool = [r for r in rows if float(r["area_m2"]) > 12 and float(r["visible_frac"]) > 0.6]
+        rows = random.Random(1).sample(pool, min(a.sample, len(pool)))
     rows = rows[: a.limit]
     prompts = {}
     if a.boxes_from:
@@ -106,9 +111,11 @@ def main():
         raise SystemExit("sam2 needs --boxes-from (it has no idea what a window is on its own)")
 
     if a.backend == "sam3":
+        import torch
         from ultralytics.models.sam import SAM3SemanticPredictor
         predictor = SAM3SemanticPredictor(overrides=dict(conf=a.conf, task="segment", mode="predict",
-                                                         model=a.weights or "sam3.pt", save=False, verbose=False))
+                                                         model=a.weights or "sam3.pt", save=False, verbose=False,
+                                                         half=torch.cuda.is_available()))
     else:
         from ultralytics import SAM
         model = SAM(a.weights or "sam2.1_b.pt")
