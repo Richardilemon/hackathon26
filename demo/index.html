@@ -32,12 +32,12 @@ button{font:inherit;color:inherit}
 </style>
 <header class="top">
   <div class="wrap">
-    <h1 id="headline">19 of 286 homes in this block let in 2.2 times the summer sun</h1>
-    <p><span id="story">They're the same 1973 terraced houses, with the same number of floors. The difference is which way their windows face and whether a tree stands in front. </span><span id="nums">These homes have 0.13 m² of sun-facing glass per m² of floor, against 0.06 m² for the rest. </span>Every building in this Leeuwarden block has a heat and energy passport built from the 2026 aerial photos, the AHN6 lidar scan and 3DBAG. Click a building to open it.</p>
+    <h1 id="headline">37 of 286 homes in this block let in about twice the summer sun</h1>
+    <p><span id="story">They're the same 1973 terraced houses, with the same number of floors. The difference is which way their windows face and whether a tree stands in front. </span><span id="nums">These homes have 0.09 m² of sun-facing glass per m² of floor, against 0.05 m² for the rest. </span>Every building in this Leeuwarden block has a heat and energy passport built from the 2026 aerial photos, the AHN6 lidar scan and 3DBAG. Click a building to open it.</p>
     <div class="figs" id="figs">
       <div><b>489</b>buildings</div>
       <div><b>1,339</b>walls read from the oblique photos</div>
-      <div><b>2,806</b>windows counted by Mistral</div>
+      <div><b>2,515</b>windows outlined by SAM 3</div>
       <div><b>9,004 m²</b>roof ready for solar</div>
       <div><b>129</b>flat roofs that could go green</div>
     </div>
@@ -48,7 +48,7 @@ button{font:inherit;color:inherit}
 .status{background:light-dark(#fff4ec,#2a1a12);border-bottom:1px solid var(--line);font-size:14px;padding:10px 0}
 .status b{color:var(--heat)}
 </style>
-<div class="status"><div class="wrap" id="status"><b>How sure are the windows?</b> Mistral Large 3, running on Nebul in the EU, counted the windows on every wall. Checked by eye on 10 walls, it was off by about one window per wall on average. Two different prompts agree within one window on half the walls. Glass share is the average of two estimates, which differ by about 15 percentage points on a typical wall. So a single wall can be wrong, but a row of houses is a fair picture. Window positions in the drawings are approximate.</div></div>
+<div class="status"><div class="wrap" id="status"><b>How sure are the windows?</b> SAM 3 outlined the windows on every wall, so the glass is measured from the outlines at 3 cm per pixel. Mistral Large 3, running on Nebul in the EU, counted them again as a second opinion. Checked by eye on 10 walls, SAM 3 was off by 0.75 windows per wall on average and Mistral by 0.85. On 57 walls Mistral saw three or more windows where SAM saw none. In 10 of those checked by eye, SAM was right every time: they were blank gables, walls behind bare trees, or a door. Walls where the two disagree by three or more windows are marked "check".</div></div>
 
 <style>
 .app{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;padding:22px 0 30px}
@@ -140,7 +140,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
     <ol class="steps">
       <li><b>3DBAG walls and roofs</b><p>Every outer wall and roof face of the block, as LoD2.2 3D models, fetched live from the 3DBAG API.</p></li>
       <li><b>Walls cut from oblique photos</b><p>The camera model puts each 3D wall on the 19 March 2026 oblique photos and keeps the clearest view. Each wall is straightened to 3 cm per pixel. Parts hidden by trees or houses are masked using the AHN6 surface.</p></li>
-      <li><b>Windows and glass per wall</b><p>Mistral Large 3 looks at every straightened wall twice. One prompt counts the windows and finds blank walls. A second one, with a metre ruler drawn on the wall, sizes the glass. A block of about 1,200 walls takes 8 minutes.</p><span class="eu">Mistral Large 3 on Nebul · EU</span></li>
+      <li><b>Windows and glass per wall</b><p>SAM 3 outlines every window on the straightened walls, so glass is measured in m². Mistral Large 3 counts them again, and walls where the two disagree get a flag. A block of about 1,400 walls takes minutes on one GPU.</p><span class="eu">SAM 3 + Mistral Large 3 on Nebul · EU</span></li>
       <li><b>Roof and shade from AHN6</b><p>The 2026 lidar points give roof planes, solar-ready area, flat roof for greening, obstacles, and trees in front of the sunny walls.</p></li>
       <li><b>Score and actions</b><p>Summer sun on the glass and the roof, per m² of floor, minus tree shade, gives a 0–100 score. Each passport then lists what would help most.</p></li>
     </ol>
@@ -163,7 +163,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 </style>
 <footer class="foot">
   <div class="wrap">
-    <p>Data: 3DBAG (TU Delft 3D geoinformation, CC BY 4.0) · AHN6 2026 point cloud · Beeldmateriaal Nederland 2026 orthophoto (RGB and CIR) · 2026 oblique photo pilot, used under the hackathon licence · street photos from Mapillary (CC BY-SA 4.0) · windows by Mistral Large 3 on Nebul. No oblique image pixels are on this page, only what was measured from them.</p>
+    <p>Data: 3DBAG (TU Delft 3D geoinformation, CC BY 4.0) · AHN6 2026 point cloud · Beeldmateriaal Nederland 2026 orthophoto (RGB and CIR) · 2026 oblique photo pilot, used under the hackathon licence · street photos from Mapillary (CC BY-SA 4.0) · windows outlined by Meta SAM 3 (SAM License) and checked by Mistral Large 3 on Nebul. No oblique image pixels are on this page, only what was measured from them.</p>
     <p>Incognito × BZK hackathon “AI in Vision”, Leeuwarden, 11–12 December 2026. Team Facade Intelligence.</p>
   </div>
 </footer>
@@ -267,7 +267,7 @@ function wallSVG(w, s) {
   const glass = sunny ? cssv("--heat") : cssv("--cool");
   const boxes = (w.bx || []).map(([x, y, bw, bh, k]) => `<rect x="${(x * W).toFixed(1)}" y="${(y * H).toFixed(1)}" width="${(bw * W).toFixed(1)}" height="${(bh * H).toFixed(1)}" ${k === "solid_door" || k === "garage_door" ? `fill="none" stroke="${cssv("--soft")}" stroke-width="1.5"` : `fill="${glass}"`} rx="1"/>`).join("");
   return `<figure><svg width="${W.toFixed(0)}" height="${H.toFixed(0)}" viewBox="0 0 ${W.toFixed(1)} ${H.toFixed(1)}" aria-hidden="true"><rect width="100%" height="100%" fill="${cssv("--plane")}" stroke="${cssv("--line")}"/>${boxes}</svg>
-    ${dirOf(w.f)} · ${w.g == null ? "blank or unclear" : w.n + " win · " + Math.round(w.g * 100) + "%"}</figure>`;
+    ${dirOf(w.f)} · ${w.g == null ? "blank or unclear" : w.n + " win · " + Math.round(w.g * 100) + "%"}${w.mc != null && Math.abs(w.mc - w.n) >= 3 ? `<br><span title="Mistral counted ${w.mc}">check: Mistral ${w.mc}</span>` : ""}</figure>`;
 }
 
 function open(b) {
@@ -287,7 +287,7 @@ function open(b) {
     <div class="facts"><div><b>${esc(b.yr ?? "–")}</b>built</div><div><b>${esc(b.fl ?? "–")}</b>floors</div><div><b>${fmt(b.hm, 1)} m</b>high</div><div><b>${fmt(b.fa)} m²</b>floor</div></div>
     <h3>Walls the photos see (${walls.length})</h3>
     ${walls.length ? `<div class="walls">${walls.map(w => wallSVG(w, s)).join("")}</div>
-      <p class="note">${seen == null ? "" : seen + "% of the outer wall area is seen. "}Windows on sun-facing walls are orange, others blue, doors as outlines. Walls are drawn to scale, window positions are approximate.</p>` : `<p class="note">None seen clearly enough.</p>`}
+      <p class="note">${seen == null ? "" : seen + "% of the outer wall area is seen. "}Windows on sun-facing walls are orange, others blue. Walls and windows are drawn to scale from SAM 3's outlines.</p>` : `<p class="note">None seen clearly enough.</p>`}
     <h3>Glass by direction</h3>
     <div class="dirs">${DIRS.map(d => `<div><span>${d}</span><span class="tr"><span style="width:${100 * dir[d][0] / maxG}%;background:${SUNNY.has(d) ? "var(--heat)" : "var(--cool)"}"></span></span><span>${dir[d][1] ? fmt(dir[d][0], 1) + " of " + fmt(dir[d][1]) + " m²" : "not seen"}</span></div>`).join("")}</div>
     <h3>Roof</h3>
@@ -312,11 +312,11 @@ function header(m) {
   const im = svg.querySelector("image"); im.setAttribute("width", MW); im.setAttribute("height", MH);
   $("#mapbox").style.aspectRatio = `${MW} / ${MH}`;
   const r = m.sun_glass_rest ? m.sun_glass_hot / m.sun_glass_rest : null;
-  const times = r == null ? "more" : (r >= 1.85 && r <= 2.15 ? "twice the" : fmt(r, 1) + " times the");
+  const times = r == null ? "more" : (r >= 1.85 && r <= 2.15 ? "about twice the" : fmt(r, 1) + " times the");
   $("#headline").textContent = `${fmt(m.n_hot)} of ${fmt(m.n_scored)} homes in this block let in ${times} summer sun`;
   if (m.sun_glass_hot != null) $("#nums").textContent = `These homes have ${fmt(m.sun_glass_hot, 2)} m² of sun-facing glass per m² of floor, against ${fmt(m.sun_glass_rest, 2)} m² for the rest. `;
   $("#figs").innerHTML = [[fmt(m.n_buildings), "buildings"], [fmt(m.n_walls), "walls read from the oblique photos"],
-    [fmt(m.n_windows), m.source === "mistral" ? "windows counted by Mistral" : "windows found (" + esc(m.source) + ")"],
+    [fmt(m.n_windows), m.source === "mistral" ? "windows counted by Mistral" : m.source === "sam_sam3" ? "windows outlined by SAM 3" : "windows found (" + esc(m.source) + ")"],
     [fmt(m.solar_m2) + " m²", "roof ready for solar"], [fmt(m.green_roofs), "flat roofs that could go green"]]
     .map(([v, l]) => `<div><b>${v}</b>${l}</div>`).join("");
 }

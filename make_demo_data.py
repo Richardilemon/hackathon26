@@ -32,7 +32,9 @@ for _, b in g.iterrows():
     walls = [dict(f=round(x.facing_deg), w=round(x.width_m, 1), h=round(x.height_m, 1), a=round(x.area_m2, 1),
                   g=None if pd.isna(x.glass_frac) else round(x.glass_frac, 2), n=int(x.n_windows),
                   bx=json.loads(x.boxes), cam=x.photo.split("_")[-2], ang=round(x.view_angle_deg), vis=round(x.visible_frac, 2),
-                  sh=round(x.tree_shade, 2)) for _, x in ww.iterrows()]
+                  sh=round(x.tree_shade, 2),
+                  mc=None if "n_windows_mistral" not in x or pd.isna(x.n_windows_mistral) else int(x.n_windows_mistral))
+             for _, x in ww.iterrows()]
     B.append(dict(id=b.id.split(".")[-1], p=polys, yr=num(b.year), fl=num(b.floors), hm=num(b.height_m), fa=num(b.floor_m2),
                   rt=b.roof_type, hs=num(b.heat_score), dr=json.loads(b.drivers), ac=json.loads(b.actions), ob_=int(b.outbuilding),
                   sol=num(b.solar_m2), fl_m2=num(b.flat_m2), gc=int(b.green_cand), uf=num(b.usable_flat_m2), ob=num(b.obstacles),
@@ -41,8 +43,10 @@ for _, b in g.iterrows():
 with open(f"{out_dir}/buildings.json", "w") as f:
     f.write("[\n" + ",\n".join(json.dumps(x, separators=(",", ":")) for x in B) + "\n]\n")
 ok = [x for x in B if x["hs"] is not None]
-hot = [x for x in ok if x["hs"] >= 50]
-rest = [x for x in ok if x["hs"] < 50]
+# "hot" = the top 10 % of scored homes (the score scale depends on the window source, a fixed cut-off does not)
+cut = float(np.percentile([x["hs"] for x in ok], 90)) if ok else 0
+hot = [x for x in ok if x["hs"] >= cut]
+rest = [x for x in ok if x["hs"] < cut]
 
 
 def med(xs):

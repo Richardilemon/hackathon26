@@ -71,7 +71,7 @@ On a GPU all walls take a few minutes. On a CPU, expect roughly 10–30 s per wa
 ## How sure are the numbers?
 - **Camera model:** 3DBAG roof edges land within 10–30 cm of the real edges, checked on all four camera heads. The F photos are stored rotated 180°; `oblique_camera.py` turns them back per photo.
 - **Roofs:** the AHN6 2026 slope and direction match 3DBAG (AHN5) to a median of 0.2° and 0.5°.
-- **Windows (Mistral Large 3):** off by about one window per wall in an eye check of 10 walls. The two prompts agree within one window on 54% of walls. Treat single walls with care; streets and blocks are reliable. A hand-labelled set of about 30 walls would give a real error rate.
+- **Windows: SAM 3 (main) and Mistral Large 3 (second opinion).** On 1,398 walls, SAM 3 outlines windows tightly and rarely invents any. On 57 house walls Mistral saw three or more windows where SAM saw none. In 10 of those checked by eye, SAM was right every time: blank gables, walls behind bare trees, a door. SAM does miss some small or dark windows. In an eye check of 10 walls, SAM was off by 0.75 windows per wall and Mistral by 0.85. The demo uses SAM's glass and count, and marks walls where the two disagree by three or more windows. A hand-labelled set of about 30 walls would give a real error rate.
 - **Hidden walls:** the photos were taken leaf-off (19 March 2026), so only buildings and ground count as blocking the view. Bare trees do not. Tree shade for the score comes from the full surface model.
 - **Sheds and garages** (under 40 m², or one floor under 60 m² and 4.5 m) get no score.
 
