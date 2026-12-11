@@ -90,6 +90,7 @@ def main():
     ap.add_argument("--conf", type=float, default=0.3)
     ap.add_argument("--res", type=float, default=0.03)
     ap.add_argument("--upscale", type=float, default=3.0, help="enlarge walls before SAM (they are small)")
+    ap.add_argument("--imgsz", type=int, default=1008, help="SAM 3 input size, a multiple of 14 (1008 = its native size)")
     ap.add_argument("--files", nargs="*", help="only these wall files (for a test)")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--sample", type=int, help="test on N random house-size walls (area > 12 m2, mostly visible)")
@@ -115,7 +116,7 @@ def main():
         from ultralytics.models.sam import SAM3SemanticPredictor
         predictor = SAM3SemanticPredictor(overrides=dict(conf=a.conf, task="segment", mode="predict",
                                                          model=a.weights or "sam3.pt", save=False, verbose=False,
-                                                         half=torch.cuda.is_available()))
+                                                         half=torch.cuda.is_available(), imgsz=a.imgsz))
     else:
         from ultralytics import SAM
         model = SAM(a.weights or "sam2.1_b.pt")
