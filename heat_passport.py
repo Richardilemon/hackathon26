@@ -90,6 +90,8 @@ def main():
     ap.add_argument("--roofs", required=True, help="roof_passport GeoPackage")
     ap.add_argument("--dsm", required=True)
     ap.add_argument("--mapillary", help="mapillary_points.geojson from mapillary_coverage.py")
+    ap.add_argument("--solar-roofs", help="enriched_3dbag.gpkg from the leeuwarden-solar-roofs pipeline: its net usable "
+                    "roof per building (after edge strips, obstacles, skylights and existing panels) replaces ours")
     ap.add_argument("--windows", help="window file to use, e.g. windows_sam_sam3.csv (default: windows_mistral.csv, else windows_baseline.csv)")
     ap.add_argument("--out", default="passport")
     a = ap.parse_args()
@@ -109,6 +111,9 @@ def main():
     walls["cx"], walls["cy"] = cx, cy
     sm = pickle.load(open(a.dsm, "rb"))
     roofs = gpd.read_file(a.roofs, layer="roof_passport")
+    ext = None
+    if a.solar_roofs:
+        ext = gpd.read_file(a.solar_roofs, layer="pand").drop(columns="geometry").set_index("identificatie")
     walls["tree_shade"] = tree_shade(walls, sm, roofs)
     if a.mapillary:
         mly = link_mapillary(walls, a.mapillary)
@@ -125,7 +130,11 @@ def main():
     for _, b in roofs.iterrows():
         bid = b.identificatie
         w = walls[walls.building == bid]
-        floors = int(b.b3_bouwlagen) if pd.notna(b.get("b3_bouwlagen")) and b.b3_bouwlagen > 0 else 1
+        h_est = float(b.b3_h_dak_70p - b.b3_h_maaiveld) if pd.notna(b.get("b3_h_dak_70p")) and pd.notna(b.get("b3_h_maaiveld")) else np.nan
+        if pd.notna(b.get("b3_bouwlagen")) and b.b3_bouwlagen > 0:
+            floors = int(b.b3_bouwlagen)
+        else:                                   # 3DBAG has no floor count here: estimate ~3 m per floor
+            floors = max(1, int(round(h_est / 3.0))) if not np.isnan(h_est) else 1
         foot = float(b.b3_opp_grond) if pd.notna(b.get("b3_opp_grond")) else float(b.geometry.area)
         floor_area = max(foot * floors, 1.0)
         outer = float(b.b3_opp_buitenmuur) if pd.notna(b.get("b3_opp_buitenmuur")) else np.nan
@@ -159,11 +168,19 @@ def main():
             drivers = [k for k, v in sorted(parts.items(), key=lambda t: -t[1]) if v > 0.08][:2]
         sw_glass = float(w[(w.facing_deg >= 135) & (w.facing_deg <= 285)].eval("glass_m2 * (1 - tree_shade)").sum()) if measured else 0.0
         solar_m2 = float(round(b.rp_solar_sloped_m2 or 0)) if pd.notna(b.get("rp_solar_sloped_m2")) else 0.0
+        pv_m2, roof_src = None, "roof_passport"
+        if ext is not None:
+            if bid in ext.index:
+                e = ext.loc[bid]
+                solar_m2, pv_m2, roof_src = float(e.usable_m2), float(round(e.existing_pv_m2, 1)), "solar_roofs"
+            else:
+                solar_m2, roof_src = 0.0, "none"        # outside the solar-roofs area: don't mix two definitions
         actions = []
         if sw_glass >= 2:
             actions.append(f"Outdoor screens on {sw_glass:.0f} m² of south/west glass")
         if solar_m2 >= 8:
-            actions.append(f"Solar panels: ~{solar_m2 * 0.2:.1f} kWp (~{solar_m2 * 0.2 * 900:,.0f} kWh/yr) on {solar_m2:.0f} m²")
+            more = " more" if pv_m2 and pv_m2 > 1 else ""
+            actions.append(f"Solar panels{more}: ~{solar_m2 * 0.2:.1f} kWp (~{solar_m2 * 0.2 * 900:,.0f} kWh/yr) on {solar_m2:.0f} m² still free")
         if b.get("rp_green_roof_cand") == 1:
             actions.append(f"Green roof on {b.rp_usable_flat_m2:.0f} m² (stores ~{b.rp_retention_l:.0f} L of rain)")
         if measured and (np.isnan(shade) or shade < 0.15) and len(sunny):
@@ -176,7 +193,7 @@ def main():
             windows=int(w.n_windows.sum()) if measured else None, glass_m2=round(glass, 1) if measured else None,
             glass_by_dir={k: [round(v[0], 1), round(v[1])] for k, v in by_dir.items()},
             sun_glass_m2=round(sun_glass, 1), tree_shade=None if np.isnan(shade) else round(shade, 2),
-            solar_m2=round(solar_m2), flat_m2=round(flat), green_cand=int(b.get("rp_green_roof_cand") == 1),
+            solar_m2=round(solar_m2, 1), pv_m2=pv_m2, roof_source=roof_src, flat_m2=round(flat), green_cand=int(b.get("rp_green_roof_cand") == 1),
             usable_flat_m2=round(float(b.rp_usable_flat_m2 or 0)) if pd.notna(b.get("rp_usable_flat_m2")) else 0,
             obstacles=int(b.rp_n_obst) if pd.notna(b.get("rp_n_obst")) else 0,
             street_views=int(w.street_views.sum()) if "street_views" in w and measured else None,

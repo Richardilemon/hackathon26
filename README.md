@@ -48,6 +48,16 @@ Run a single step with `--steps walls mistral`. A step whose key is missing is s
 
 To view the result: `cd work/block1/demo && python -m http.server 8000`
 
+## 3b. Combine with the Solar roofs page (Shivay's leeuwarden-solar-roofs)
+
+His `enriched_3dbag.gpkg` gives the roof still free for new panels per building: after edge strips, obstacles, skylights and existing panels. With it, the passport uses his roof numbers instead of ours, and `make_site.py` builds one site with two tabs (**Heat & façades** and **Solar roofs**) in one look.
+
+```bash
+python run_block.py --bbox 182760 579400 183000 579796 --work work/centre --solar-roofs data/solar_roofs/enriched_3dbag.gpkg
+python make_site.py work/centre/demo ../leeuwarden-solar-roofs/site work/centre/site
+cd work/centre/site && python -m http.server 8000
+```
+
 ## 4. SAM 3 window outlines (optional)
 
 **No NVIDIA GPU?** Open `sam3_colab.ipynb` in Google Colab (File → Upload notebook), switch to a T4 GPU and run the cells top to bottom. It installs everything, downloads SAM 3, runs a 20-wall test with pictures, then all walls, compares with Mistral and gives you `windows_sam_sam3.csv`.

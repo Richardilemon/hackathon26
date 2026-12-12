@@ -47,6 +47,7 @@ def main():
     ap.add_argument("--img-dir", default=None, help="where oblique photos go (default <data>/oblique)")
     ap.add_argument("--steps", nargs="*", default=STEPS, choices=STEPS)
     ap.add_argument("--sam-weights", default=None, help="sam3.pt; without it the sam step is skipped")
+    ap.add_argument("--solar-roofs", default=None, help="enriched_3dbag.gpkg from leeuwarden-solar-roofs (optional)")
     ap.add_argument("--windows", default=None, help="window file for the passport (default: mistral, else baseline)")
     ap.add_argument("--workers", type=int, default=8)
     a = ap.parse_args()
@@ -114,6 +115,8 @@ def main():
             args += ["--mapillary", mly]
         if a.windows:
             args += ["--windows", a.windows]
+        if a.solar_roofs:
+            args += ["--solar-roofs", os.path.abspath(a.solar_roofs)]
         os.makedirs(os.path.join(work, "demo"), exist_ok=True)
         run(*args)
         run("make_demo_data.py", os.path.join(work, "demo"), *bb)

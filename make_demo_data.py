@@ -37,7 +37,7 @@ for _, b in g.iterrows():
              for _, x in ww.iterrows()]
     B.append(dict(id=b.id.split(".")[-1], p=polys, yr=num(b.year), fl=num(b.floors), hm=num(b.height_m), fa=num(b.floor_m2),
                   rt=b.roof_type, hs=num(b.heat_score), dr=json.loads(b.drivers), ac=json.loads(b.actions), ob_=int(b.outbuilding),
-                  sol=num(b.solar_m2), fl_m2=num(b.flat_m2), gc=int(b.green_cand), uf=num(b.usable_flat_m2), ob=num(b.obstacles),
+                  sol=num(b.solar_m2), pv=num(b.get("pv_m2")), fl_m2=num(b.flat_m2), gc=int(b.green_cand), uf=num(b.usable_flat_m2), ob=num(b.obstacles),
                   sg=num(b.sun_glass_m2), gl=num(b.glass_m2), win=num(b.windows), ts=num(b.tree_shade),
                   wo=num(b.wall_outer_m2), ws=num(b.wall_seen_m2), sv=num(b.street_views), sb=(b.street_best if isinstance(b.street_best, str) else None), walls=walls))
 with open(f"{out_dir}/buildings.json", "w") as f:
@@ -53,10 +53,28 @@ def med(xs):
     return float(np.median(xs)) if xs else None
 
 
-meta = dict(bbox=[X0, Y0, X1, Y1], w=X1 - X0, h=Y1 - Y0, source=str(g.window_source.iloc[0]),
+def story(hot, rest):
+    """One plain sentence on how the hottest homes differ, from the data."""
+    if not hot or not rest:
+        return ""
+    yh, yr = med([x["yr"] for x in hot if x["yr"]]), med([x["yr"] for x in rest if x["yr"]])
+    fh, fr = med([x["fl"] for x in hot if x["fl"]]), med([x["fl"] for x in rest if x["fl"]])
+    sh, sr = med([x["ts"] for x in hot if x["ts"] is not None]), med([x["ts"] for x in rest if x["ts"] is not None])
+    parts = []
+    if yh and yr and abs(yh - yr) <= 5 and fh and fr and abs(fh - fr) <= 0.5:
+        parts.append(f"They were built around the same time as the rest (median {yh:.0f}) and have as many floors.")
+    elif yh and yr:
+        parts.append(f"Their median building year is {yh:.0f}, against {yr:.0f} for the rest.")
+    if sh is not None and sr is not None and sr - sh >= 0.05:
+        parts.append("They also have fewer trees in front of their sunny walls.")
+    return " ".join(parts) + " "
+
+
+meta = dict(bbox=[X0, Y0, X1, Y1], story=story(hot, rest), w=X1 - X0, h=Y1 - Y0, source=str(g.window_source.iloc[0]),
             n_buildings=len(B), n_scored=len(ok), n_hot=len(hot),
             n_walls=sum(len(x["walls"]) for x in B), n_windows=int(sum(x["win"] or 0 for x in B)),
             solar_m2=round(sum(x["sol"] or 0 for x in B)), green_roofs=sum(x["gc"] for x in B),
+            pv_m2=round(sum(x["pv"] or 0 for x in B)), roof_source="solar_roofs" if "roof_source" in g and (g.roof_source == "solar_roofs").any() else "roof_passport",
             sun_glass_hot=med([x["sg"] / x["fa"] for x in hot if x["fa"]]),
             sun_glass_rest=med([x["sg"] / x["fa"] for x in rest if x["fa"]]))
 json.dump(meta, open(f"{out_dir}/meta.json", "w"))
