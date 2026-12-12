@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building profile · Facade Intelligence</title>
+<meta name="claude:search" content="Interactive map that combines every detection per building: usable roof, obstacles, existing solar panels, roof windows, façade windows and a complex-building flag. Click a building to see its full profile card; switch map layers between complexity, roof windows, free roofs and measured façades. Aerial photo base with building outlines.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1420);--ink:light-dark(#14213d,#e9edf5);--mute:light-dark(#5b6168,#9aa6a8);--rule:light-dark(#dfe3e6,#24302f);--teal:light-dark(#1f5fa8,#5b9be0);--card:light-dark(#f6f8f8,#121c1e);--use:#f2c230;--obs:#e4572e;--pv:#2f6fdb;--sky:#7fd6e8;--exc:#9aa0a6;--cx:#ff7a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.2vw,48px)}h3{font-size:22px}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:17px;max-width:72ch;color:var(--mute);margin:0}
+.note{font-size:13px;color:var(--mute)}
+.top{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:10px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.top b{font-weight:600;margin-right:auto}
+.top a{padding:10px 14px;color:var(--ink);text-decoration:none;border-radius:6px;font-weight:500}
+.top a[aria-current]{background:var(--ink);color:var(--bg)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:22px;border-top:2px solid var(--ink)}
+.kpi{padding:14px 16px 4px 0;border-right:1px solid var(--rule)}.kpi:last-child{border-right:0}
+.kpi b{display:block;font:600 clamp(26px,3vw,38px)/1.1 "Space Grotesk",Inter,sans-serif}
+.kpi span{font-size:13px;color:var(--mute);display:block;margin-top:4px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}
+.seg button{min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter;border-radius:6px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.seg button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.map{position:relative;aspect-ratio:240/400;max-height:82vh;background:var(--card);border:1px solid var(--rule)}
+.map svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.card{background:var(--card);padding:20px;border-top:3px solid var(--teal)}
+.card .meta{font-size:14px;color:var(--mute);margin:-4px 0 14px}
+.sec{border-top:1px solid var(--rule);padding:12px 0}
+.sec h4{margin:0 0 8px;font:600 14px Inter}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) minmax(0,5.5em);gap:10px;align-items:center;font-size:14px;margin:4px 0}
+.row .t{height:12px;background:var(--rule)}.row .t i{display:block;height:100%}
+.row b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;padding:3px 9px;border-radius:99px;background:color-mix(in srgb,var(--cx) 18%,transparent)}
+.wt{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}.wt th,.wt td{text-align:left;padding:4px 8px 4px 0;border-top:1px solid var(--rule)}.wt th{color:var(--mute);font-weight:600;border-top:0}
+.big{font:600 30px/1 "Space Grotesk",Inter,sans-serif}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.facts div span{display:block;font-size:12px;color:var(--mute)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.finds b{display:block;font:600 34px/1.1 "Space Grotesk",Inter,sans-serif;color:var(--teal)}
+.finds p{margin:6px 0 0;font-size:15px}
+@media(max-width:860px){.grid,.finds{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(2){border-right:0}}
+</style>
+</head>
+<body>
+<nav class="top"><b>Facade Intelligence · Leeuwarden 2026</b><a href="index.html">Heat &amp; façades</a><a href="roofs.html">Solar roofs</a><a href="profile.html" aria-current="page">Building profile</a></nav>
+
+<section class="band"><div class="wrap">
+<h1>Follow the sun through every building</h1>
+<p class="lede">Sun lands on the roof, where tilt and direction decide how much power the usable area can make, and it comes in through roof windows and façade windows, where it brings daylight and summer heat. Every detection is joined per building on the BAG id, with a flag for buildings with a complex figure, where one roof factor never fits.</p>
+<div class="kpis" id="kpis"><div class="kpi"><b>…</b><span>loading</span></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid">
+<div>
+<div class="seg" role="group" aria-label="Map layer">
+<button id="m-sun" aria-pressed="true">Sun on usable roof</button>
+<button id="m-cx" aria-pressed="false">Complex figure</button>
+<button id="m-sky" aria-pressed="false">Roof windows</button>
+<button id="m-free" aria-pressed="false">Free roofs, no panels</button>
+<button id="m-fac" aria-pressed="false">Façades measured</button>
+</div>
+<div class="map"><svg id="map" role="img" aria-label="Aerial photo with building outlines coloured by the selected layer"></svg></div>
+<div class="legend" id="legend"></div>
+<p class="note">Click a building. Base: Beeldmateriaal ortho 2026 (CC BY 4.0). Outlines: 3DBAG. First estimates, not validated.</p>
+</div>
+<div class="card" id="card"><h3>Pick a building</h3><p class="note">The card shows the roof breakdown, roof and façade windows, and why a building counts as complex.</p></div>
+</div></section>
+
+<section class="band" style="background:var(--card)"><div class="wrap">
+<h3>What combining the layers shows</h3>
+<div class="finds" id="finds"></div>
+<p class="note" style="margin-top:18px">Complex = at least two of: 6 or more roof parts, 3 or more roof directions, flat and sloped parts mixed, footprint less than 85% of its convex hull. Roof windows take the tilt and direction of their 3DBAG roof part; dormer windows are vertical and face the roof part's direction; façade windows are vertical and face the wall's direction. Flat-roof lights and dormers are lidar obstacles reclassified by size, shape and brightness: likely, not confirmed. Façade windows come from 1,326 walls measured with SAM 3 on 436 of the 475 buildings. Sun: Leeuwarden 53.2° N, monthly sun close to KNMI normals (about 1,020 kWh/m² a year on flat ground), clear and overcast hours, isotropic sky; panels 20% efficient, performance ratio 0.85. No shade from trees or neighbours: the photos are leaf-off, so these are upper limits.</p>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mix=(a,b,t)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)),A=h(a),B=h(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')'};
+const KIND={roof_window:'Roof window',flat_roof_light:'Flat-roof light (likely)',dormer_window:'Dormer window (likely)',facade:'Façade windows'};
+const f0=n=>Math.round(n||0).toLocaleString('en-GB');
+let D,P,byId={},mode='sun',sel=null;
+
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('profile.json').then(r=>r.json())]).then(([d,p])=>{
+  D=d;P=p;P.forEach(b=>byId[b.bag]=b);
+  kpis();finds();draw();
+});
+
+function kpis(){
+  const cx=P.filter(b=>b.is_complex),sky=P.reduce((a,b)=>a+b.n_roof_windows,0),
+    skyc=cx.reduce((a,b)=>a+b.n_roof_windows,0),both=P.filter(b=>b.n_walls_measured>0);
+  const kwh=P.reduce((a,b)=>a+(b.pv_kwh_yr||0),0),free=P.filter(b=>b.usable_m2>=50&&b.existing_pv_m2==0).reduce((a,b)=>a+(b.pv_kwh_yr||0),0);
+  const k=[[(kwh/1e6).toFixed(1)+' GWh','a year from the usable roof, if fully covered (no shade)'],
+    [(free/1e6).toFixed(2)+' GWh','from the free roofs alone, about '+f0(free/2500/10)*10+' households'],
+    [f0(sky),'roof windows found, '+Math.round(100*skyc/sky)+'% on complex buildings'],
+    [f0(cx.length)+' of '+P.length,'buildings with a complex figure']];
+  $('kpis').innerHTML=k.map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+}
+
+function finds(){
+  const both=P.filter(b=>b.n_walls_measured>0),fw=both.reduce((a,b)=>a+b.facade_window_m2,0),rw=both.reduce((a,b)=>a+b.roof_window_m2,0);
+  const free=P.filter(b=>b.usable_m2>=50&&b.existing_pv_m2==0);
+  const big=P.filter(b=>b.roof_m2-b.excluded_m2-b.edge_margin_m2>=20);
+  const share=g=>{const v=g.map(b=>b.obstacle_m2/(b.roof_m2-b.excluded_m2-b.edge_margin_m2)).sort((a,b)=>a-b);return v[Math.floor(v.length/2)]};
+  const pvs=g=>g.filter(b=>b.existing_pv_m2>0).length/g.length;
+  const c=big.filter(b=>b.is_complex),s=big.filter(b=>!b.is_complex);
+  const rs=both.reduce((a,b)=>a+b.roof_win_summer_kwh,0)/rw,fs=both.reduce((a,b)=>a+b.facade_win_summer_kwh,0)/fw;
+  const F=[[f0(rs)+' vs '+f0(fs),'kWh of summer sun per m² on roof windows vs façade windows. Roof glass is small but takes the most heat: attic rooms overheat first.'],
+    [Math.round(100*rw/fw)+'%','more glazing once roof windows are counted next to façade windows, on the '+both.length+' buildings with both measured.'],
+    [free.filter(b=>b.is_complex).length+' of '+free.length,'free roofs (50 m² or more usable, no panels) sit on complex buildings.'],
+    [Math.round(100*pvs(c))+'% vs '+Math.round(100*pvs(s))+'%','of complex vs simple buildings already carry panels. Obstacle loss is lower on complex roofs ('+Math.round(100*share(c))+'% vs '+Math.round(100*share(s))+'% median): simple flat roofs hold the equipment.']];
+  $('finds').innerHTML=F.map(([b,p])=>`<div><b>${b}</b><p>${p}</p></div>`).join('');
+}
+
+const LEG={sun:[['#3b6fb6','under 900 kWh/m²'],['#f2c230','about 1,050'],['#e4572e','1,150+']],cx:[['var(--cx)','complex figure'],['#ffffff','simple']],
+  sky:[['var(--sky)','roof window'],['#ffffff','building']],
+  free:[['var(--use)','50 m²+ usable, no panels'],['var(--pv)','has panels']],
+  fac:[['#d94fd0','façade measured'],['#ffffff','roof only']]};
+
+function style(b){
+  const p=byId[b.id]||{};
+  if(mode==='sun'){const y=p.yield_kwh_m2;if(!y||!p.usable_m2)return ['#ffffff',0];const t=Math.max(0,Math.min(1,(y-850)/330));return [t<.5?mix('#3b6fb6','#f2c230',t*2):mix('#f2c230','#e4572e',(t-.5)*2),.65]}
+  if(mode==='cx')return p.is_complex?['var(--cx)',.35+.4*(p.complexity_score||0)]:['#ffffff',0];
+  if(mode==='free')return p.existing_pv_m2>0?['var(--pv)',.45]:(p.usable_m2>=50?['var(--use)',.6]:['#ffffff',0]);
+  if(mode==='fac')return p.n_walls_measured>0?['#d94fd0',.5]:['#ffffff',0];
+  return ['#ffffff',0];
+}
+
+function draw(){
+  const svg=$('map');svg.setAttribute('viewBox',`0 0 ${D.w} ${D.h}`);
+  const sky=typeof D.sky==='string'?D.sky:D.sky.join('');
+  svg.innerHTML=`<image href="base.jpg" x="0" y="0" width="${D.w}" height="${D.h}" preserveAspectRatio="none"/>`+
+    D.buildings.map(b=>{const [c,o]=style(b);return `<path data-id="${esc(b.id)}" d="${esc(b.o)}" fill="${c}" fill-opacity="${o}" stroke="${c}" stroke-width="${b.id===sel?1.4:.5}" vector-effect="non-scaling-stroke"/>`}).join('')+
+    (mode==='sky'?`<path d="${esc(sky)}" fill="var(--sky)" stroke="#0b5d63" stroke-width=".25" pointer-events="none"/>`:'')+
+    (sel?`<path d="${esc(D.buildings.find(b=>b.id===sel).o)}" fill="none" stroke="#fff" stroke-width="3" vector-effect="non-scaling-stroke" pointer-events="none"/>`:'');
+  $('legend').innerHTML=LEG[mode].map(([c,t])=>`<span><i style="background:${c};border:1px solid var(--rule)"></i>${t}</span>`).join('');
+}
+
+function bar(lbl,v,max,col){return `<div class="row"><span>${lbl}</span><span class="t"><i style="width:${max?Math.min(100,100*v/max):0}%;background:${col}"></i></span><b>${f0(v)} m²</b></div>`}
+
+function card(id){
+  const p=byId[id];if(!p){$('card').innerHTML='<h3>No data</h3>';return}
+  const g=p.roof_m2,why=(p.complex_reasons||'').split(';').filter(Boolean);
+  const meta=[p.roof_type&&p.roof_type+' roof',p.year&&'built '+p.year,p.floors&&p.floors+' floors'].filter(Boolean).join(' · ');
+  $('card').innerHTML=`<h3>Building ${esc(p.bag)}</h3><p class="meta">${esc(meta)}</p>
+  <div class="sec"><h4>Figure: ${p.is_complex?'complex':'simple'} <span class="note">· score ${(p.complexity_score||0).toFixed(2)}</span></h4>
+   <div class="facts"><div><span>roof parts</span>${p.n_roof_parts??0}</div><div><span>roof directions</span>${p.n_orientations??0}</div><div><span>footprint convexity</span>${p.convexity??'–'}</div></div>
+   ${why.length?`<div class="chips" style="margin-top:10px">${why.map(w=>`<span class="chip">${esc(w)}</span>`).join('')}</div>`:''}</div>
+  <div class="sec"><h4>Roof, ${f0(g)} m² gross</h4>
+   ${bar('excluded',p.excluded_m2,g,'var(--exc)')}${bar('edge margins',p.edge_margin_m2,g,'var(--rule)')}${bar('obstacles',p.obstacle_m2,g,'var(--obs)')}${bar('roof windows',p.roof_window_deducted_m2,g,'var(--sky)')}${bar('existing panels',p.existing_pv_m2,g,'var(--pv)')}${bar('usable',p.usable_m2,g,'var(--use)')}
+   <p class="note">${p.n_obstacles} obstacle pieces measured from lidar.</p></div>
+  <div class="sec"><h4>Sun and energy</h4>
+   <div class="facts"><div><span>PV a year, usable roof</span>${f0(p.pv_kwh_yr)} kWh</div><div><span>sun on usable roof</span>${p.yield_kwh_m2?f0(p.yield_kwh_m2)+' kWh/m²':'–'}</div><div><span>households (2,500 kWh)</span>${(p.pv_kwh_yr/2500).toFixed(1)}</div></div>
+   <p class="note">From each roof part's tilt and direction; flat parts as 13° east-west panels. Summer sun on glass: ${f0(p.win_summer_kwh)} kWh${p.n_walls_measured?'':' (roof windows only; façade not measured)'}.</p></div>
+  <div class="sec"><h4>Windows</h4>
+   <div class="facts"><div><span>roof windows</span>${p.n_roof_windows} · ${f0(p.roof_window_m2)} m²</div>
+   <div><span>façade windows</span>${p.n_walls_measured?f0(p.facade_window_m2)+' m²':'not measured'}</div>
+   <div><span>window share, walls</span>${p.n_walls_measured?Math.round(100*p.facade_window_share)+'%':'–'}</div></div>
+   ${(p.win||[]).length?`<table class="wt"><thead><tr><th>Window</th><th>Tilt</th><th>Faces</th><th>m²</th></tr></thead><tbody>${p.win.map(w=>`<tr><td>${esc(KIND[w[0]]||w[0])}</td><td>${w[1]}°</td><td>${esc(w[3])}${w[2]!=null?' ('+w[2]+'°)':''}</td><td>${w[4]!=null?w[4]:'–'}</td></tr>`).join('')}</tbody></table>`:''}
+   ${p.n_walls_measured?`<p class="note">${p.n_walls_measured} wall(s) measured. Total glazing ${f0(p.total_glazing_m2)} m², of which roof ${Math.round(100*p.roof_window_m2/p.total_glazing_m2||0)}%.</p>`:''}</div>`;
+}
+
+$('map').addEventListener('click',e=>{const t=e.target.closest('path[data-id]');if(!t)return;sel=t.dataset.id;card(sel);draw()});
+for(const m of ['sun','cx','sky','free','fac'])$('m-'+m).addEventListener('click',()=>{mode=m;document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.id==='m-'+m));draw()});
+}
+</script>
+</body>
+</html>

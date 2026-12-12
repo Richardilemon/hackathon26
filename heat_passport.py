@@ -92,6 +92,7 @@ def main():
     ap.add_argument("--mapillary", help="mapillary_points.geojson from mapillary_coverage.py")
     ap.add_argument("--solar-roofs", help="enriched_3dbag.gpkg from the leeuwarden-solar-roofs pipeline: its net usable "
                     "roof per building (after edge strips, obstacles, skylights and existing panels) replaces ours")
+    ap.add_argument("--profile", help="building_profile_solar.csv from lod-fusion: complexity score and solar yield per building")
     ap.add_argument("--windows", help="window file to use, e.g. windows_sam_sam3.csv (default: windows_mistral.csv, else windows_baseline.csv)")
     ap.add_argument("--out", default="passport")
     a = ap.parse_args()
@@ -126,6 +127,9 @@ def main():
     walls["sun_glass_m2"] = walls.glass_m2 * walls.sun * (1 - 0.6 * walls.tree_shade)
     walls.to_csv(f"{a.out}_walls.csv", index=False)
 
+    prof = None
+    if a.profile:
+        prof = pd.read_csv(a.profile, dtype={"bag": str}).set_index("bag")
     rows = []
     for _, b in roofs.iterrows():
         bid = b.identificatie
@@ -178,9 +182,11 @@ def main():
         actions = []
         if sw_glass >= 2:
             actions.append(f"Outdoor screens on {sw_glass:.0f} m² of south/west glass")
+        pr = prof.loc[bid.split(".")[-1]] if prof is not None and bid.split(".")[-1] in prof.index else None
+        pv_kwh = float(pr.pv_kwh_yr) if pr is not None and pd.notna(pr.pv_kwh_yr) else solar_m2 * 0.2 * 900
         if solar_m2 >= 8:
             what = "More solar panels" if pv_m2 and pv_m2 > 1 else "Solar panels"
-            actions.append(f"{what}: ~{solar_m2 * 0.2:.1f} kWp (~{solar_m2 * 0.2 * 900:,.0f} kWh/yr) on {solar_m2:.0f} m² still free")
+            actions.append(f"{what}: up to ~{pv_kwh:,.0f} kWh/yr on {int(solar_m2 + 0.5)} m² still free")
         if b.get("rp_green_roof_cand") == 1:
             actions.append(f"Green roof on {b.rp_usable_flat_m2:.0f} m² (stores ~{b.rp_retention_l:.0f} L of rain)")
         if measured and (np.isnan(shade) or shade < 0.15) and len(sunny):
@@ -198,6 +204,10 @@ def main():
             obstacles=int(b.rp_n_obst) if pd.notna(b.get("rp_n_obst")) else 0,
             street_views=int(w.street_views.sum()) if "street_views" in w and measured else None,
             street_best=(w.dropna(subset=["street_best"]).street_best.iloc[0] if "street_best" in w and w.street_best.notna().any() else None),
+            pv_kwh_yr=None if pr is None or pd.isna(pr.pv_kwh_yr) else round(float(pr.pv_kwh_yr)),
+            complexity=None if pr is None or pd.isna(pr.complexity_score) else round(float(pr.complexity_score), 2),
+            is_complex=None if pr is None else int(bool(pr.is_complex)),
+            complex_reasons=None if pr is None or pd.isna(pr.complex_reasons) else str(pr.complex_reasons).strip(";").replace(";", ", "),
             heat_score=score, drivers=drivers, actions=actions, window_source=src, outbuilding=int(outbuilding),
             geometry=b.geometry))
     g = gpd.GeoDataFrame(rows, geometry="geometry", crs=28992)

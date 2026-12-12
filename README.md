@@ -48,7 +48,7 @@ Leeuwarden centre east, RD x 182760–183000, y 579400–579796.
 | `sam3_colab.ipynb` | Runs SAM 3 on a free Colab GPU |
 | `lod-fusion/` | Katy's profile, solar and window scripts, plus `run_lod_fusion.sh`, which runs them with our measured walls |
 | `outputs/centre/` | Results for the test area: our walls (`facade_walls_sam3_centre.gpkg`, same schema as the team's wall layer), passports, building profile with solar yield and complexity, every window |
-| `demo/` | The two-tab site: Heat & façades + Solar roofs |
+| `demo/` | The three-tab site: Heat & façades, Solar roofs (Shivay's page) and Building profile (Katy's page), all fed with the same buildings |
 | `data/` | Tile indexes and Shivay's `enriched_3dbag.gpkg`. The oblique photo list is not included (hackathon-only). |
 | `docs/PIPELINE.md` | Full pipeline notes: setup, every step, SAM 3, what we learned on the real data |
 
@@ -66,10 +66,15 @@ python run_block.py --bbox 182760 579400 183000 579796 --work work/centre \
 python sam_windows.py --walls work/centre/walls --backend sam3 --weights sam3.pt     # or sam3_colab.ipynb
 python run_block.py --work work/centre --steps passport --windows windows_sam_sam3.csv \
     --solar-roofs data/solar_roofs/enriched_3dbag.gpkg
-python make_site.py work/centre/demo ../leeuwarden-solar-roofs/site work/centre/site
 
 # building profile, solar yield, complexity, every window
 bash lod-fusion/run_lod_fusion.sh ../leeuwarden-solar-roofs outputs/centre/facade_walls_sam3_centre.gpkg outputs/centre
+
+# passports with complexity and solar yield, then the three-tab site
+python run_block.py --work work/centre --steps passport --windows windows_sam_sam3.csv \
+    --solar-roofs data/solar_roofs/enriched_3dbag.gpkg --profile outputs/centre/building_profile_solar.csv
+python make_site.py work/centre/demo ../leeuwarden-solar-roofs/site work/centre/site \
+    ../Hackathon-complex-buildings/lod-fusion/demo/profile.html outputs/centre
 ```
 
 Keys go in `.env` (see `.env.example`), never on the command line or in git.

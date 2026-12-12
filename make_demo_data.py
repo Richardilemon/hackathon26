@@ -39,7 +39,8 @@ for _, b in g.iterrows():
                   rt=b.roof_type, hs=num(b.heat_score), dr=json.loads(b.drivers), ac=json.loads(b.actions), ob_=int(b.outbuilding),
                   sol=num(b.solar_m2), pv=num(b.get("pv_m2")), fl_m2=num(b.flat_m2), gc=int(b.green_cand), uf=num(b.usable_flat_m2), ob=num(b.obstacles),
                   sg=num(b.sun_glass_m2), gl=num(b.glass_m2), win=num(b.windows), ts=num(b.tree_shade),
-                  wo=num(b.wall_outer_m2), ws=num(b.wall_seen_m2), sv=num(b.street_views), sb=(b.street_best if isinstance(b.street_best, str) else None), walls=walls))
+                  wo=num(b.wall_outer_m2), ws=num(b.wall_seen_m2), sv=num(b.street_views), kwh=num(b.get("pv_kwh_yr")), cx=num(b.get("is_complex")), cxs=num(b.get("complexity")),
+                  cxr=b.get("complex_reasons") if isinstance(b.get("complex_reasons"), str) else None, sb=(b.street_best if isinstance(b.street_best, str) else None), walls=walls))
 with open(f"{out_dir}/buildings.json", "w") as f:
     f.write("[\n" + ",\n".join(json.dumps(x, separators=(",", ":")) for x in B) + "\n]\n")
 ok = [x for x in B if x["hs"] is not None]

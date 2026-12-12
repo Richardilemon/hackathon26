@@ -26,7 +26,7 @@ button{font:inherit;color:inherit}
 .tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:var(--ink);text-decoration:none;border-radius:8px;font-weight:500}
 .tabs a[aria-current]{background:var(--ink);color:var(--bg)}
 </style>
-<nav class="tabs" aria-label="Pages"><b>Facade Intelligence · Leeuwarden 2026</b><a href="index.html" aria-current="page">Heat &amp; façades</a><a href="roofs.html">Solar roofs</a></nav>
+<nav class="tabs" aria-label="Pages"><b>Facade Intelligence · Leeuwarden 2026</b><a href="index.html" aria-current="page">Heat &amp; façades</a><a href="roofs.html">Solar roofs</a><a href="profile.html">Building profile</a></nav>
 
 <style>
 .top{background:var(--band);color:#f4f6fb;padding:28px 0 22px}
@@ -292,6 +292,7 @@ function open(b) {
       `<div class="score"><b>${b.hs}</b><span>heat score out of 100<br>${esc(b.dr.length ? "mainly " + b.dr.join(" and ") : "")}</span></div>
        <div class="meter"><span style="width:${b.hs}%"></span></div>`}
     <div class="facts"><div><b>${esc(b.yr ?? "–")}</b>built</div><div><b>${esc(b.fl ?? "–")}</b>floors</div><div><b>${fmt(b.hm, 1)} m</b>high</div><div><b>${fmt(b.fa)} m²</b>floor</div></div>
+    ${b.cx != null ? `<p class="note" style="margin-top:-6px">${b.cx ? `<b>Complex shape</b>: ${esc(b.cxr || "")}. LoD2 roof numbers need care here.` : "Simple shape: LoD2 fits well."} <a href="profile.html">Building profile</a></p>` : ""}
     <h3>Walls the photos see (${walls.length})</h3>
     ${walls.length ? `<div class="walls">${walls.map(w => wallSVG(w, s)).join("")}</div>
       <p class="note">${seen == null ? "" : seen + "% of the outer wall area is seen. "}Windows on sun-facing walls are orange, others blue. Walls and windows are drawn to scale from SAM 3's outlines.</p>` : `<p class="note">None seen clearly enough.</p>`}
@@ -300,7 +301,7 @@ function open(b) {
     <h3>Roof</h3>
     <div class="facts">${b.pv != null
       ? `<div><b>${fmt(b.sol)} m²</b>free for new panels</div><div><b>${fmt(b.pv)} m²</b>already has panels</div>`
-      : `<div><b>${fmt(b.sol)} m²</b>solar-ready</div><div><b>${b.sol ? fmt(b.sol * 0.2, 1) + " kWp" : "–"}</b>possible</div>`}<div><b>${fmt(b.uf)} m²</b>flat, could go green</div><div><b>${fmt(b.ob)}</b>obstacles</div></div>
+      : `<div><b>${fmt(b.sol)} m²</b>solar-ready</div><div><b>${b.sol ? fmt(b.sol * 0.2, 1) + " kWp" : "–"}</b>possible</div>`}<div><b>${fmt(b.uf)} m²</b>flat, could go green</div>${b.kwh != null ? `<div><b>${fmt(b.kwh)}</b>kWh/yr possible (no shade)</div>` : `<div><b>${fmt(b.ob)}</b>obstacles</div>`}</div>
     ${b.pv != null ? `<p class="note" style="margin-top:0">Free area is after edge strips, obstacles, skylights and existing panels. <a href="roofs.html">Full roof breakdown</a>.</p>` : ""}
     <h3>Shade and street check</h3>
     <p class="note" style="margin-top:0">${b.ts == null ? "No wall in full sun is seen, so tree shade is not measured." : "Trees cover " + Math.round(b.ts * 100) + "% of the strip in front of the sunny walls."} ${b.sv ? `${b.sv} Mapillary street photo${b.sv > 1 ? "s" : ""} look at these walls. They check the ground-floor windows that trees and cars hide. <a href="https://www.mapillary.com/app/?pKey=${encodeURIComponent(b.sb)}">Open the nearest one</a>.` : "No Mapillary street photo looks at these walls yet."}</p>
