@@ -1,0 +1,2424 @@
+{
+	"type": "FeatureCollection",
+	"features": [
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							579000
+						],
+						[
+							183000,
+							580000
+						],
+						[
+							182000,
+							580000
+						],
+						[
+							182000,
+							579000
+						],
+						[
+							183000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_579000_CIR_JPEG_hrl.tif",
+				"size": 101708465,
+				"mtime": "2026-06-25T14:23:02.564Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							577000
+						],
+						[
+							184000,
+							578000
+						],
+						[
+							183000,
+							578000
+						],
+						[
+							183000,
+							577000
+						],
+						[
+							184000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_577000_CIR_JPEG_hrl.tif",
+				"size": 103900610,
+				"mtime": "2026-06-25T14:26:46.308Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							577000
+						],
+						[
+							183000,
+							578000
+						],
+						[
+							182000,
+							578000
+						],
+						[
+							182000,
+							577000
+						],
+						[
+							183000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_577000_CIR_JPEG_hrl.tif",
+				"size": 101906260,
+				"mtime": "2026-06-25T14:22:50.273Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							577000
+						],
+						[
+							182000,
+							578000
+						],
+						[
+							181000,
+							578000
+						],
+						[
+							181000,
+							577000
+						],
+						[
+							182000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_181000_577000_CIR_JPEG_hrl.tif",
+				"size": 105943628,
+				"mtime": "2026-06-25T14:19:10.147Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							578000
+						],
+						[
+							184000,
+							579000
+						],
+						[
+							183000,
+							579000
+						],
+						[
+							183000,
+							578000
+						],
+						[
+							184000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_578000_CIR_JPEG_hrl.tif",
+				"size": 106574652,
+				"mtime": "2026-06-25T14:26:49.801Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							578000
+						],
+						[
+							183000,
+							579000
+						],
+						[
+							182000,
+							579000
+						],
+						[
+							182000,
+							578000
+						],
+						[
+							183000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_578000_CIR_JPEG_hrl.tif",
+				"size": 107839834,
+				"mtime": "2026-06-25T14:23:02.162Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							579000
+						],
+						[
+							184000,
+							580000
+						],
+						[
+							183000,
+							580000
+						],
+						[
+							183000,
+							579000
+						],
+						[
+							184000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_579000_CIR_JPEG_hrl.tif",
+				"size": 100557537,
+				"mtime": "2026-06-25T14:26:47.219Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							579000
+						],
+						[
+							185000,
+							580000
+						],
+						[
+							184000,
+							580000
+						],
+						[
+							184000,
+							579000
+						],
+						[
+							185000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_579000_CIR_JPEG_hrl.tif",
+				"size": 90597487,
+				"mtime": "2026-06-25T14:30:42.206Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							577000
+						],
+						[
+							185000,
+							578000
+						],
+						[
+							184000,
+							578000
+						],
+						[
+							184000,
+							577000
+						],
+						[
+							185000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_577000_CIR_JPEG_hrl.tif",
+				"size": 103438545,
+				"mtime": "2026-06-25T14:30:42.742Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							577000
+						],
+						[
+							187000,
+							578000
+						],
+						[
+							186000,
+							578000
+						],
+						[
+							186000,
+							577000
+						],
+						[
+							187000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_577000_CIR_JPEG_hrl.tif",
+				"size": 92943708,
+				"mtime": "2026-06-25T14:38:29.499Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							577000
+						],
+						[
+							186000,
+							578000
+						],
+						[
+							185000,
+							578000
+						],
+						[
+							185000,
+							577000
+						],
+						[
+							186000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_577000_CIR_JPEG_hrl.tif",
+				"size": 114062109,
+				"mtime": "2026-06-25T14:34:41.078Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							578000
+						],
+						[
+							186000,
+							579000
+						],
+						[
+							185000,
+							579000
+						],
+						[
+							185000,
+							578000
+						],
+						[
+							186000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_578000_CIR_JPEG_hrl.tif",
+				"size": 95405836,
+				"mtime": "2026-06-25T14:34:40.025Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							578000
+						],
+						[
+							185000,
+							579000
+						],
+						[
+							184000,
+							579000
+						],
+						[
+							184000,
+							578000
+						],
+						[
+							185000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_578000_CIR_JPEG_hrl.tif",
+				"size": 105271575,
+				"mtime": "2026-06-25T14:30:44.262Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							579000
+						],
+						[
+							187000,
+							580000
+						],
+						[
+							186000,
+							580000
+						],
+						[
+							186000,
+							579000
+						],
+						[
+							187000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_579000_CIR_JPEG_hrl.tif",
+				"size": 94753557,
+				"mtime": "2026-06-25T14:38:47.220Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							579000
+						],
+						[
+							186000,
+							580000
+						],
+						[
+							185000,
+							580000
+						],
+						[
+							185000,
+							579000
+						],
+						[
+							186000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_579000_CIR_JPEG_hrl.tif",
+				"size": 92556434,
+				"mtime": "2026-06-25T14:34:39.923Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							580000
+						],
+						[
+							187000,
+							581000
+						],
+						[
+							186000,
+							581000
+						],
+						[
+							186000,
+							580000
+						],
+						[
+							187000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_580000_CIR_JPEG_hrl.tif",
+				"size": 77707264,
+				"mtime": "2026-06-25T14:38:38.384Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							580000
+						],
+						[
+							188000,
+							581000
+						],
+						[
+							187000,
+							581000
+						],
+						[
+							187000,
+							580000
+						],
+						[
+							188000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_580000_CIR_JPEG_hrl.tif",
+				"size": 81891858,
+				"mtime": "2026-06-25T14:42:40.835Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							581000
+						],
+						[
+							188000,
+							582000
+						],
+						[
+							187000,
+							582000
+						],
+						[
+							187000,
+							581000
+						],
+						[
+							188000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_581000_CIR_JPEG_hrl.tif",
+				"size": 89197821,
+				"mtime": "2026-06-25T14:42:42.539Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							581000
+						],
+						[
+							187000,
+							582000
+						],
+						[
+							186000,
+							582000
+						],
+						[
+							186000,
+							581000
+						],
+						[
+							187000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_581000_CIR_JPEG_hrl.tif",
+				"size": 112303886,
+				"mtime": "2026-06-25T14:38:45.807Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							582000
+						],
+						[
+							188000,
+							583000
+						],
+						[
+							187000,
+							583000
+						],
+						[
+							187000,
+							582000
+						],
+						[
+							188000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_582000_CIR_JPEG_hrl.tif",
+				"size": 91667881,
+				"mtime": "2026-06-25T14:42:42.658Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							578000
+						],
+						[
+							188000,
+							579000
+						],
+						[
+							187000,
+							579000
+						],
+						[
+							187000,
+							578000
+						],
+						[
+							188000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_578000_CIR_JPEG_hrl.tif",
+				"size": 114807258,
+				"mtime": "2026-06-25T14:42:30.486Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							577000
+						],
+						[
+							188000,
+							578000
+						],
+						[
+							187000,
+							578000
+						],
+						[
+							187000,
+							577000
+						],
+						[
+							188000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_577000_CIR_JPEG_hrl.tif",
+				"size": 111914501,
+				"mtime": "2026-06-25T14:42:31.308Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							578000
+						],
+						[
+							187000,
+							579000
+						],
+						[
+							186000,
+							579000
+						],
+						[
+							186000,
+							578000
+						],
+						[
+							187000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_578000_CIR_JPEG_hrl.tif",
+				"size": 100981346,
+				"mtime": "2026-06-25T14:38:39.564Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							579000
+						],
+						[
+							188000,
+							580000
+						],
+						[
+							187000,
+							580000
+						],
+						[
+							187000,
+							579000
+						],
+						[
+							188000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_579000_CIR_JPEG_hrl.tif",
+				"size": 97464064,
+				"mtime": "2026-06-25T14:42:40.229Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							580000
+						],
+						[
+							186000,
+							581000
+						],
+						[
+							185000,
+							581000
+						],
+						[
+							185000,
+							580000
+						],
+						[
+							186000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_580000_CIR_JPEG_hrl.tif",
+				"size": 92130373,
+				"mtime": "2026-06-25T14:34:40.573Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							580000
+						],
+						[
+							185000,
+							581000
+						],
+						[
+							184000,
+							581000
+						],
+						[
+							184000,
+							580000
+						],
+						[
+							185000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_580000_CIR_JPEG_hrl.tif",
+				"size": 89826672,
+				"mtime": "2026-06-25T14:30:50.804Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							581000
+						],
+						[
+							185000,
+							582000
+						],
+						[
+							184000,
+							582000
+						],
+						[
+							184000,
+							581000
+						],
+						[
+							185000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_581000_CIR_JPEG_hrl.tif",
+				"size": 102548503,
+				"mtime": "2026-06-25T14:30:56.203Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							581000
+						],
+						[
+							186000,
+							582000
+						],
+						[
+							185000,
+							582000
+						],
+						[
+							185000,
+							581000
+						],
+						[
+							186000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_581000_CIR_JPEG_hrl.tif",
+				"size": 105495798,
+				"mtime": "2026-06-25T14:34:53.927Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							582000
+						],
+						[
+							186000,
+							583000
+						],
+						[
+							185000,
+							583000
+						],
+						[
+							185000,
+							582000
+						],
+						[
+							186000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_582000_CIR_JPEG_hrl.tif",
+				"size": 106510426,
+				"mtime": "2026-06-25T14:34:54.391Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							582000
+						],
+						[
+							187000,
+							583000
+						],
+						[
+							186000,
+							583000
+						],
+						[
+							186000,
+							582000
+						],
+						[
+							187000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_582000_CIR_JPEG_hrl.tif",
+				"size": 113292178,
+				"mtime": "2026-06-25T14:38:50.604Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							582000
+						],
+						[
+							185000,
+							583000
+						],
+						[
+							184000,
+							583000
+						],
+						[
+							184000,
+							582000
+						],
+						[
+							185000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_582000_CIR_JPEG_hrl.tif",
+				"size": 110544113,
+				"mtime": "2026-06-25T14:30:57.511Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							580000
+						],
+						[
+							184000,
+							581000
+						],
+						[
+							183000,
+							581000
+						],
+						[
+							183000,
+							580000
+						],
+						[
+							184000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_580000_CIR_JPEG_hrl.tif",
+				"size": 96646355,
+				"mtime": "2026-06-25T14:26:48.535Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							581000
+						],
+						[
+							184000,
+							582000
+						],
+						[
+							183000,
+							582000
+						],
+						[
+							183000,
+							581000
+						],
+						[
+							184000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_581000_CIR_JPEG_hrl.tif",
+				"size": 109926810,
+				"mtime": "2026-06-25T14:26:59.484Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							582000
+						],
+						[
+							184000,
+							583000
+						],
+						[
+							183000,
+							583000
+						],
+						[
+							183000,
+							582000
+						],
+						[
+							184000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_582000_CIR_JPEG_hrl.tif",
+				"size": 111254157,
+				"mtime": "2026-06-25T14:27:00.057Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							578000
+						],
+						[
+							181000,
+							579000
+						],
+						[
+							180000,
+							579000
+						],
+						[
+							180000,
+							578000
+						],
+						[
+							181000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_180000_578000_CIR_JPEG_hrl.tif",
+				"size": 89170084,
+				"mtime": "2026-06-25T14:15:29.393Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							577000
+						],
+						[
+							181000,
+							578000
+						],
+						[
+							180000,
+							578000
+						],
+						[
+							180000,
+							577000
+						],
+						[
+							181000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_180000_577000_CIR_JPEG_hrl.tif",
+				"size": 99706787,
+				"mtime": "2026-06-25T14:15:16.998Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							578000
+						],
+						[
+							180000,
+							579000
+						],
+						[
+							179000,
+							579000
+						],
+						[
+							179000,
+							578000
+						],
+						[
+							180000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_179000_578000_CIR_JPEG_hrl.tif",
+				"size": 89819146,
+				"mtime": "2026-06-25T14:11:28.304Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							578000
+						],
+						[
+							182000,
+							579000
+						],
+						[
+							181000,
+							579000
+						],
+						[
+							181000,
+							578000
+						],
+						[
+							182000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_181000_578000_CIR_JPEG_hrl.tif",
+				"size": 105414489,
+				"mtime": "2026-06-25T14:19:10.712Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							579000
+						],
+						[
+							180000,
+							580000
+						],
+						[
+							179000,
+							580000
+						],
+						[
+							179000,
+							579000
+						],
+						[
+							180000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_179000_579000_CIR_JPEG_hrl.tif",
+				"size": 99293607,
+				"mtime": "2026-06-25T14:11:43.534Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							579000
+						],
+						[
+							182000,
+							580000
+						],
+						[
+							181000,
+							580000
+						],
+						[
+							181000,
+							579000
+						],
+						[
+							182000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_181000_579000_CIR_JPEG_hrl.tif",
+				"size": 99507080,
+				"mtime": "2026-06-25T14:19:10.632Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							579000
+						],
+						[
+							181000,
+							580000
+						],
+						[
+							180000,
+							580000
+						],
+						[
+							180000,
+							579000
+						],
+						[
+							181000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_180000_579000_CIR_JPEG_hrl.tif",
+				"size": 84023847,
+				"mtime": "2026-06-25T14:15:29.021Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							577000
+						],
+						[
+							179000,
+							578000
+						],
+						[
+							178000,
+							578000
+						],
+						[
+							178000,
+							577000
+						],
+						[
+							179000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_178000_577000_CIR_JPEG_hrl.tif",
+				"size": 112349101,
+				"mtime": "2026-06-25T14:07:44.962Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							578000
+						],
+						[
+							179000,
+							579000
+						],
+						[
+							178000,
+							579000
+						],
+						[
+							178000,
+							578000
+						],
+						[
+							179000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_178000_578000_CIR_JPEG_hrl.tif",
+				"size": 105426247,
+				"mtime": "2026-06-25T14:07:45.721Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							579000
+						],
+						[
+							179000,
+							580000
+						],
+						[
+							178000,
+							580000
+						],
+						[
+							178000,
+							579000
+						],
+						[
+							179000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_178000_579000_CIR_JPEG_hrl.tif",
+				"size": 99784570,
+				"mtime": "2026-06-25T14:07:44.071Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							575000
+						],
+						[
+							188000,
+							576000
+						],
+						[
+							187000,
+							576000
+						],
+						[
+							187000,
+							575000
+						],
+						[
+							188000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_575000_CIR_JPEG_hrl.tif",
+				"size": 120495392,
+				"mtime": "2026-06-25T14:42:17.069Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							576000
+						],
+						[
+							188000,
+							577000
+						],
+						[
+							187000,
+							577000
+						],
+						[
+							187000,
+							576000
+						],
+						[
+							188000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_187000_576000_CIR_JPEG_hrl.tif",
+				"size": 110156036,
+				"mtime": "2026-06-25T14:42:29.755Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							575000
+						],
+						[
+							187000,
+							576000
+						],
+						[
+							186000,
+							576000
+						],
+						[
+							186000,
+							575000
+						],
+						[
+							187000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_575000_CIR_JPEG_hrl.tif",
+				"size": 113588645,
+				"mtime": "2026-06-25T14:38:29.485Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							575000
+						],
+						[
+							186000,
+							576000
+						],
+						[
+							185000,
+							576000
+						],
+						[
+							185000,
+							575000
+						],
+						[
+							186000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_575000_CIR_JPEG_hrl.tif",
+				"size": 116183256,
+				"mtime": "2026-06-25T14:34:25.941Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							575000
+						],
+						[
+							185000,
+							576000
+						],
+						[
+							184000,
+							576000
+						],
+						[
+							184000,
+							575000
+						],
+						[
+							185000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_575000_CIR_JPEG_hrl.tif",
+				"size": 110886355,
+				"mtime": "2026-06-25T14:30:26.299Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							575000
+						],
+						[
+							184000,
+							576000
+						],
+						[
+							183000,
+							576000
+						],
+						[
+							183000,
+							575000
+						],
+						[
+							184000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_575000_CIR_JPEG_hrl.tif",
+				"size": 112641222,
+				"mtime": "2026-06-25T14:26:32.213Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							576000
+						],
+						[
+							187000,
+							577000
+						],
+						[
+							186000,
+							577000
+						],
+						[
+							186000,
+							576000
+						],
+						[
+							187000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_186000_576000_CIR_JPEG_hrl.tif",
+				"size": 95366591,
+				"mtime": "2026-06-25T14:38:27.762Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							576000
+						],
+						[
+							185000,
+							577000
+						],
+						[
+							184000,
+							577000
+						],
+						[
+							184000,
+							576000
+						],
+						[
+							185000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_184000_576000_CIR_JPEG_hrl.tif",
+				"size": 89040334,
+				"mtime": "2026-06-25T14:30:38.348Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							576000
+						],
+						[
+							186000,
+							577000
+						],
+						[
+							185000,
+							577000
+						],
+						[
+							185000,
+							576000
+						],
+						[
+							186000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_185000_576000_CIR_JPEG_hrl.tif",
+				"size": 114757931,
+				"mtime": "2026-06-25T14:34:28.222Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							576000
+						],
+						[
+							181000,
+							577000
+						],
+						[
+							180000,
+							577000
+						],
+						[
+							180000,
+							576000
+						],
+						[
+							181000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_180000_576000_CIR_JPEG_hrl.tif",
+				"size": 106911204,
+				"mtime": "2026-06-25T14:15:14.924Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							575000
+						],
+						[
+							183000,
+							576000
+						],
+						[
+							182000,
+							576000
+						],
+						[
+							182000,
+							575000
+						],
+						[
+							183000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_575000_CIR_JPEG_hrl.tif",
+				"size": 107664823,
+				"mtime": "2026-06-25T14:22:48.588Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							575000
+						],
+						[
+							182000,
+							576000
+						],
+						[
+							181000,
+							576000
+						],
+						[
+							181000,
+							575000
+						],
+						[
+							182000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_181000_575000_CIR_JPEG_hrl.tif",
+				"size": 113871814,
+				"mtime": "2026-06-25T14:18:57.899Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							576000
+						],
+						[
+							184000,
+							577000
+						],
+						[
+							183000,
+							577000
+						],
+						[
+							183000,
+							576000
+						],
+						[
+							184000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_183000_576000_CIR_JPEG_hrl.tif",
+				"size": 96170456,
+				"mtime": "2026-06-25T14:26:39.270Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							576000
+						],
+						[
+							182000,
+							577000
+						],
+						[
+							181000,
+							577000
+						],
+						[
+							181000,
+							576000
+						],
+						[
+							182000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_181000_576000_CIR_JPEG_hrl.tif",
+				"size": 105777742,
+				"mtime": "2026-06-25T14:19:10.233Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							576000
+						],
+						[
+							183000,
+							577000
+						],
+						[
+							182000,
+							577000
+						],
+						[
+							182000,
+							576000
+						],
+						[
+							183000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_576000_CIR_JPEG_hrl.tif",
+				"size": 110421802,
+				"mtime": "2026-06-25T14:22:50.127Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							575000
+						],
+						[
+							181000,
+							576000
+						],
+						[
+							180000,
+							576000
+						],
+						[
+							180000,
+							575000
+						],
+						[
+							181000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_180000_575000_CIR_JPEG_hrl.tif",
+				"size": 117476964,
+				"mtime": "2026-06-25T14:15:16.876Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							576000
+						],
+						[
+							180000,
+							577000
+						],
+						[
+							179000,
+							577000
+						],
+						[
+							179000,
+							576000
+						],
+						[
+							180000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_179000_576000_CIR_JPEG_hrl.tif",
+				"size": 105303220,
+				"mtime": "2026-06-25T14:11:18.834Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							575000
+						],
+						[
+							179000,
+							576000
+						],
+						[
+							178000,
+							576000
+						],
+						[
+							178000,
+							575000
+						],
+						[
+							179000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_178000_575000_CIR_JPEG_hrl.tif",
+				"size": 107622473,
+				"mtime": "2026-06-25T14:07:29.232Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							576000
+						],
+						[
+							179000,
+							577000
+						],
+						[
+							178000,
+							577000
+						],
+						[
+							178000,
+							576000
+						],
+						[
+							179000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_178000_576000_CIR_JPEG_hrl.tif",
+				"size": 101225290,
+				"mtime": "2026-06-25T14:07:39.942Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							577000
+						],
+						[
+							180000,
+							578000
+						],
+						[
+							179000,
+							578000
+						],
+						[
+							179000,
+							577000
+						],
+						[
+							180000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_179000_577000_CIR_JPEG_hrl.tif",
+				"size": 96170690,
+				"mtime": "2026-06-25T14:11:19.202Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							575000
+						],
+						[
+							180000,
+							576000
+						],
+						[
+							179000,
+							576000
+						],
+						[
+							179000,
+							575000
+						],
+						[
+							180000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_179000_575000_CIR_JPEG_hrl.tif",
+				"size": 113880496,
+				"mtime": "2026-06-25T14:11:19.071Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							580000
+						],
+						[
+							183000,
+							581000
+						],
+						[
+							182000,
+							581000
+						],
+						[
+							182000,
+							580000
+						],
+						[
+							183000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_580000_CIR_JPEG_hrl.tif",
+				"size": 95679600,
+				"mtime": "2026-06-25T14:23:03.095Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							581000
+						],
+						[
+							183000,
+							582000
+						],
+						[
+							182000,
+							582000
+						],
+						[
+							182000,
+							581000
+						],
+						[
+							183000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/bm-2026-ortho/Ortho/HR_mosaic/tif/cir/2026_182000_581000_CIR_JPEG_hrl.tif",
+				"size": 122881483,
+				"mtime": "2026-06-25T14:23:04.907Z",
+				"sha256": null
+			}
+		}
+	],
+	"crs": {
+		"type": "name",
+		"properties": {
+			"name": "urn:ogc:def:crs:EPSG::28992"
+		}
+	},
+	"name": "Beeldmateriaal 2026, othofotomozaïek CIR, 1×1 km GeoTIFF"
+}

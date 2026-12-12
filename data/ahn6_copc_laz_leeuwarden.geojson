@@ -1,0 +1,2424 @@
+{
+	"type": "FeatureCollection",
+	"features": [
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							581000
+						],
+						[
+							187000,
+							582000
+						],
+						[
+							186000,
+							582000
+						],
+						[
+							186000,
+							581000
+						],
+						[
+							187000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_581000.COPC.LAZ",
+				"size": 371627652,
+				"mtime": "2026-10-20T08:49:30.143Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							581000
+						],
+						[
+							188000,
+							582000
+						],
+						[
+							187000,
+							582000
+						],
+						[
+							187000,
+							581000
+						],
+						[
+							188000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_581000.COPC.LAZ",
+				"size": 265386104,
+				"mtime": "2026-10-20T08:52:00.165Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							580000
+						],
+						[
+							188000,
+							581000
+						],
+						[
+							187000,
+							581000
+						],
+						[
+							187000,
+							580000
+						],
+						[
+							188000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_580000.COPC.LAZ",
+				"size": 216092672,
+				"mtime": "2026-10-20T08:51:58.463Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							582000
+						],
+						[
+							187000,
+							583000
+						],
+						[
+							186000,
+							583000
+						],
+						[
+							186000,
+							582000
+						],
+						[
+							187000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_582000.COPC.LAZ",
+				"size": 196929400,
+				"mtime": "2026-10-20T08:49:34.837Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							582000
+						],
+						[
+							188000,
+							583000
+						],
+						[
+							187000,
+							583000
+						],
+						[
+							187000,
+							582000
+						],
+						[
+							188000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_582000.COPC.LAZ",
+				"size": 145116504,
+				"mtime": "2026-10-20T08:52:05.155Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							576000
+						],
+						[
+							187000,
+							577000
+						],
+						[
+							186000,
+							577000
+						],
+						[
+							186000,
+							576000
+						],
+						[
+							187000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_576000.COPC.LAZ",
+				"size": 172357401,
+				"mtime": "2026-10-20T08:49:20.604Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							577000
+						],
+						[
+							187000,
+							578000
+						],
+						[
+							186000,
+							578000
+						],
+						[
+							186000,
+							577000
+						],
+						[
+							187000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_577000.COPC.LAZ",
+				"size": 201519065,
+				"mtime": "2026-10-20T08:49:25.136Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							578000
+						],
+						[
+							187000,
+							579000
+						],
+						[
+							186000,
+							579000
+						],
+						[
+							186000,
+							578000
+						],
+						[
+							187000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_578000.COPC.LAZ",
+				"size": 248458330,
+				"mtime": "2026-10-20T08:49:18.395Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							580000
+						],
+						[
+							187000,
+							581000
+						],
+						[
+							186000,
+							581000
+						],
+						[
+							186000,
+							580000
+						],
+						[
+							187000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_580000.COPC.LAZ",
+				"size": 195088791,
+				"mtime": "2026-10-20T08:49:32.599Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							577000
+						],
+						[
+							188000,
+							578000
+						],
+						[
+							187000,
+							578000
+						],
+						[
+							187000,
+							577000
+						],
+						[
+							188000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_577000.COPC.LAZ",
+				"size": 238956070,
+				"mtime": "2026-10-20T08:51:46.963Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							579000
+						],
+						[
+							187000,
+							580000
+						],
+						[
+							186000,
+							580000
+						],
+						[
+							186000,
+							579000
+						],
+						[
+							187000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_579000.COPC.LAZ",
+				"size": 226314496,
+				"mtime": "2026-10-20T08:49:23.721Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							578000
+						],
+						[
+							186000,
+							579000
+						],
+						[
+							185000,
+							579000
+						],
+						[
+							185000,
+							578000
+						],
+						[
+							186000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_578000.COPC.LAZ",
+				"size": 330213979,
+				"mtime": "2026-10-20T08:47:01.894Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							579000
+						],
+						[
+							188000,
+							580000
+						],
+						[
+							187000,
+							580000
+						],
+						[
+							187000,
+							579000
+						],
+						[
+							188000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_579000.COPC.LAZ",
+				"size": 217830825,
+				"mtime": "2026-10-20T08:51:55.851Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							578000
+						],
+						[
+							188000,
+							579000
+						],
+						[
+							187000,
+							579000
+						],
+						[
+							187000,
+							578000
+						],
+						[
+							188000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_578000.COPC.LAZ",
+				"size": 218478698,
+				"mtime": "2026-10-20T08:51:51.587Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							575000
+						],
+						[
+							188000,
+							576000
+						],
+						[
+							187000,
+							576000
+						],
+						[
+							187000,
+							575000
+						],
+						[
+							188000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_575000.COPC.LAZ",
+				"size": 202886205,
+				"mtime": "2026-10-20T08:51:51.910Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							187000,
+							575000
+						],
+						[
+							187000,
+							576000
+						],
+						[
+							186000,
+							576000
+						],
+						[
+							186000,
+							575000
+						],
+						[
+							187000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_186000_575000.COPC.LAZ",
+				"size": 177405540,
+				"mtime": "2026-10-20T08:49:19.508Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							188000,
+							576000
+						],
+						[
+							188000,
+							577000
+						],
+						[
+							187000,
+							577000
+						],
+						[
+							187000,
+							576000
+						],
+						[
+							188000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_187000_576000.COPC.LAZ",
+				"size": 207820402,
+				"mtime": "2026-10-20T08:51:54.438Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							575000
+						],
+						[
+							186000,
+							576000
+						],
+						[
+							185000,
+							576000
+						],
+						[
+							185000,
+							575000
+						],
+						[
+							186000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_575000.COPC.LAZ",
+				"size": 193356365,
+				"mtime": "2026-10-20T08:46:58.962Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							576000
+						],
+						[
+							186000,
+							577000
+						],
+						[
+							185000,
+							577000
+						],
+						[
+							185000,
+							576000
+						],
+						[
+							186000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_576000.COPC.LAZ",
+				"size": 332668257,
+				"mtime": "2026-10-20T08:46:51.789Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							578000
+						],
+						[
+							181000,
+							579000
+						],
+						[
+							180000,
+							579000
+						],
+						[
+							180000,
+							578000
+						],
+						[
+							181000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_180000_578000.COPC.LAZ",
+				"size": 238359217,
+				"mtime": "2026-10-20T08:33:13.004Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							577000
+						],
+						[
+							181000,
+							578000
+						],
+						[
+							180000,
+							578000
+						],
+						[
+							180000,
+							577000
+						],
+						[
+							181000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_180000_577000.COPC.LAZ",
+				"size": 224212890,
+				"mtime": "2026-10-20T08:33:12.307Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							579000
+						],
+						[
+							181000,
+							580000
+						],
+						[
+							180000,
+							580000
+						],
+						[
+							180000,
+							579000
+						],
+						[
+							181000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_180000_579000.COPC.LAZ",
+				"size": 238412491,
+				"mtime": "2026-10-20T08:33:18.115Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							578000
+						],
+						[
+							180000,
+							579000
+						],
+						[
+							179000,
+							579000
+						],
+						[
+							179000,
+							578000
+						],
+						[
+							180000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_179000_578000.COPC.LAZ",
+				"size": 202185560,
+				"mtime": "2026-10-20T08:31:08.867Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							576000
+						],
+						[
+							181000,
+							577000
+						],
+						[
+							180000,
+							577000
+						],
+						[
+							180000,
+							576000
+						],
+						[
+							181000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_180000_576000.COPC.LAZ",
+				"size": 201870272,
+				"mtime": "2026-10-20T08:33:17.622Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							577000
+						],
+						[
+							180000,
+							578000
+						],
+						[
+							179000,
+							578000
+						],
+						[
+							179000,
+							577000
+						],
+						[
+							180000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_179000_577000.COPC.LAZ",
+				"size": 224620271,
+				"mtime": "2026-10-20T08:31:02.384Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							579000
+						],
+						[
+							180000,
+							580000
+						],
+						[
+							179000,
+							580000
+						],
+						[
+							179000,
+							579000
+						],
+						[
+							180000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_179000_579000.COPC.LAZ",
+				"size": 205197381,
+				"mtime": "2026-10-20T08:31:15.970Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							577000
+						],
+						[
+							183000,
+							578000
+						],
+						[
+							182000,
+							578000
+						],
+						[
+							182000,
+							577000
+						],
+						[
+							183000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_577000.COPC.LAZ",
+				"size": 396509364,
+				"mtime": "2026-10-20T08:38:40.918Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							576000
+						],
+						[
+							182000,
+							577000
+						],
+						[
+							181000,
+							577000
+						],
+						[
+							181000,
+							576000
+						],
+						[
+							182000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_181000_576000.COPC.LAZ",
+				"size": 212849338,
+				"mtime": "2026-10-20T08:35:38.072Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							577000
+						],
+						[
+							184000,
+							578000
+						],
+						[
+							183000,
+							578000
+						],
+						[
+							183000,
+							577000
+						],
+						[
+							184000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_577000.COPC.LAZ",
+				"size": 415329863,
+				"mtime": "2026-10-20T08:41:50.299Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							576000
+						],
+						[
+							183000,
+							577000
+						],
+						[
+							182000,
+							577000
+						],
+						[
+							182000,
+							576000
+						],
+						[
+							183000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_576000.COPC.LAZ",
+				"size": 375118945,
+				"mtime": "2026-10-20T08:38:38.200Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							577000
+						],
+						[
+							182000,
+							578000
+						],
+						[
+							181000,
+							578000
+						],
+						[
+							181000,
+							577000
+						],
+						[
+							182000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_181000_577000.COPC.LAZ",
+				"size": 258236816,
+				"mtime": "2026-10-20T08:35:45.444Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							578000
+						],
+						[
+							184000,
+							579000
+						],
+						[
+							183000,
+							579000
+						],
+						[
+							183000,
+							578000
+						],
+						[
+							184000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_578000.COPC.LAZ",
+				"size": 465262196,
+				"mtime": "2026-10-20T08:41:51.966Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							578000
+						],
+						[
+							182000,
+							579000
+						],
+						[
+							181000,
+							579000
+						],
+						[
+							181000,
+							578000
+						],
+						[
+							182000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_181000_578000.COPC.LAZ",
+				"size": 326013980,
+				"mtime": "2026-10-20T08:35:50.931Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							578000
+						],
+						[
+							183000,
+							579000
+						],
+						[
+							182000,
+							579000
+						],
+						[
+							182000,
+							578000
+						],
+						[
+							183000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_578000.COPC.LAZ",
+				"size": 400390888,
+				"mtime": "2026-10-20T08:38:43.305Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							579000
+						],
+						[
+							184000,
+							580000
+						],
+						[
+							183000,
+							580000
+						],
+						[
+							183000,
+							579000
+						],
+						[
+							184000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_579000.COPC.LAZ",
+				"size": 380952282,
+				"mtime": "2026-10-20T08:41:49.701Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							579000
+						],
+						[
+							182000,
+							580000
+						],
+						[
+							181000,
+							580000
+						],
+						[
+							181000,
+							579000
+						],
+						[
+							182000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_181000_579000.COPC.LAZ",
+				"size": 282076687,
+				"mtime": "2026-10-20T08:35:49.740Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							579000
+						],
+						[
+							183000,
+							580000
+						],
+						[
+							182000,
+							580000
+						],
+						[
+							182000,
+							579000
+						],
+						[
+							183000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_579000.COPC.LAZ",
+				"size": 364514454,
+				"mtime": "2026-10-20T08:38:37.514Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							580000
+						],
+						[
+							184000,
+							581000
+						],
+						[
+							183000,
+							581000
+						],
+						[
+							183000,
+							580000
+						],
+						[
+							184000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_580000.COPC.LAZ",
+				"size": 406754773,
+				"mtime": "2026-10-20T08:41:53.591Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							580000
+						],
+						[
+							183000,
+							581000
+						],
+						[
+							182000,
+							581000
+						],
+						[
+							182000,
+							580000
+						],
+						[
+							183000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_580000.COPC.LAZ",
+				"size": 409996400,
+				"mtime": "2026-10-20T08:38:52.811Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							581000
+						],
+						[
+							183000,
+							582000
+						],
+						[
+							182000,
+							582000
+						],
+						[
+							182000,
+							581000
+						],
+						[
+							183000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_581000.COPC.LAZ",
+				"size": 622314042,
+				"mtime": "2026-10-20T08:39:01.617Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							578000
+						],
+						[
+							185000,
+							579000
+						],
+						[
+							184000,
+							579000
+						],
+						[
+							184000,
+							578000
+						],
+						[
+							185000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_578000.COPC.LAZ",
+				"size": 339889809,
+				"mtime": "2026-10-20T08:44:19.616Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							579000
+						],
+						[
+							186000,
+							580000
+						],
+						[
+							185000,
+							580000
+						],
+						[
+							185000,
+							579000
+						],
+						[
+							186000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_579000.COPC.LAZ",
+				"size": 272831605,
+				"mtime": "2026-10-20T08:47:01.120Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							577000
+						],
+						[
+							186000,
+							578000
+						],
+						[
+							185000,
+							578000
+						],
+						[
+							185000,
+							577000
+						],
+						[
+							186000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_577000.COPC.LAZ",
+				"size": 401214372,
+				"mtime": "2026-10-20T08:46:58.167Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							579000
+						],
+						[
+							185000,
+							580000
+						],
+						[
+							184000,
+							580000
+						],
+						[
+							184000,
+							579000
+						],
+						[
+							185000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_579000.COPC.LAZ",
+				"size": 274816400,
+				"mtime": "2026-10-20T08:44:20.214Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							580000
+						],
+						[
+							185000,
+							581000
+						],
+						[
+							184000,
+							581000
+						],
+						[
+							184000,
+							580000
+						],
+						[
+							185000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_580000.COPC.LAZ",
+				"size": 342932659,
+				"mtime": "2026-10-20T08:44:29.606Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							577000
+						],
+						[
+							185000,
+							578000
+						],
+						[
+							184000,
+							578000
+						],
+						[
+							184000,
+							577000
+						],
+						[
+							185000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_577000.COPC.LAZ",
+				"size": 260347706,
+				"mtime": "2026-10-20T08:44:13.795Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							580000
+						],
+						[
+							186000,
+							581000
+						],
+						[
+							185000,
+							581000
+						],
+						[
+							185000,
+							580000
+						],
+						[
+							186000,
+							580000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_580000.COPC.LAZ",
+				"size": 312115330,
+				"mtime": "2026-10-20T08:47:07.760Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							581000
+						],
+						[
+							185000,
+							582000
+						],
+						[
+							184000,
+							582000
+						],
+						[
+							184000,
+							581000
+						],
+						[
+							185000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_581000.COPC.LAZ",
+				"size": 251058845,
+				"mtime": "2026-10-20T08:44:27.860Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							581000
+						],
+						[
+							186000,
+							582000
+						],
+						[
+							185000,
+							582000
+						],
+						[
+							185000,
+							581000
+						],
+						[
+							186000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_581000.COPC.LAZ",
+				"size": 233805708,
+				"mtime": "2026-10-20T08:47:06.283Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							582000
+						],
+						[
+							185000,
+							583000
+						],
+						[
+							184000,
+							583000
+						],
+						[
+							184000,
+							582000
+						],
+						[
+							185000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_582000.COPC.LAZ",
+				"size": 208716071,
+				"mtime": "2026-10-20T08:44:34.871Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							582000
+						],
+						[
+							184000,
+							583000
+						],
+						[
+							183000,
+							583000
+						],
+						[
+							183000,
+							582000
+						],
+						[
+							184000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_582000.COPC.LAZ",
+				"size": 382518070,
+				"mtime": "2026-10-20T08:42:04.517Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							186000,
+							582000
+						],
+						[
+							186000,
+							583000
+						],
+						[
+							185000,
+							583000
+						],
+						[
+							185000,
+							582000
+						],
+						[
+							186000,
+							582000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_185000_582000.COPC.LAZ",
+				"size": 200877798,
+				"mtime": "2026-10-20T08:47:12.500Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							581000
+						],
+						[
+							184000,
+							582000
+						],
+						[
+							183000,
+							582000
+						],
+						[
+							183000,
+							581000
+						],
+						[
+							184000,
+							581000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_581000.COPC.LAZ",
+				"size": 406053320,
+				"mtime": "2026-10-20T08:42:04.596Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							579000
+						],
+						[
+							179000,
+							580000
+						],
+						[
+							178000,
+							580000
+						],
+						[
+							178000,
+							579000
+						],
+						[
+							179000,
+							579000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_178000_579000.COPC.LAZ",
+				"size": 224656822,
+				"mtime": "2026-10-20T08:29:02.301Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							577000
+						],
+						[
+							179000,
+							578000
+						],
+						[
+							178000,
+							578000
+						],
+						[
+							178000,
+							577000
+						],
+						[
+							179000,
+							577000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_178000_577000.COPC.LAZ",
+				"size": 227138454,
+				"mtime": "2026-10-20T08:28:54.970Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							578000
+						],
+						[
+							179000,
+							579000
+						],
+						[
+							178000,
+							579000
+						],
+						[
+							178000,
+							578000
+						],
+						[
+							179000,
+							578000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_178000_578000.COPC.LAZ",
+				"size": 213459697,
+				"mtime": "2026-10-20T08:29:02.325Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							576000
+						],
+						[
+							185000,
+							577000
+						],
+						[
+							184000,
+							577000
+						],
+						[
+							184000,
+							576000
+						],
+						[
+							185000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_576000.COPC.LAZ",
+				"size": 182851764,
+				"mtime": "2026-10-20T08:44:19.873Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							183000,
+							575000
+						],
+						[
+							183000,
+							576000
+						],
+						[
+							182000,
+							576000
+						],
+						[
+							182000,
+							575000
+						],
+						[
+							183000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_182000_575000.COPC.LAZ",
+				"size": 271391324,
+				"mtime": "2026-10-20T08:38:29.066Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							185000,
+							575000
+						],
+						[
+							185000,
+							576000
+						],
+						[
+							184000,
+							576000
+						],
+						[
+							184000,
+							575000
+						],
+						[
+							185000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_184000_575000.COPC.LAZ",
+				"size": 207084128,
+				"mtime": "2026-10-20T08:44:20.761Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							575000
+						],
+						[
+							184000,
+							576000
+						],
+						[
+							183000,
+							576000
+						],
+						[
+							183000,
+							575000
+						],
+						[
+							184000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_575000.COPC.LAZ",
+				"size": 275124742,
+				"mtime": "2026-10-20T08:41:34.752Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							184000,
+							576000
+						],
+						[
+							184000,
+							577000
+						],
+						[
+							183000,
+							577000
+						],
+						[
+							183000,
+							576000
+						],
+						[
+							184000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_183000_576000.COPC.LAZ",
+				"size": 316456068,
+				"mtime": "2026-10-20T08:41:39.153Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							181000,
+							575000
+						],
+						[
+							181000,
+							576000
+						],
+						[
+							180000,
+							576000
+						],
+						[
+							180000,
+							575000
+						],
+						[
+							181000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_180000_575000.COPC.LAZ",
+				"size": 194174685,
+				"mtime": "2026-10-20T08:33:17.136Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							182000,
+							575000
+						],
+						[
+							182000,
+							576000
+						],
+						[
+							181000,
+							576000
+						],
+						[
+							181000,
+							575000
+						],
+						[
+							182000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_181000_575000.COPC.LAZ",
+				"size": 224866765,
+				"mtime": "2026-10-20T08:35:38.936Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							575000
+						],
+						[
+							180000,
+							576000
+						],
+						[
+							179000,
+							576000
+						],
+						[
+							179000,
+							575000
+						],
+						[
+							180000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_179000_575000.COPC.LAZ",
+				"size": 193555553,
+				"mtime": "2026-10-20T08:31:05.028Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							575000
+						],
+						[
+							179000,
+							576000
+						],
+						[
+							178000,
+							576000
+						],
+						[
+							178000,
+							575000
+						],
+						[
+							179000,
+							575000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_178000_575000.COPC.LAZ",
+				"size": 229271431,
+				"mtime": "2026-10-20T08:28:53.903Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							179000,
+							576000
+						],
+						[
+							179000,
+							577000
+						],
+						[
+							178000,
+							577000
+						],
+						[
+							178000,
+							576000
+						],
+						[
+							179000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_178000_576000.COPC.LAZ",
+				"size": 212262780,
+				"mtime": "2026-10-20T08:28:53.856Z",
+				"sha256": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[
+							180000,
+							576000
+						],
+						[
+							180000,
+							577000
+						],
+						[
+							179000,
+							577000
+						],
+						[
+							179000,
+							576000
+						],
+						[
+							180000,
+							576000
+						]
+					]
+				]
+			},
+			"properties": {
+				"file": "https://fsn1.your-objectstorage.com/hwh-ahn/AHN6/01_LAZ/AHN6_2026_C_179000_576000.COPC.LAZ",
+				"size": 208371133,
+				"mtime": "2026-10-20T08:31:06.655Z",
+				"sha256": null
+			}
+		}
+	],
+	"crs": {
+		"type": "name",
+		"properties": {
+			"name": "urn:ogc:def:crs:EPSG::28992"
+		}
+	},
+	"name": "Puntenwolk (1×1 km, COPC)"
+}

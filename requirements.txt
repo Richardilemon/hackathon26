@@ -1,0 +1,12 @@
+numpy>=2.0
+pandas>=2.2
+geopandas>=1.0
+shapely>=2.0
+pyogrio>=0.9
+pyproj>=3.6
+rasterio>=1.4
+laspy[lazrs]>=2.5
+requests>=2.31
+opencv-python-headless>=4.9
+scipy>=1.12
+matplotlib>=3.8

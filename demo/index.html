@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facade Intelligence demo</title>
+<meta name="claude:search" content="An interactive map of one residential block on an aerial photo, where every building is coloured by an overheating score and opens a building passport when clicked. The passport shows windows found on each wall, glass by compass direction, roof space for solar panels or a green roof, tree shade and suggested actions. Similar to a building energy label viewer or a neighbourhood heat-risk map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1420);--plane:light-dark(#f3f4f6,#161c2b);--ink:light-dark(#14213d,#e9edf5);--soft:light-dark(#566079,#a3acc0);--line:light-dark(#e3e6ec,#2a3246);--heat:light-dark(#c2410c,#f0763f);--cool:light-dark(#1f5fa8,#5b9be0);--grow:light-dark(#2f7d32,#5cb85f);--band:#14213d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cool);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.tabs{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:8px 20px;background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.tabs b{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;margin-right:auto}
+.tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:var(--ink);text-decoration:none;border-radius:8px;font-weight:500}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+</style>
+<nav class="tabs" aria-label="Pages"><b>Facade Intelligence · Leeuwarden 2026</b><a href="index.html" aria-current="page">Heat &amp; façades</a><a href="roofs.html">Solar roofs</a></nav>
+
+<style>
+.top{background:var(--band);color:#f4f6fb;padding:28px 0 22px}
+.top h1{font-size:clamp(28px,4.4vw,46px);max-width:22ch}
+.top p{color:#c4cbe0;max-width:68ch;margin:10px 0 0}
+.figs{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:20px}
+.figs div{font-size:14px;color:#c4cbe0}
+.figs b{display:block;font:600 28px/1.1 "Space Grotesk",sans-serif;color:#fff}
+.figs .hot b{color:#ff9a66}
+</style>
+<header class="top">
+  <div class="wrap">
+    <h1 id="headline">37 of 286 homes in this block let in about twice the summer sun</h1>
+    <p><span id="story"></span><span id="nums">These homes have 0.09 m² of sun-facing glass per m² of floor, against 0.05 m² for the rest. </span>Every building in this Leeuwarden block has a heat and energy passport built from the 2026 aerial photos, the AHN6 lidar scan and 3DBAG. Click a building to open it.</p>
+    <div class="figs" id="figs">
+      <div><b>489</b>buildings</div>
+      <div><b>1,339</b>walls read from the oblique photos</div>
+      <div><b>2,515</b>windows outlined by SAM 3</div>
+      <div><b>9,004 m²</b>roof ready for solar</div>
+      <div><b>129</b>flat roofs that could go green</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.status{background:light-dark(#fff4ec,#2a1a12);border-bottom:1px solid var(--line);font-size:14px;padding:10px 0}
+.status b{color:var(--heat)}
+</style>
+<div class="status"><div class="wrap" id="status"></div></div>
+
+<style>
+.app{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;padding:22px 0 30px}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:none;padding:0 14px;min-height:44px;cursor:pointer;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.zoom{display:flex;gap:6px;margin-left:auto}
+.zoom button{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;font-size:20px}
+.mapbox{position:relative;border-radius:12px;overflow:hidden;background:var(--plane);aspect-ratio:1;touch-action:none}
+#map{width:100%;height:100%;display:block;cursor:grab}
+#map path{vector-effect:non-scaling-stroke;stroke:#fff;stroke-width:.7;cursor:pointer}
+#map path.sel{stroke:#111;stroke-width:3}
+#map path:hover{stroke:#111;stroke-width:2}
+.tip{position:absolute;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;box-shadow:0 2px 10px rgba(0,0,0,.18);display:none;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:13px;color:var(--soft);margin-top:10px}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.legend .ramp{display:flex;flex-wrap:wrap;gap:4px 8px}
+.legend .ramp span{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:56px}
+.legend .ramp i{width:38px;margin:0}
+</style>
+<main class="wrap app">
+  <section aria-label="Map">
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Colour the map by" id="modes"></div>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Show whole block">⤢</button></div>
+    </div>
+    <div class="mapbox" id="mapbox">
+      <svg id="map" viewBox="0 0 320 320" role="img" aria-label="Aerial photo of the block with buildings coloured"><image href="ortho.jpg" x="0" y="0" width="320" height="320" preserveAspectRatio="none"/><g id="blds"></g></svg>
+      <div class="tip" id="tip"></div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+<style>
+.panel{border:1px solid var(--line);border-radius:12px;padding:18px 18px 20px;align-self:start}
+.panel h2{font-size:24px}
+.sub{color:var(--soft);font-size:14px;margin:4px 0 12px}
+.rank{list-style:none;margin:0;padding:0}
+.rank button{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3em;gap:10px;align-items:center;width:100%;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:8px 2px;min-height:44px;cursor:pointer}
+.rank button:hover{background:var(--plane)}
+.rank .no{color:var(--soft);font-size:14px}
+.rank .t{font-size:15px}
+.rank .t small{display:block;color:var(--soft);font-size:13px}
+.rank .track{height:6px;background:var(--plane);border-radius:3px;margin-top:4px}
+.rank .track span{display:block;height:6px;border-radius:3px;background:var(--heat)}
+.rank .s{font:600 18px "Space Grotesk",sans-serif;text-align:right}
+.back{border:1px solid var(--line);background:none;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer;margin-bottom:12px}
+.score{display:flex;align-items:baseline;gap:12px;margin:6px 0 2px}
+.score b{font:600 52px/1 "Space Grotesk",sans-serif;color:var(--heat)}
+.score span{color:var(--soft);font-size:14px}
+.meter{height:10px;border-radius:5px;background:var(--plane);margin:8px 0 4px;position:relative}
+.meter span{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--heat)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0;font-size:13px;color:var(--soft)}
+.facts b{display:block;font-size:17px;color:var(--ink)}
+.panel h3{font-size:17px;margin:18px 0 8px}
+.walls{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.walls figure{margin:0;font-size:12px;color:var(--soft);text-align:center}
+.walls svg{display:block;margin:0 auto 4px}
+.dirs{display:grid;gap:3px;font-size:13px}
+.dirs div{display:grid;grid-template-columns:2.4em minmax(0,1fr) 7.5em;gap:8px;align-items:center}
+.dirs .tr{height:10px;background:var(--plane);border-radius:3px}
+.dirs .tr span{display:block;height:10px;border-radius:3px}
+.acts{margin:0;padding-left:20px}
+.acts li{margin:4px 0}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+</style>
+  <aside class="panel" id="panel" aria-live="polite"><p class="sub">Loading the block…</p></aside>
+</main>
+
+<style>
+.how{background:var(--plane);padding:34px 0 38px}
+.how h2{font-size:clamp(24px,3vw,32px);max-width:30ch}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.steps li{background:var(--bg);border-radius:12px;padding:16px}
+.steps b{display:block;font:600 17px/1.2 "Space Grotesk",sans-serif;margin-bottom:6px}
+.steps p{margin:0;font-size:14px;color:var(--soft)}
+.steps .eu{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:var(--cool);border:1px solid currentColor;border-radius:999px;padding:1px 8px}
+.checks{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:22px}
+.checks div{font-size:14px;color:var(--soft);max-width:30ch}
+.checks b{display:block;font:600 26px/1.1 "Space Grotesk",sans-serif;color:var(--ink)}
+details{margin-top:22px;font-size:14px;max-width:80ch}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+</style>
+<section class="how">
+  <div class="wrap">
+    <h2>How a passport is made, from open Dutch data</h2>
+    <ol class="steps">
+      <li><b>3DBAG walls and roofs</b><p>Every outer wall and roof face of the block, as LoD2.2 3D models, fetched live from the 3DBAG API.</p></li>
+      <li><b>Walls cut from oblique photos</b><p>The camera model puts each 3D wall on the 19 March 2026 oblique photos and keeps the clearest view. Each wall is straightened to 3 cm per pixel. Parts hidden by trees or houses are masked using the AHN6 surface.</p></li>
+      <li><b>Windows and glass per wall</b><p>SAM 3 outlines every window on the straightened walls, so glass is measured in m². Mistral Large 3 counts them again, and walls where the two disagree get a flag. A block of about 1,400 walls takes minutes on one GPU.</p><span class="eu">SAM 3 + Mistral Large 3 on Nebul · EU</span></li>
+      <li><b>Roof and shade from AHN6</b><p>The 2026 lidar points and 5 cm photos give the roof still free for panels (after edge strips, obstacles, skylights and existing panels), flat roof for greening, and trees in front of the sunny walls.</p></li>
+      <li><b>Score and actions</b><p>Summer sun on the glass and the roof, per m² of floor, minus tree shade, gives a 0–100 score. Each passport then lists what would help most.</p></li>
+    </ol>
+    <div class="checks">
+      <div><b>10–30 cm</b>3DBAG roof edges land this close to the real edges in all four oblique camera directions</div>
+      <div><b>0.5° / 0.2°</b>median gap between our roof direction and slope (AHN6, 2026) and 3DBAG's (AHN5)</div>
+      <div><b>Under a minute</b>to analyse a block's roofs straight from the online point cloud</div>
+    </div>
+    <details>
+      <summary>How the score is worked out</summary>
+      <p>Score = 100 × (0.55 × sun-facing glass + 0.30 × roof heat + 0.15 × lack of tree shade). Each part runs from 0 to 1. <b>Sun-facing glass</b> is the glass m² on each wall times the summer sun on that compass direction (south-west 1.05, south and west 1.0, north 0.3), reduced where trees shade the wall. It is divided by the floor area and capped at 0.20 m² per m². <b>Roof heat</b> is flat roof (fully) plus pitched roof (60 %) per m² of footprint, spread over the number of floors. <b>Tree shade</b> is the share of the 1–8 m strip in front of the sunny walls where the AHN6 surface is more than 3 m above the ground and outside a building.</p>
+      <p>This score ranks buildings within one neighbourhood for a first visit. It is not a TOjuli or NTA 8800 calculation, and it says nothing about who lives inside. That third part of the area–building–occupant view is for GGD and care partners to add.</p>
+    </details>
+  </div>
+</section>
+
+<style>
+.foot{padding:22px 0 34px;font-size:13px;color:var(--soft)}
+.foot p{margin:4px 0;max-width:90ch}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <p>Data: 3DBAG (TU Delft 3D geoinformation, CC BY 4.0) · AHN6 2026 point cloud · Beeldmateriaal Nederland 2026 orthophoto (RGB and CIR) · 2026 oblique photo pilot, used under the hackathon licence · street photos from Mapillary (CC BY-SA 4.0) · windows outlined by Meta SAM 3 (SAM License) and checked by Mistral Large 3 on Nebul. No oblique image pixels are on this page, only what was measured from them.</p>
+    <p>Incognito × BZK hackathon “AI in Vision”, Leeuwarden, 11–12 December 2026. Team Facade Intelligence.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (v, d = 0) => v == null ? "–" : Number(v).toLocaleString("en-GB", {maximumFractionDigits: d, minimumFractionDigits: d});
+const cssv = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const DIRS = ["N","NE","E","SE","S","SW","W","NW"];
+const SUNNY = new Set(["SE","S","SW","W"]);
+const dirOf = f => DIRS[Math.floor(((f + 22.5) % 360) / 45)];
+
+const MODES = {
+  heat:  {label:"Heat risk", bins:[20,35,50,65], cols:["#fde5d4","#f8b48a","#ee7d45","#c2410c","#7a2908"], val:b => b.hs, names:["under 20","20–35","35–50","50–65","65+"], none:"shed or garage, or walls not seen"},
+  solar: {label:"Solar roof", bins:[10,20,35,50], cols:["#cce3fd","#84b9f3","#338ced","#1b64be","#0e3d7e"], val:b => b.sol, names:["under 10 m²","10–20","20–35","35–50","50+ m²"], none:"no data"},
+  green: {label:"Green roof", bins:[0.5], cols:["#d9d9d9","#2f7d32"], val:b => b.gc, names:["no","flat roof that could go green"], none:"no data"},
+  walls: {label:"Walls read", bins:[1,2,3], cols:["#e3e6ec","#9dc8f7","#338ced","#0f4a96"], val:b => b.walls.length, names:["none","1 wall","2 walls","3 or more"], none:""}
+};
+let mode = "heat", B = [], sel = null;
+
+const colour = b => {
+  const m = MODES[mode], v = m.val(b);
+  if (v == null) return null;
+  let i = 0; while (i < m.bins.length && v >= m.bins[i]) i++;
+  return m.cols[i];
+};
+
+$("#modes").innerHTML = Object.entries(MODES).map(([k, m]) => `<button data-m="${k}" aria-pressed="${k === mode}">${m.label}</button>`).join("");
+
+function legend() {
+  const m = MODES[mode];
+  $("#legend").innerHTML = `<span class="ramp">${m.cols.map((c, i) => `<span><i style="background:${c}"></i>${esc(m.names[i])}</span>`).join("")}</span>` +
+    (m.none ? `<span><i style="background:transparent;border:1.5px solid #fff;outline:1px solid #999"></i>${esc(m.none)}</span>` : "");
+}
+
+function paint() {
+  for (const el of document.querySelectorAll("#blds path")) {
+    const b = B[el.dataset.i], c = colour(b);
+    el.style.fill = c || "transparent";
+    el.style.fillOpacity = c ? 0.8 : 0;
+    el.classList.toggle("sel", sel === b);
+  }
+  legend();
+}
+
+const pathOf = b => b.p.map(poly => poly.map(r => "M" + r.map(p => p.join(",")).join("L") + "Z").join("")).join("");
+
+/* ---------- map pan & zoom ---------- */
+const svg = $("#map");
+let MW = 320, MH = 320, vb = [0, 0, MW, MH];
+const setVB = () => svg.setAttribute("viewBox", vb.map(v => v.toFixed(2)).join(" "));
+function zoomAt(f, cx = vb[0] + vb[2] / 2, cy = vb[1] + vb[3] / 2) {
+  const w = Math.min(MW, Math.max(30, vb[2] * f)), h = w * MH / MW;
+  vb = [cx - (cx - vb[0]) * w / vb[2], cy - (cy - vb[1]) * h / vb[3], w, h];
+  vb[0] = Math.min(Math.max(vb[0], 0), MW - w); vb[1] = Math.min(Math.max(vb[1], 0), MH - h);
+  setVB();
+}
+const toMap = e => { const r = svg.getBoundingClientRect(); return [vb[0] + (e.clientX - r.left) / r.width * vb[2], vb[1] + (e.clientY - r.top) / r.height * vb[3]]; };
+svg.addEventListener("wheel", e => { e.preventDefault(); const [x, y] = toMap(e); zoomAt(e.deltaY > 0 ? 1.2 : 1 / 1.2, x, y); }, {passive:false});
+let drag = null, moved = 0;
+svg.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY, vb[0], vb[1]]; moved = 0; });
+window.addEventListener("pointermove", e => {
+  if (!drag) return;
+  const r = svg.getBoundingClientRect(), dx = (e.clientX - drag[0]) / r.width * vb[2], dy = (e.clientY - drag[1]) / r.height * vb[3];
+  moved = Math.max(moved, Math.abs(e.clientX - drag[0]) + Math.abs(e.clientY - drag[1]));
+  if (moved > 4) { vb[0] = Math.min(Math.max(drag[2] - dx, 0), MW - vb[2]); vb[1] = Math.min(Math.max(drag[3] - dy, 0), MH - vb[3]); setVB(); }
+});
+window.addEventListener("pointerup", () => { drag = null; });
+$("#zin").onclick = () => zoomAt(1 / 1.5);
+$("#zout").onclick = () => zoomAt(1.5);
+$("#zreset").onclick = () => { vb = [0, 0, MW, MH]; setVB(); };
+
+/* ---------- tooltip ---------- */
+const tip = $("#tip");
+$("#blds").addEventListener("pointermove", e => {
+  const el = e.target.closest("path"); if (!el) return;
+  const b = B[el.dataset.i], r = $("#mapbox").getBoundingClientRect();
+  tip.innerHTML = `<b>${b.hs == null ? "No score" : "Heat " + b.hs}</b> · built ${esc(b.yr ?? "?")} · ${fmt(b.sol)} m² solar roof`;
+  tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX - r.left + 14, r.width - tip.offsetWidth - 6) + "px";
+  tip.style.top = (e.clientY - r.top + 14) + "px";
+});
+$("#blds").addEventListener("pointerleave", () => { tip.style.display = "none"; });
+$("#blds").addEventListener("click", e => { const el = e.target.closest("path"); if (el && moved <= 4) open(B[el.dataset.i]); });
+
+/* ---------- panel ---------- */
+function list() {
+  sel = null; paint();
+  const top = B.filter(b => b.hs != null).sort((a, b) => b.hs - a.hs).slice(0, 10);
+  $("#panel").innerHTML = `<h2>Ten buildings to visit first</h2>
+    <p class="sub">Highest heat score of the ${B.filter(b => b.hs != null).length} scored buildings. Sheds and garages are left out. Tap a row or a building on the map.</p>
+    <ol class="rank">${top.map((b, i) => `<li><button data-id="${esc(b.id)}"><span class="no">${i + 1}</span>
+      <span class="t">${esc(b.fl)} floor${b.fl > 1 ? "s" : ""}, built ${esc(b.yr ?? "?")}<small>${esc(b.dr.join(" · ") || "–")}</small><span class="track"><span style="width:${b.hs}%"></span></span></span>
+      <span class="s">${b.hs}</span></button></li>`).join("")}</ol>`;
+}
+
+function wallSVG(w, s) {
+  const W = Math.max(8, w.w * s), H = Math.max(8, w.h * s), sunny = SUNNY.has(dirOf(w.f));
+  const glass = sunny ? cssv("--heat") : cssv("--cool");
+  const boxes = (w.bx || []).map(([x, y, bw, bh, k]) => `<rect x="${(x * W).toFixed(1)}" y="${(y * H).toFixed(1)}" width="${(bw * W).toFixed(1)}" height="${(bh * H).toFixed(1)}" ${k === "solid_door" || k === "garage_door" ? `fill="none" stroke="${cssv("--soft")}" stroke-width="1.5"` : `fill="${glass}"`} rx="1"/>`).join("");
+  return `<figure><svg width="${W.toFixed(0)}" height="${H.toFixed(0)}" viewBox="0 0 ${W.toFixed(1)} ${H.toFixed(1)}" aria-hidden="true"><rect width="100%" height="100%" fill="${cssv("--plane")}" stroke="${cssv("--line")}"/>${boxes}</svg>
+    ${dirOf(w.f)} · ${w.g == null ? "blank or unclear" : w.n + " win · " + Math.round(w.g * 100) + "%"}${w.mc != null && Math.abs(w.mc - w.n) >= 3 ? `<br><span title="Mistral counted ${w.mc}">check: Mistral ${w.mc}</span>` : ""}</figure>`;
+}
+
+function open(b) {
+  sel = b; paint();
+  const walls = b.walls, maxW = Math.max(1, ...walls.map(w => w.w)), maxH = Math.max(1, ...walls.map(w => w.h));
+  const s = Math.min(14, 300 / Math.max(maxW * Math.min(walls.length, 3), 1), 110 / maxH);
+  const dir = Object.fromEntries(DIRS.map(d => [d, [0, 0]]));
+  walls.forEach(w => { const d = dirOf(w.f); dir[d][0] += (w.g || 0) * w.a; dir[d][1] += w.a; });
+  const maxG = Math.max(0.1, ...DIRS.map(d => dir[d][0]));
+  const seen = b.wo ? Math.round(100 * Math.min(1, b.ws / b.wo)) : null;
+  $("#panel").innerHTML = `<button class="back" id="back">← Ten to visit first</button>
+    <h2>Building ${esc(b.id.slice(-6))}</h2>
+    <p class="sub">BAG pand ${esc(b.id)} · ${esc(b.rt || "")} roof</p>
+    ${b.hs == null ? `<p>${b.ob_ ? "A shed, garage or storage box (under 30 m² and under 4.5 m high), so it gets no heat score." : "No wall of this building is seen clearly enough in the photos, so it has no score."}</p>` :
+      `<div class="score"><b>${b.hs}</b><span>heat score out of 100<br>${esc(b.dr.length ? "mainly " + b.dr.join(" and ") : "")}</span></div>
+       <div class="meter"><span style="width:${b.hs}%"></span></div>`}
+    <div class="facts"><div><b>${esc(b.yr ?? "–")}</b>built</div><div><b>${esc(b.fl ?? "–")}</b>floors</div><div><b>${fmt(b.hm, 1)} m</b>high</div><div><b>${fmt(b.fa)} m²</b>floor</div></div>
+    <h3>Walls the photos see (${walls.length})</h3>
+    ${walls.length ? `<div class="walls">${walls.map(w => wallSVG(w, s)).join("")}</div>
+      <p class="note">${seen == null ? "" : seen + "% of the outer wall area is seen. "}Windows on sun-facing walls are orange, others blue. Walls and windows are drawn to scale from SAM 3's outlines.</p>` : `<p class="note">None seen clearly enough.</p>`}
+    <h3>Glass by direction</h3>
+    <div class="dirs">${DIRS.map(d => `<div><span>${d}</span><span class="tr"><span style="width:${100 * dir[d][0] / maxG}%;background:${SUNNY.has(d) ? "var(--heat)" : "var(--cool)"}"></span></span><span>${dir[d][1] ? fmt(dir[d][0], 1) + " of " + fmt(dir[d][1]) + " m²" : "not seen"}</span></div>`).join("")}</div>
+    <h3>Roof</h3>
+    <div class="facts">${b.pv != null
+      ? `<div><b>${fmt(b.sol)} m²</b>free for new panels</div><div><b>${fmt(b.pv)} m²</b>already has panels</div>`
+      : `<div><b>${fmt(b.sol)} m²</b>solar-ready</div><div><b>${b.sol ? fmt(b.sol * 0.2, 1) + " kWp" : "–"}</b>possible</div>`}<div><b>${fmt(b.uf)} m²</b>flat, could go green</div><div><b>${fmt(b.ob)}</b>obstacles</div></div>
+    ${b.pv != null ? `<p class="note" style="margin-top:0">Free area is after edge strips, obstacles, skylights and existing panels. <a href="roofs.html">Full roof breakdown</a>.</p>` : ""}
+    <h3>Shade and street check</h3>
+    <p class="note" style="margin-top:0">${b.ts == null ? "No wall in full sun is seen, so tree shade is not measured." : "Trees cover " + Math.round(b.ts * 100) + "% of the strip in front of the sunny walls."} ${b.sv ? `${b.sv} Mapillary street photo${b.sv > 1 ? "s" : ""} look at these walls. They check the ground-floor windows that trees and cars hide. <a href="https://www.mapillary.com/app/?pKey=${encodeURIComponent(b.sb)}">Open the nearest one</a>.` : "No Mapillary street photo looks at these walls yet."}</p>
+    <h3>What would help</h3>
+    ${b.ac.length ? `<ul class="acts">${b.ac.map(a => `<li>${esc(a)}</li>`).join("")}</ul>` : `<p class="note">Nothing stands out.</p>`}`;
+  $("#back").onclick = list;
+}
+
+$("#modes").addEventListener("click", e => {
+  const k = e.target.closest("button")?.dataset.m; if (!k) return;
+  mode = k;
+  for (const el of document.querySelectorAll("#modes button")) el.setAttribute("aria-pressed", el.dataset.m === mode);
+  paint();
+});
+$("#panel").addEventListener("click", e => { const id = e.target.closest("button[data-id]")?.dataset.id; if (id) open(B.find(b => b.id === id)); });
+
+const STATUS = {
+  sam_sam3: `<b>How sure are the windows?</b> SAM 3 outlined the windows on every wall, so the glass is measured from the outlines at 3 cm per pixel. Mistral Large 3, running on Nebul in the EU, counted them again as a second opinion. On the first test block, checked by eye on 10 walls, SAM 3 was off by 0.75 windows per wall and Mistral by 0.85. Where Mistral saw three or more windows and SAM none, SAM was right in all 10 walls checked: blank gables, walls behind bare trees, a door. Walls where the two disagree by three or more windows are marked "check".`,
+  mistral: `<b>How sure are the windows?</b> Mistral Large 3, running on Nebul in the EU, counted the windows on every wall in two passes. One pass counts, the other sizes the glass against a metre ruler. On the first test block, checked by eye on 10 walls, it was off by about one window per wall. Treat single walls with care; streets and blocks are a fair picture.`,
+};
+function header(m) {
+  $("#status").innerHTML = STATUS[m.source] || "";
+  MW = m.w; MH = m.h; vb = [0, 0, MW, MH]; setVB();
+  const im = svg.querySelector("image"); im.setAttribute("width", MW); im.setAttribute("height", MH);
+  $("#mapbox").style.aspectRatio = `${MW} / ${MH}`;
+  const r = m.sun_glass_rest ? m.sun_glass_hot / m.sun_glass_rest : null;
+  const times = r == null ? "more" : (r >= 1.85 && r <= 2.15 ? "about twice the" : fmt(r, 1) + " times the");
+  $("#headline").textContent = `${fmt(m.n_hot)} of ${fmt(m.n_scored)} homes in this block let in ${times} summer sun`;
+  $("#story").textContent = m.story || "";
+  if (m.sun_glass_hot != null) $("#nums").textContent = `These homes have ${fmt(m.sun_glass_hot, 2)} m² of sun-facing glass per m² of floor, against ${fmt(m.sun_glass_rest, 2)} m² for the rest. `;
+  $("#figs").innerHTML = [[fmt(m.n_buildings), "buildings"], [fmt(m.n_walls), "walls read from the oblique photos"],
+    [fmt(m.n_windows), m.source === "mistral" ? "windows counted by Mistral" : m.source === "sam_sam3" ? "windows outlined by SAM 3" : "windows found (" + esc(m.source) + ")"],
+    [fmt(m.solar_m2) + " m²", m.roof_source === "solar_roofs" ? "roof still free for solar panels" : "roof ready for solar"], [fmt(m.green_roofs), "flat roofs that could go green"]]
+    .map(([v, l]) => `<div><b>${v}</b>${l}</div>`).join("");
+}
+
+Promise.all([fetch("meta.json").then(r => r.json()).catch(() => null), fetch("buildings.json").then(r => r.json())]).then(([meta, data]) => {
+  if (meta) header(meta);
+  B = data;
+  $("#blds").innerHTML = B.map((b, i) => `<path data-i="${i}" d="${pathOf(b)}"/>`).join("");
+  paint(); list();
+}).catch(() => { $("#panel").innerHTML = `<p class="sub">The building data did not load.</p>`; });
+}
+</script>
+</body>
+</html>
