@@ -33,15 +33,20 @@ class SurfaceModel:
         dsm = np.full(self.H * self.W, -100.0)
         np.maximum.at(dsm, r_[ok] * self.W + c[ok], z[ok])
         dsm = dsm.reshape(self.H, self.W)
-        # fill empty cells (water, dark roofs) with the max of their neighbours, a few passes
-        for _ in range(3):
+        # Fill empty cells with the LOWEST filled neighbour, a few passes. (Max would be wrong: with only
+        # buildings and ground kept, a cell in front of a wall whose points were all cars or hedges is
+        # empty, and filling it from the roof next door builds a fake wall that hides the facade.)
+        for _ in range(4):
             empty = dsm < -50
             if not empty.any():
                 break
-            pad = np.pad(dsm, 1, constant_values=-100)
-            nb = np.max([pad[1 + dy:self.H + 1 + dy, 1 + dx:self.W + 1 + dx]
+            pad = np.pad(np.where(dsm < -50, np.inf, dsm), 1, constant_values=np.inf)
+            nb = np.min([pad[1 + dy:self.H + 1 + dy, 1 + dx:self.W + 1 + dx]
                          for dy in (-1, 0, 1) for dx in (-1, 0, 1)], axis=0)
-            dsm[empty] = nb[empty]
+            fill = empty & np.isfinite(nb)
+            dsm[fill] = nb[fill]
+        if (dsm < -50).any():                   # still empty (large gaps): use the lowest ground height
+            dsm[dsm < -50] = float(np.percentile(dsm[dsm > -50], 1)) if (dsm > -50).any() else 0.0
         self.dsm = dsm
         self.n_points = int(ok.sum())
         self.zmax = float(dsm.max())

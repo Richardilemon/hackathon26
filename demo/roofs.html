@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar roofs · Facade Intelligence</title>
+<meta name="claude:search" content="Interactive map of roof space that can still take solar panels, for every roof surface of a block of buildings, measured from lidar heights and 5 cm aerial photos. Click a building for a step-by-step breakdown from gross roof to net usable area, see which large roofs have no panels yet, and switch the edge-margin rule to see how the totals move. Linked to a second page on window share per façade.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1420);--ink:light-dark(#14213d,#e9edf5);--mute:light-dark(#5b6168,#9aa6a8);--rule:light-dark(#dfe3e6,#24302f);--teal:light-dark(#1f5fa8,#5b9be0);--card:light-dark(#f6f8f8,#121c1e);--use:#f2c230;--obs:#e4572e;--pv:#2f6fdb;--sky:#7fd6e8;--exc:#9aa0a6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.2vw,48px)}h2{font-size:clamp(24px,2.6vw,32px)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:17px;max-width:70ch;color:var(--mute);margin:0}
+.note{font-size:13px;color:var(--mute)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.top{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:10px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.top b{font-weight:600;margin-right:auto}
+.top a{padding:10px 14px;color:var(--ink);text-decoration:none;border-radius:6px;font-weight:500}
+.top a[aria-current]{background:var(--ink);color:var(--bg)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px;border-top:2px solid var(--ink)}
+.kpi{padding:14px 16px 4px 0;border-right:1px solid var(--rule)}.kpi:last-child{border-right:0}
+.kpi b{display:block;font:600 clamp(26px,3vw,38px)/1.1 "Space Grotesk",Inter,sans-serif}
+.kpi span{font-size:13px;color:var(--mute);display:block;margin-top:4px}
+.seg{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-size:14px}
+.seg button{min-height:40px;padding:0 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter;border-radius:6px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.seg button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(2){border-right:0}}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+.mapbox{position:relative;border:1px solid var(--rule);background:#222;height:min(78vh,820px);min-height:420px;overflow:hidden;touch-action:none;cursor:grab}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.mapbox.drag{cursor:grabbing}
+.ctrl{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.ctrl button{width:44px;height:44px;border:0;border-radius:6px;background:rgba(255,255,255,.92);color:#14161a;font:600 20px Inter;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.ctrl button:focus-visible,.legend label:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:14px}
+.legend label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}
+.legend input{width:18px;height:18px;accent-color:var(--teal)}
+.sw{width:14px;height:14px;border-radius:2px;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:#ddd;font-size:14px}
+.bpart{fill:transparent;stroke:#fff;stroke-width:.12;vector-effect:non-scaling-stroke;cursor:pointer}
+.bpart:hover{stroke:var(--use);stroke-width:2}
+.bsel{fill:none;stroke:#fff;stroke-width:3;vector-effect:non-scaling-stroke;pointer-events:none}
+.free{fill:none;stroke:#1ed760;stroke-width:2.5;stroke-dasharray:6 4;vector-effect:non-scaling-stroke;pointer-events:none}
+.panel{border-top:2px solid var(--ink);padding-top:12px}
+.panel h3{font:600 24px/1.15 "Space Grotesk",Inter,sans-serif;margin:0 0 4px}
+.meta{font-size:14px;color:var(--mute);margin:0 0 14px}
+.wf{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.2em;gap:6px 10px;align-items:center;font-size:14px}
+.wf .bar{height:16px;background:var(--card);position:relative;border-radius:2px}
+.wf .bar i{position:absolute;top:0;bottom:0;border-radius:2px}
+.wf .v{text-align:right}.wf .tot{font-weight:600}
+.src{font-size:11px;font-weight:600;padding:1px 5px;border-radius:3px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.src.m{background:#0b5d6322;color:var(--teal)}.src.r{background:#9aa0a633;color:var(--mute)}.src.d{background:#2f6fdb22;color:#2f6fdb}
+.cmp{margin-top:16px;padding:12px 14px;background:var(--card);border-left:3px solid var(--teal);font-size:14px}
+.list{margin-top:22px}
+.list h3{font:600 16px Inter;margin:0 0 8px}
+.list button{display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:8px;width:100%;text-align:left;padding:9px 6px;border:0;border-top:1px solid var(--rule);background:none;color:var(--ink);font:14px Inter;cursor:pointer;min-height:44px;align-items:center}
+.list button:hover,.list button:focus-visible{background:var(--card);outline:none}
+.list small{color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.band.alt{background:var(--card)}
+.vars{width:100%;border-collapse:collapse;font-size:14px;margin-top:16px}
+.vars th,.vars td{text-align:left;padding:8px 10px 8px 0;border-top:1px solid var(--rule);vertical-align:top}
+.vars th{font-weight:600;color:var(--mute);border-top:0}
+.vars code{font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:18px}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps h3{font:600 16px Inter;margin:0 0 6px}.steps p{margin:0 0 8px;font-size:15px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="top"><b>Facade Intelligence · Leeuwarden 2026</b><a href="index.html">Heat &amp; façades</a><a href="roofs.html" aria-current="page">Solar roofs</a></nav>
+
+<header class="band"><div class="wrap">
+<h1>How much roof can still take solar panels, building by building</h1>
+<p class="lede">For 475 buildings in the east of the city centre, every 3DBAG roof surface is checked against 2026 lidar heights and 5 cm aerial photos. What's left after steep and north-facing surfaces, edge strips, chimneys and other obstacles, skylights and existing panels is the space a new installation could use. Each figure lands on the 3DBAG roof surface it belongs to.</p>
+<div class="kpis" id="kpis"></div>
+<div class="seg" role="group" aria-label="Edge margin"><span>Edge margin from the building outline:</span><button data-m="3" aria-pressed="false">0.3 m</button><button data-m="5" aria-pressed="true">0.5 m (Zonnekaart)</button><button data-m="7" aria-pressed="false">0.7 m</button></div>
+<p class="note">The margin is a rule, not a measurement, and it is the largest single choice in the result. The map colours use 0.5 m; totals, the list and each building's net area follow the switch.</p>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="mapgrid">
+ <div>
+  <div class="mapbox" id="map"><div class="loading" id="loading">Loading aerial photo and roof data…</div>
+   <div class="ctrl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset view" style="font-size:14px">⤢</button></div>
+  </div>
+  <div class="legend" id="legend"></div>
+  <p class="note">Drag to pan, scroll or use the buttons to zoom, click a building for its breakdown. Green dashes: large roofs with no panels yet. Aerial photo: Beeldmateriaal 2026 (CC BY 4.0). Heights: AHN6 2026. Roofs: 3DBAG.</p>
+ </div>
+ <aside>
+  <div class="panel" id="panel" aria-live="polite"></div>
+  <div class="list"><h3>Largest usable roofs with no panels yet</h3><div id="free"></div></div>
+ </aside>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
+ <div>
+  <h2>From 37,500 m² of roof to the space that can take panels</h2>
+  <p class="note">All 475 buildings at 0.5 m edge margin, roof area measured along the slope.</p>
+  <div class="wf" id="wfall" style="margin-top:16px"></div>
+ </div>
+ <div>
+  <h2>Obstacle loss differs hugely from roof to roof</h2>
+  <p class="note">Measured obstacle and skylight loss per building, as a share of roof left after excluded surfaces and edge strips (<span id="nsh"></span> buildings). The national potential dataset assumes a flat 3% for homes and 5% for other buildings.</p>
+  <div class="fig" id="hist"><svg id="hsvg" role="img" aria-label="Histogram of obstacle loss per building"></svg></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>The new variables, per 3DBAG roof surface</h2>
+ <p class="lede">Written to <code>enriched_3dbag.gpkg</code>, keyed on the BAG building id and the 3DBAG roof-surface id, so anyone using 3DBAG can join them.</p>
+ <table class="vars stack">
+  <thead><tr><th>Variable</th><th>What it is</th><th>How it's made</th><th>Who uses it</th></tr></thead>
+  <tbody id="vars"></tbody>
+ </table>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+ <h2>How it was measured, and what it cannot see</h2>
+ <div class="steps">
+  <div><h3>1. Suitable surfaces and edges</h3><p>Each 3DBAG LoD2.2 roof surface is excluded if it is steeper than 60°, faces north (azimuth 315°–45° on slopes over 10°) or sits under 2 m. The rest keeps a strip from the building edge (0.5 m by default) and 0.2 m from ridges and valleys.</p></div>
+  <div><h3>2. Obstacles by height</h3><p>A plane is fitted to the AHN6 heights (50 cm cells) inside each surface. Cells over 35 cm above it (chimneys, dormers, vents, overhanging branches) or 60 cm below it (terraces, light wells) become obstacles with 30 cm clearance. Nothing has to recognise a chimney; it only has to stick out.</p></div>
+  <div><h3>3. Existing panels and skylights</h3><p>Black panels: colour rules on the 5 cm RGB and near-infrared photo. Blue and grey panels: an open pretrained aerial PV model, with outlines redrawn by SAM and a grid-texture check against false hits. Skylights: bright compact patches on sloped roofs.</p></div>
+ </div>
+ <div class="steps">
+  <div><h3>Not validated yet</h3><p>No comparison with hand labels yet: treat every number as a first estimate. Dark pitched roofs are sometimes taken for panels; low vents and pipes under 35 cm are missed; overhanging trees count as obstacles.</p></div>
+  <div><h3>Leaf-off data</h3><p>Photos and lidar were captured without leaves, so trees cast less shade than in summer. No yield is calculated for that reason.</p></div>
+  <div><h3>What it doesn't know</h3><p>Roof strength, ownership, monuments and grid capacity can't be seen from the air. RVO's "Kansrijke daken" publishes those as yes/no flags per building; the two join on the BAG id.</p></div>
+ </div>
+ <p class="note" style="margin-top:20px">Built at the Incognito × BZK hackathon, December 2026. Builds on open work by TU Delft (3DBAG) and the RVO "Kansrijke daken" dataset. PV model: geobase/solar-panel-detection (MIT). Outlines: Segment Anything (Meta).</p>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const fmt=(v,d=0)=>Number(v).toLocaleString('en-GB',{maximumFractionDigits:d,minimumFractionDigits:d});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COL={use:'#f2c230',obs:'#e4572e',pv:'#2f6fdb',sky:'#7fd6e8',exc:'#9aa0a6'};
+const LAY=[['use','Usable for panels'],['obs','Obstacles (measured)'],['sky','Skylights'],['pv','Existing panels'],['exc','Excluded surfaces']];
+const SRC={m:['measured','m'],r:['rule','r'],d:['detected','d']};
+const VARS=[
+ ['usable_m2','Roof area left for new panels','All steps below, in order','Municipality, RVO, installers'],
+ ['existing_pv_m2','Area already covered by panels','Colour rules + pretrained PV model + SAM outlines','Energy monitoring, RES regions'],
+ ['obstacle_m2','Chimneys, dormers, vents, terraces with clearance','AHN6 height above the fitted roof plane','Installers; checks the national 3–5% assumption'],
+ ['skylight_m2','Roof windows','Brightness rule on the photo','Installers'],
+ ['edge_margin_m2','Strips kept free along edges and ridges','Rule: 0.5 m / 0.2 m','Anyone comparing with Zonnekaart'],
+ ['excluded_reason','Too steep, north-facing or too low','3DBAG slope, orientation and height','Everyone'],
+ ['slope_deg, azimuth_deg','Roof pitch and direction','3DBAG','Yield models']];
+let D,svg,vb,full,sel=null,M='5';
+const net=b=>M==='3'?b.n3:M==='7'?b.n7:b.n;
+
+fetch('data.json').then(r=>r.json()).then(init).catch(()=>{$('#loading').textContent='Could not load the roof data.'});
+$('#vars').innerHTML=VARS.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><code>${esc(c)}</code></td>`).join('')}</tr>`).join('');
+
+function init(d){
+ D=d;
+ for(const b of D.buildings){const xs=[],ys=[];for(const m of b.o.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)){xs.push(+m[1]);ys.push(+m[2])}b.bb=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]}
+ drawMap(); drawWaterfall(); drawHist(D.buildings.map(b=>b.sh).filter(v=>v!=null)); update();
+ const start=D.buildings.filter(b=>b.pv>20).sort((a,b)=>b.pv-a.pv)[0]||D.buildings[0];
+ select(start);
+ document.querySelector('.seg').addEventListener('click',e=>{const m=e.target.dataset&&e.target.dataset.m;if(!m)return;M=m;
+  for(const x of document.querySelectorAll('.seg button'))x.setAttribute('aria-pressed',x.dataset.m===M);update();if(sel)select(sel)});
+}
+function freeList(){return D.buildings.filter(b=>b.pv<1&&net(b)>=50).sort((a,b)=>net(b)-net(a))}
+function update(){
+ const B=D.buildings,t=B.reduce((a,b)=>(a.g+=b.g,a.n+=net(b),a.pv+=b.pv,a),{g:0,n:0,pv:0});
+ const free=freeList();
+ const lo=B.reduce((a,b)=>a+b.n7,0),hi=B.reduce((a,b)=>a+b.n3,0);
+ $('#kpis').innerHTML=[
+  [fmt(t.n)+' m²',`net usable roof (${fmt(t.n/t.g*100)}% of ${fmt(t.g)} m²); ${fmt(lo)}–${fmt(hi)} across margins`],
+  [String(free.length),'buildings with 50 m² or more usable and no panels yet'],
+  [fmt(t.pv)+' m²','already covered by panels, on '+B.filter(b=>b.pv>1).length+' buildings'],
+  ['12.5%','of suitable roof lost to measured obstacles, vs 3–5% assumed nationally']
+ ].map(([a,b])=>`<div class="kpi"><b class="num">${a}</b><span>${b}</span></div>`).join('');
+ $('#free').innerHTML=free.slice(0,10).map((b,i)=>`<button data-id="${esc(b.id)}"><span class="num">${i+1}</span><span>Building ${esc(b.id)}<br><small>${esc(b.t||'')} roof${b.y?' · built '+b.y:''}</small></span><b class="num">${fmt(net(b))} m²</b></button>`).join('');
+ if(svg)svg.getElementById('freep').setAttribute('d',free.map(b=>b.o).join(''));
+}
+$('#free').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const b=D.buildings.find(x=>x.id===t.dataset.id);if(b){select(b);zoomTo(b)}});
+
+function drawMap(){
+ const W=D.w,H=D.h; full=[0,0,W,H]; vb=[...full];
+ const B=D.buildings; let exc='',use='';
+ for(const b of B)for(const p of b.p){if(p.r)exc+=p.d;if(p.u)use+=p.u}
+ const ns='http://www.w3.org/2000/svg';
+ svg=document.createElementNS(ns,'svg'); svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+ svg.innerHTML=`<image href="base.jpg" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none"/>
+ <g id="L-exc"><path d="${exc}" fill="${COL.exc}" fill-opacity=".55" fill-rule="evenodd"/></g>
+ <g id="L-use"><path d="${use}" fill="${COL.use}" fill-opacity=".55" fill-rule="evenodd"/></g>
+ <g id="L-obs"><path d="${D.obs}" fill="${COL.obs}" fill-opacity=".85"/></g>
+ <g id="L-pv"><path d="${D.pv}" fill="${COL.pv}" fill-opacity=".75" fill-rule="evenodd"/></g>
+ <g id="L-sky"><path d="${D.sky}" fill="${COL.sky}" fill-opacity=".9"/></g>
+ <path class="free" id="freep" d=""/>
+ <g id="hits">${B.map((b,i)=>`<path class="bpart" data-i="${i}" d="${b.o}"><title>Building ${esc(b.id)}</title></path>`).join('')}</g>
+ <path class="bsel" id="selp" d=""/>`;
+ const box=$('#map'); box.appendChild(svg); $('#loading').remove();
+ apply();
+ $('#legend').innerHTML=LAY.map(([k,l])=>`<label><input type="checkbox" checked data-k="${k}"><span class="sw" style="background:${COL[k]}"></span>${l}</label>`).join('');
+ $('#legend').addEventListener('change',e=>{const k=e.target.dataset.k;if(k)svg.getElementById('L-'+k).style.display=e.target.checked?'':'none'});
+ svg.addEventListener('click',e=>{if(moved)return;const i=e.target.dataset&&e.target.dataset.i;if(i!=null)select(D.buildings[+i])});
+ let start=null,moved=false;
+ box.addEventListener('pointerdown',e=>{if(e.target.closest('.ctrl'))return;start={x:e.clientX,y:e.clientY,vb:[...vb]};moved=false});
+ box.addEventListener('pointermove',e=>{if(!start)return;const dx=e.clientX-start.x,dy=e.clientY-start.y;if(!moved&&Math.abs(dx)+Math.abs(dy)>4){moved=true;box.classList.add('drag');box.setPointerCapture(e.pointerId)}
+  if(moved){const s=scale();vb[0]=start.vb[0]-dx*s;vb[1]=start.vb[1]-dy*s;apply()}});
+ const end=()=>{start=null;box.classList.remove('drag');setTimeout(()=>moved=false,0)};
+ box.addEventListener('pointerup',end);box.addEventListener('pointercancel',end);
+ box.addEventListener('wheel',e=>{e.preventDefault();const r=box.getBoundingClientRect();zoom(e.deltaY<0?0.8:1.25,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)},{passive:false});
+ $('#zin').onclick=()=>zoom(0.7,.5,.5);$('#zout').onclick=()=>zoom(1/0.7,.5,.5);$('#zreset').onclick=()=>{vb=[...full];apply()};
+ const ro=new ResizeObserver(apply);ro.observe(box);
+}
+function scale(){const r=svg.getBoundingClientRect();return Math.max(vb[2]/r.width,vb[3]/r.height)}
+function zoom(f,fx,fy){const r=svg.getBoundingClientRect(),s=scale(),
+ cx=vb[0]+vb[2]/2+(fx-.5)*r.width*s,cy=vb[1]+vb[3]/2+(fy-.5)*r.height*s;
+ const nw=Math.min(Math.max(vb[2]*f,15),full[2]*1.6),k=nw/vb[2],nh=vb[3]*k;
+ vb=[cx-(cx-vb[0])*k,cy-(cy-vb[1])*k,nw,nh];apply()}
+function zoomTo(b){const [a,c,e,f]=b.bb,s=Math.max(e-a,f-c)*2.2+20,r=svg.getBoundingClientRect(),asp=r.height/r.width||1;
+ const w=asp>1?s:s/asp,h=w*asp;vb=[(a+e)/2-w/2,(c+f)/2-h/2,w,h];apply()}
+function apply(){if(svg)svg.setAttribute('viewBox',vb.map(v=>v.toFixed(2)).join(' '))}
+
+function rows(list,max){return list.map(([l,v,c,neg,tot,s])=>{const w=Math.max(v/max*100,v>0?.6:0);
+ return `<div class="${tot?'tot':''}">${l}${s?`<span class="src ${SRC[s][1]}">${SRC[s][0]}</span>`:''}</div><div class="bar"><i style="left:0;width:${w}%;background:${c}"></i></div><div class="v num ${tot?'tot':''}">${neg&&v>=0.5?'−':''}${fmt(v)} m²</div>`}).join('')}
+const LIST=b=>[['Gross roof',b.g,'#14161a33',0,0,'m'],['Excluded surfaces',b.ex,COL.exc,1,0,'m'],['Edge strips',b.m,'#b7bcc1',1,0,'r'],
+  ['Obstacles',b.ob,COL.obs,1,0,'m'],['Skylights',b.sk,COL.sky,1,0,'d'],['Existing panels',b.pv,COL.pv,1,0,'d'],['Too small to use',b.sm,'#d9c9a0',1,0,'r'],['Net usable',b.n,COL.use,0,1]];
+
+function select(b){
+ sel=b; svg&&svg.getElementById('selp').setAttribute('d',b.o);
+ const reasons=[...new Set(b.p.map(p=>p.r).filter(Boolean))];
+ const status=b.pv>1?`Has panels on about <b class="num">${fmt(b.pv)} m²</b>.`:net(b)>=50?`<b>No panels yet</b>, with room for an installation.`:net(b)>0?`No panels yet; little usable space.`:`No usable roof left.`;
+ $('#panel').innerHTML=`<h3>Building ${esc(b.id)}</h3>
+ <p class="meta">Built ${b.y||'unknown'} · ${esc(b.t||'')} roof${b.fl?` · about ${b.fl} floors`:''} · ${b.p.length} roof surface${b.p.length>1?'s':''}${reasons.length?` · excluded: ${reasons.map(esc).join(', ')}`:''}</p>
+ <div class="wf">${rows(LIST(b),b.g||1)}</div>
+ <div class="cmp">${status} Net usable at 0.3 / 0.5 / 0.7 m edge margin: <b class="num">${fmt(b.n3)} / ${fmt(b.n)} / ${fmt(b.n7)} m²</b>.</div>
+ <p class="note" style="margin-top:10px">Measured: from 3DBAG and AHN heights. Rule: a convention we chose. Detected: from the aerial photo, can be wrong.</p>`;
+}
+function drawWaterfall(){
+ const t=D.buildings.reduce((a,b)=>{for(const k of ['g','ex','m','ob','sk','pv','sm','n'])a[k]+=b[k];return a},{g:0,ex:0,m:0,ob:0,sk:0,pv:0,sm:0,n:0});
+ $('#wfall').innerHTML=rows(LIST(t),t.g);
+}
+function drawHist(sh){
+ $('#nsh').textContent=sh.length;
+ const s=$('#hsvg'),bw=2.5,nb=16,bins=new Array(nb).fill(0);
+ for(const v of sh)bins[Math.min(Math.floor(v/bw),nb-1)]++;
+ const mx=Math.max(...bins);
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight,l=34,b=34,t=14,r=8,pw=W-l-r,ph=H-t-b,small=W<520;
+  const x=v=>l+v/(bw*nb)*pw,y=v=>t+ph-v/mx*ph;
+  let g='';
+  bins.forEach((c,i)=>{g+=`<rect x="${x(i*bw)+1}" y="${y(c)}" width="${Math.max(pw/nb-2,1)}" height="${ph-(y(c)-t)}" fill="${i*bw>=5?COL.obs:'#0b5d63'}" fill-opacity="${i*bw>=5?.85:.7}"/>`});
+  for(const [v,lab] of [[3,'3% homes'],[5,'5% other']])g+=`<line x1="${x(v)}" x2="${x(v)}" y1="${t}" y2="${t+ph}" stroke="currentColor" stroke-dasharray="3 3"/><text x="${x(v)+4}" y="${t+12+(v==5?16:0)}" font-size="12" fill="currentColor">${small?v+'%':lab}</text>`;
+  const ticks=small?[0,10,20,30,40]:[0,5,10,15,20,25,30,35,40];
+  g+=ticks.map(v=>`<text x="${x(v)}" y="${H-12}" font-size="12" text-anchor="middle" fill="currentColor">${v}${v==40?'%+':'%'}</text>`).join('');
+  g+=`<line x1="${l}" x2="${l+pw}" y1="${t+ph}" y2="${t+ph}" stroke="currentColor" stroke-opacity=".4"/>`;
+  g+=[0,Math.round(mx/2),mx].map(v=>`<text x="${l-6}" y="${y(v)+4}" font-size="12" text-anchor="end" fill="currentColor">${v}</text>`).join('');
+  s.innerHTML=g};
+ const ro2=new ResizeObserver(draw);ro2.observe(s);draw();
+}
+}
+</script>
+</body>
+</html>

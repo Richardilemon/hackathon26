@@ -20,6 +20,13 @@ button{font:inherit;color:inherit}
 </style>
 </head>
 <body>
+<style>
+.tabs{display:flex;gap:4px;flex-wrap:wrap;align-items:center;padding:8px 20px;background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.tabs b{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;margin-right:auto}
+.tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:var(--ink);text-decoration:none;border-radius:8px;font-weight:500}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+</style>
+<nav class="tabs" aria-label="Pages"><b>Facade Intelligence · Leeuwarden 2026</b><a href="index.html" aria-current="page">Heat &amp; façades</a><a href="roofs.html">Solar roofs</a></nav>
 
 <style>
 .top{background:var(--band);color:#f4f6fb;padding:28px 0 22px}
@@ -296,7 +303,7 @@ function open(b) {
       : `<div><b>${fmt(b.sol)} m²</b>solar-ready</div><div><b>${b.sol ? fmt(b.sol * 0.2, 1) + " kWp" : "–"}</b>possible</div>`}<div><b>${fmt(b.uf)} m²</b>flat, could go green</div><div><b>${fmt(b.ob)}</b>obstacles</div></div>
     ${b.pv != null ? `<p class="note" style="margin-top:0">Free area is after edge strips, obstacles, skylights and existing panels. <a href="roofs.html">Full roof breakdown</a>.</p>` : ""}
     <h3>Shade and street check</h3>
-    <p class="note" style="margin-top:0">${b.ts == null ? "No wall in full sun is seen, so tree shade is not measured." : "Trees cover " + Math.round(b.ts * 100) + "% of the strip in front of the sunny walls."} ${b.sv ? `${b.sv} Mapillary street photo${b.sv > 1 ? "s" : ""} look at these walls. They check the ground-floor windows that trees and cars hide. <a href="https://www.mapillary.com/app/?pKey=${encodeURIComponent(b.sb)}">Open the nearest one</a>.` : "No Mapillary street photo looks at these walls. Most streets inside this block have not been photographed."}</p>
+    <p class="note" style="margin-top:0">${b.ts == null ? "No wall in full sun is seen, so tree shade is not measured." : "Trees cover " + Math.round(b.ts * 100) + "% of the strip in front of the sunny walls."} ${b.sv ? `${b.sv} Mapillary street photo${b.sv > 1 ? "s" : ""} look at these walls. They check the ground-floor windows that trees and cars hide. <a href="https://www.mapillary.com/app/?pKey=${encodeURIComponent(b.sb)}">Open the nearest one</a>.` : "No Mapillary street photo looks at these walls yet."}</p>
     <h3>What would help</h3>
     ${b.ac.length ? `<ul class="acts">${b.ac.map(a => `<li>${esc(a)}</li>`).join("")}</ul>` : `<p class="note">Nothing stands out.</p>`}`;
   $("#back").onclick = list;

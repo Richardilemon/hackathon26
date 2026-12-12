@@ -179,8 +179,8 @@ def main():
         if sw_glass >= 2:
             actions.append(f"Outdoor screens on {sw_glass:.0f} m² of south/west glass")
         if solar_m2 >= 8:
-            more = " more" if pv_m2 and pv_m2 > 1 else ""
-            actions.append(f"Solar panels{more}: ~{solar_m2 * 0.2:.1f} kWp (~{solar_m2 * 0.2 * 900:,.0f} kWh/yr) on {solar_m2:.0f} m² still free")
+            what = "More solar panels" if pv_m2 and pv_m2 > 1 else "Solar panels"
+            actions.append(f"{what}: ~{solar_m2 * 0.2:.1f} kWp (~{solar_m2 * 0.2 * 900:,.0f} kWh/yr) on {solar_m2:.0f} m² still free")
         if b.get("rp_green_roof_cand") == 1:
             actions.append(f"Green roof on {b.rp_usable_flat_m2:.0f} m² (stores ~{b.rp_retention_l:.0f} L of rain)")
         if measured and (np.isnan(shade) or shade < 0.15) and len(sunny):

@@ -12,7 +12,7 @@ Built for the Incognito × BZK hackathon “AI in Vision”, Leeuwarden, 11–12
 cd demo
 python -m http.server 8000
 ```
-Open http://localhost:8000 and click any building. It shows test block 184000–184300 / 578000–578300.
+Open http://localhost:8000 and click any building. It shows the area 182760–183000 / 579400–579796 (Leeuwarden centre east), with two tabs: Heat & façades and Solar roofs.
 
 ## 2. Set up
 
