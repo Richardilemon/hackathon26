@@ -1,0 +1,1668 @@
+bag,kind,tilt_deg,azimuth_deg,area_m2,x,y,source,confidence
+0080100000496598,roof_window,0.4,263.0,1.45,182994.2,579608.0,team skylight rule (photo),detected
+0080100000368496,roof_window,2.1,190.0,1.7,182993.9,579424.4,team skylight rule (photo),detected
+0080100000365966,roof_window,46.5,97.0,2.9,182993.9,579428.9,team skylight rule (photo),detected
+0080100000340074,roof_window,42.4,188.0,2.55,182992.1,579469.8,team skylight rule (photo),detected
+0080100000340283,roof_window,0.4,86.0,3.03,182991.7,579452.0,team skylight rule (photo),detected
+0080100000340283,roof_window,0.4,86.0,2.68,182991.4,579448.8,team skylight rule (photo),detected
+0080100000496598,roof_window,0.4,263.0,1.1,182989.2,579604.4,team skylight rule (photo),detected
+0080100000368495,roof_window,1.0,265.0,1.2,182987.9,579404.5,team skylight rule (photo),detected
+0080100000340179,roof_window,0.3,291.0,1.93,182986.5,579621.6,team skylight rule (photo),detected
+0080100000340280,roof_window,40.5,187.0,1.65,182985.8,579451.2,team skylight rule (photo),detected
+0080100000365966,roof_window,43.2,187.0,2.65,182985.4,579429.9,team skylight rule (photo),detected
+0080100000365965,roof_window,8.4,193.0,1.31,182984.6,579448.2,team skylight rule (photo),detected
+0080100000368091,roof_window,42.4,188.0,1.89,182983.1,579471.0,team skylight rule (photo),detected
+0080100000365966,roof_window,40.8,11.0,1.76,182983.0,579435.4,team skylight rule (photo),detected
+0080100000363441,roof_window,0.8,139.0,2.03,182982.0,579420.2,team skylight rule (photo),detected
+0080100000336117,roof_window,48.2,96.0,1.8,182980.1,579667.7,team skylight rule (photo),detected
+0080100000362084,roof_window,0.1,298.0,1.23,182979.2,579527.2,team skylight rule (photo),detected
+0080100000362084,roof_window,0.1,298.0,1.57,182975.9,579530.8,team skylight rule (photo),detected
+0080100000365245,roof_window,0.2,250.0,1.38,182975.8,579510.2,team skylight rule (photo),detected
+0080100000339685,roof_window,0.2,290.0,1.32,182975.0,579523.5,team skylight rule (photo),detected
+0080100000362084,roof_window,0.1,298.0,1.53,182974.7,579529.1,team skylight rule (photo),detected
+0080100000357337,roof_window,49.2,19.0,2.94,182973.9,579770.9,team skylight rule (photo),detected
+0080100000367444,roof_window,1.3,7.0,1.98,182971.4,579566.6,team skylight rule (photo),detected
+0080100000336221,roof_window,29.2,90.0,1.34,182970.9,579757.3,team skylight rule (photo),detected
+0080100000358232,roof_window,42.7,276.0,1.45,182971.0,579503.6,team skylight rule (photo),detected
+0080100000501470,roof_window,29.2,271.0,1.36,182970.4,579721.4,team skylight rule (photo),detected
+0080100000339650,roof_window,44.2,276.0,1.88,182970.3,579480.6,team skylight rule (photo),detected
+0080100000339650,roof_window,44.2,276.0,1.88,182970.1,579479.0,team skylight rule (photo),detected
+0080100000336117,roof_window,0.8,144.0,1.27,182966.5,579678.5,team skylight rule (photo),detected
+0080100000368466,roof_window,3.1,345.0,2.97,182962.5,579421.3,team skylight rule (photo),detected
+0080100000340160,roof_window,0.5,262.0,1.63,182961.1,579600.7,team skylight rule (photo),detected
+0080100000336117,roof_window,0.0,257.0,1.14,182961.2,579657.7,team skylight rule (photo),detected
+0080100000340160,roof_window,0.5,262.0,1.49,182961.1,579604.0,team skylight rule (photo),detected
+0080100000340160,roof_window,0.5,262.0,2.05,182960.9,579597.4,team skylight rule (photo),detected
+0080100000336117,roof_window,0.2,81.0,1.48,182960.9,579673.7,team skylight rule (photo),detected
+0080100000336117,roof_window,0.0,257.0,1.12,182960.9,579654.9,team skylight rule (photo),detected
+0080100000358617,roof_window,3.6,186.0,1.94,182960.0,579448.5,team skylight rule (photo),detected
+0080100000365964,roof_window,4.8,9.0,1.13,182960.0,579450.4,team skylight rule (photo),detected
+0080100000340160,roof_window,47.0,271.0,2.95,182959.0,579622.5,team skylight rule (photo),detected
+0080100000336117,roof_window,0.8,144.0,1.65,182957.5,579675.5,team skylight rule (photo),detected
+0080100000336117,roof_window,0.2,81.0,2.86,182956.4,579671.2,team skylight rule (photo),detected
+0080100000368466,roof_window,6.7,48.0,1.25,182956.4,579420.4,team skylight rule (photo),detected
+0080100000340158,roof_window,55.3,273.0,1.86,182955.0,579614.7,team skylight rule (photo),detected
+0080100000365970,roof_window,1.1,3.0,1.37,182954.7,579406.3,team skylight rule (photo),detected
+0080100000340158,roof_window,1.5,129.0,1.1,182953.6,579605.6,team skylight rule (photo),detected
+0080100000336117,roof_window,0.0,108.0,1.17,182952.2,579676.7,team skylight rule (photo),detected
+0080100000358223,roof_window,0.2,348.0,1.16,182947.1,579606.3,team skylight rule (photo),detected
+0080100000340209,roof_window,1.1,85.0,1.64,182945.1,579423.9,team skylight rule (photo),detected
+0080100000336117,roof_window,46.3,276.0,1.74,182944.5,579669.8,team skylight rule (photo),detected
+0080100000340209,roof_window,1.1,85.0,1.62,182942.7,579424.1,team skylight rule (photo),detected
+0080100000358228,roof_window,46.1,360.0,4.38,182938.3,579624.4,team skylight rule (photo),detected
+0080100000365972,roof_window,0.4,20.0,1.52,182938.2,579407.4,team skylight rule (photo),detected
+0080100000336117,roof_window,0.3,94.0,4.63,182934.4,579653.3,team skylight rule (photo),detected
+0080100000358976,roof_window,0.7,348.0,2.47,182934.5,579430.4,team skylight rule (photo),detected
+0080100000358976,roof_window,0.7,348.0,2.67,182933.3,579426.4,team skylight rule (photo),detected
+0080100000358976,roof_window,0.5,260.0,1.48,182930.6,579407.3,team skylight rule (photo),detected
+0080100000358976,roof_window,0.7,348.0,1.15,182930.5,579430.4,team skylight rule (photo),detected
+0080100000360989,roof_window,0.3,177.0,1.9,182926.9,579583.9,team skylight rule (photo),detected
+0080100000365655,roof_window,47.8,273.0,2.97,182925.0,579610.7,team skylight rule (photo),detected
+0080100000354409,roof_window,45.9,5.0,1.88,182924.8,579787.6,team skylight rule (photo),detected
+0080100000340062,roof_window,0.9,188.0,1.2,182923.4,579602.5,team skylight rule (photo),detected
+0080100000352316,roof_window,49.2,359.0,2.7,182922.2,579725.3,team skylight rule (photo),detected
+0080100000340062,roof_window,52.0,94.0,1.83,182922.2,579617.9,team skylight rule (photo),detected
+0080100000337060,roof_window,37.2,14.0,1.54,182916.7,579778.2,team skylight rule (photo),detected
+0080100000365652,roof_window,0.9,185.0,1.18,182915.2,579580.0,team skylight rule (photo),detected
+0080100000368864,roof_window,45.4,99.0,2.22,182914.1,579550.8,team skylight rule (photo),detected
+0080100000340062,roof_window,0.9,188.0,1.46,182913.9,579602.0,team skylight rule (photo),detected
+0080100000339562,roof_window,42.7,187.0,2.92,182913.4,579460.0,team skylight rule (photo),detected
+0080100000357645,roof_window,49.3,359.0,2.44,182910.1,579725.0,team skylight rule (photo),detected
+0080100000365963,roof_window,42.6,188.0,2.12,182909.0,579460.5,team skylight rule (photo),detected
+0080100000363442,roof_window,0.3,34.0,1.31,182908.6,579495.0,team skylight rule (photo),detected
+0080100000363442,roof_window,0.3,34.0,1.23,182907.4,579495.2,team skylight rule (photo),detected
+0080100000358230,roof_window,29.2,183.0,2.98,182906.6,579598.6,team skylight rule (photo),detected
+0080100000358451,roof_window,40.7,99.0,1.88,182905.9,579527.3,team skylight rule (photo),detected
+0080100000358230,roof_window,29.2,183.0,2.25,182904.6,579598.2,team skylight rule (photo),detected
+0080100000361752,roof_window,45.4,99.0,1.74,182904.4,579517.4,team skylight rule (photo),detected
+0080100000352372,roof_window,48.9,359.0,2.47,182898.0,579724.7,team skylight rule (photo),detected
+0080100000337042,roof_window,1.4,126.0,1.25,182897.5,579753.6,team skylight rule (photo),detected
+0080100000368499,roof_window,44.3,98.0,2.34,182896.6,579467.1,team skylight rule (photo),detected
+0080100000352315,roof_window,2.8,88.0,1.08,182896.0,579683.8,team skylight rule (photo),detected
+0080100000340237,roof_window,0.6,325.0,3.8,182895.2,579624.5,team skylight rule (photo),detected
+0080100000337058,roof_window,44.5,311.0,2.15,182895.3,579761.0,team skylight rule (photo),detected
+0080100000352348,roof_window,8.6,305.0,1.58,182893.2,579735.2,team skylight rule (photo),detected
+0080100000340237,roof_window,57.3,187.0,4.13,182892.6,579620.1,team skylight rule (photo),detected
+0080100000337057,roof_window,0.6,39.0,2.42,182892.1,579747.7,team skylight rule (photo),detected
+0080100000337042,roof_window,2.9,308.0,1.27,182892.2,579757.7,team skylight rule (photo),detected
+0080100000336995,roof_window,50.5,7.0,2.64,182891.4,579660.8,team skylight rule (photo),detected
+0080100000352370,roof_window,0.6,2.0,1.18,182884.6,579680.6,team skylight rule (photo),detected
+0080100000336235,roof_window,0.9,202.0,1.3,182883.4,579742.0,team skylight rule (photo),detected
+0080100000340059,roof_window,41.5,98.0,2.01,182882.5,579514.9,team skylight rule (photo),detected
+0080100000358908,roof_window,3.8,200.0,1.26,182882.6,579578.5,team skylight rule (photo),detected
+0080100000352370,roof_window,0.6,2.0,3.32,182879.8,579680.9,team skylight rule (photo),detected
+0080100000339633,roof_window,41.7,99.0,2.21,182878.9,579481.0,team skylight rule (photo),detected
+0080100000352370,roof_window,0.5,201.0,2.04,182877.8,579664.4,team skylight rule (photo),detected
+0080100000369238,roof_window,9.3,279.0,1.29,182877.7,579491.4,team skylight rule (photo),detected
+0080100000338874,roof_window,40.1,98.0,2.72,182877.3,579466.8,team skylight rule (photo),detected
+0080100000369238,roof_window,9.3,279.0,1.27,182877.4,579489.2,team skylight rule (photo),detected
+0080100000352597,roof_window,0.3,201.0,3.25,182876.5,579622.3,team skylight rule (photo),detected
+0080100000352363,roof_window,0.3,120.0,1.53,182876.5,579698.4,team skylight rule (photo),detected
+0080100000352363,roof_window,0.3,120.0,3.21,182875.9,579700.9,team skylight rule (photo),detected
+0080100000352363,roof_window,0.3,120.0,2.18,182875.6,579706.4,team skylight rule (photo),detected
+0080100000365581,roof_window,0.2,222.0,2.38,182874.7,579535.2,team skylight rule (photo),detected
+0080100000352363,roof_window,0.3,120.0,1.3,182872.9,579706.6,team skylight rule (photo),detected
+0080100000352363,roof_window,0.3,120.0,1.69,182872.3,579700.9,team skylight rule (photo),detected
+0080100000352597,roof_window,52.9,8.0,2.04,182872.2,579630.4,team skylight rule (photo),detected
+0080100000495588,roof_window,51.7,311.0,2.33,182871.1,579734.3,team skylight rule (photo),detected
+0080100000339633,roof_window,0.6,157.0,2.82,182870.3,579479.3,team skylight rule (photo),detected
+0080100000365952,roof_window,0.5,141.0,1.13,182871.0,579465.5,team skylight rule (photo),detected
+0080100000367480,roof_window,29.3,5.0,3.74,182869.5,579613.7,team skylight rule (photo),detected
+0080100000352363,roof_window,0.3,120.0,1.72,182869.5,579706.9,team skylight rule (photo),detected
+0080100000338874,roof_window,0.6,80.0,3.52,182868.6,579469.0,team skylight rule (photo),detected
+0080100000352369,roof_window,48.0,95.0,2.13,182867.4,579668.5,team skylight rule (photo),detected
+0080100000338874,roof_window,0.6,80.0,2.78,182867.0,579471.3,team skylight rule (photo),detected
+0080100000365579,roof_window,0.4,17.0,1.4,182866.6,579558.5,team skylight rule (photo),detected
+0080100000339676,roof_window,1.6,70.0,4.39,182865.1,579417.8,team skylight rule (photo),detected
+0080100011139501,roof_window,5.3,183.0,1.05,182865.4,579566.4,team skylight rule (photo),detected
+0080100000339680,roof_window,1.0,271.0,1.3,182865.1,579437.7,team skylight rule (photo),detected
+0080100000339682,roof_window,0.4,234.0,2.69,182863.5,579446.3,team skylight rule (photo),detected
+0080100000336108,roof_window,1.0,319.0,2.7,182861.6,579690.6,team skylight rule (photo),detected
+0080100000367481,roof_window,43.1,182.0,1.91,182861.0,579600.6,team skylight rule (photo),detected
+0080100000352596,roof_window,55.8,281.0,5.25,182860.3,579622.6,team skylight rule (photo),detected
+0080100000352344,roof_window,0.2,307.0,1.19,182860.3,579707.6,team skylight rule (photo),detected
+0080100000352344,roof_window,0.2,307.0,1.26,182860.0,579705.1,team skylight rule (photo),detected
+0080100000356939,roof_window,2.2,173.0,1.84,182859.5,579696.6,team skylight rule (photo),detected
+0080100000352368,roof_window,34.9,7.0,2.85,182858.9,579665.4,team skylight rule (photo),detected
+0080100011128145,roof_window,0.5,93.0,1.26,182858.6,579525.5,team skylight rule (photo),detected
+0080100000352369,roof_window,0.2,211.0,1.67,182858.4,579686.1,team skylight rule (photo),detected
+0080100000338688,roof_window,0.8,127.0,2.89,182858.0,579420.8,team skylight rule (photo),detected
+0080100000336108,roof_window,1.0,319.0,2.41,182857.9,579691.0,team skylight rule (photo),detected
+0080100000356939,roof_window,2.2,173.0,1.95,182857.8,579696.5,team skylight rule (photo),detected
+0080100000338874,roof_window,0.6,80.0,1.16,182857.5,579471.9,team skylight rule (photo),detected
+0080100000365583,roof_window,50.8,104.0,3.38,182857.4,579622.9,team skylight rule (photo),detected
+0080100000367481,roof_window,0.0,272.0,1.37,182857.2,579606.5,team skylight rule (photo),detected
+0080100000338688,roof_window,0.8,127.0,1.18,182856.2,579421.6,team skylight rule (photo),detected
+0080100000338874,roof_window,0.6,80.0,1.48,182855.7,579469.4,team skylight rule (photo),detected
+0080100000352344,roof_window,0.2,307.0,1.15,182854.8,579708.3,team skylight rule (photo),detected
+0080100000352344,roof_window,0.2,307.0,1.22,182854.4,579705.8,team skylight rule (photo),detected
+0080100000365579,roof_window,0.5,3.0,1.49,182854.2,579557.0,team skylight rule (photo),detected
+0080100000365583,roof_window,50.3,283.0,1.74,182853.4,579630.1,team skylight rule (photo),detected
+0080100000365583,roof_window,39.1,15.0,2.21,182852.9,579633.5,team skylight rule (photo),detected
+0080100000352369,roof_window,0.2,211.0,1.87,182852.5,579676.7,team skylight rule (photo),detected
+0080100000338874,roof_window,12.8,9.0,1.83,182852.6,579470.2,team skylight rule (photo),detected
+0080100000338874,roof_window,8.9,185.0,5.53,182851.2,579466.1,team skylight rule (photo),detected
+0080100000352369,roof_window,0.2,211.0,2.83,182851.1,579678.9,team skylight rule (photo),detected
+0080100000352369,roof_window,0.2,211.0,3.21,182850.4,579680.9,team skylight rule (photo),detected
+0080100000365579,roof_window,0.5,3.0,1.86,182849.0,579562.2,team skylight rule (photo),detected
+0080100000352369,roof_window,0.2,211.0,1.68,182848.0,579686.9,team skylight rule (photo),detected
+0080100000352369,roof_window,0.2,211.0,5.19,182847.4,579682.0,team skylight rule (photo),detected
+0080100000365582,roof_window,2.8,141.0,1.25,182847.1,579625.2,team skylight rule (photo),detected
+0080100000340208,roof_window,0.1,26.0,1.66,182846.5,579547.8,team skylight rule (photo),detected
+0080100000338874,roof_window,8.9,185.0,1.31,182846.2,579470.8,team skylight rule (photo),detected
+0080100000338825,roof_window,7.9,18.0,2.89,182845.6,579413.0,team skylight rule (photo),detected
+0080100000365579,roof_window,0.5,3.0,1.56,182844.5,579563.4,team skylight rule (photo),detected
+0080100000352365,roof_window,52.6,106.0,3.67,182844.0,579681.9,team skylight rule (photo),detected
+0080100000354091,roof_window,3.5,45.0,2.39,182843.2,579669.1,team skylight rule (photo),detected
+0080100000338874,roof_window,8.9,185.0,2.56,182843.1,579467.9,team skylight rule (photo),detected
+0080100000354091,roof_window,45.4,100.0,1.82,182843.1,579666.0,team skylight rule (photo),detected
+0080100000340208,roof_window,0.4,193.0,2.55,182842.5,579532.0,team skylight rule (photo),detected
+0080100000352365,roof_window,52.6,106.0,2.32,182842.5,579682.3,team skylight rule (photo),detected
+0080100000352365,roof_window,52.6,106.0,1.76,182842.4,579679.8,team skylight rule (photo),detected
+0080100000352365,roof_window,52.6,106.0,2.5,182841.9,579677.8,team skylight rule (photo),detected
+0080100000340208,roof_window,0.4,193.0,1.14,182841.2,579531.1,team skylight rule (photo),detected
+0080100000340206,roof_window,1.1,134.0,1.09,182840.7,579608.5,team skylight rule (photo),detected
+0080100000340232,roof_window,1.1,344.0,1.29,182840.1,579626.8,team skylight rule (photo),detected
+0080100000340232,roof_window,46.2,104.0,1.75,182839.6,579636.9,team skylight rule (photo),detected
+0080100000340232,roof_window,1.1,344.0,1.6,182838.8,579623.0,team skylight rule (photo),detected
+0080100000340208,roof_window,0.1,26.0,1.14,182837.4,579545.3,team skylight rule (photo),detected
+0080100000340206,roof_window,4.0,36.0,2.52,182835.2,579609.1,team skylight rule (photo),detected
+0080100000340207,roof_window,0.0,135.0,2.88,182834.6,579602.7,team skylight rule (photo),detected
+0080100000340020,roof_window,0.6,197.0,2.54,182833.9,579565.9,team skylight rule (photo),detected
+0080100000340232,roof_window,38.8,197.0,3.65,182832.9,579633.1,team skylight rule (photo),detected
+0080100000340208,roof_window,0.1,26.0,1.58,182832.8,579544.7,team skylight rule (photo),detected
+0080100000365630,roof_window,38.0,99.0,1.66,182831.1,579625.6,team skylight rule (photo),detected
+0080100000365577,roof_window,0.9,175.0,1.35,182830.3,579552.2,team skylight rule (photo),detected
+0080100000340207,roof_window,1.0,159.0,2.32,182828.1,579602.6,team skylight rule (photo),detected
+0080100000360514,roof_window,0.7,108.0,1.44,182827.7,579498.6,team skylight rule (photo),detected
+0080100000365578,roof_window,42.6,5.0,1.71,182827.0,579591.7,team skylight rule (photo),detected
+0080100000340207,roof_window,33.9,185.0,3.16,182826.2,579601.2,team skylight rule (photo),detected
+0080100000340058,roof_window,34.4,98.0,1.4,182826.1,579511.9,team skylight rule (photo),detected
+0080100000340058,roof_window,34.4,98.0,1.53,182825.7,579508.8,team skylight rule (photo),detected
+0080100000340058,roof_window,34.4,98.0,2.06,182825.2,579505.6,team skylight rule (photo),detected
+0080100000365631,roof_window,58.5,190.0,2.25,182824.9,579611.8,team skylight rule (photo),detected
+0080100000358905,roof_window,43.4,99.0,6.26,182824.0,579531.1,team skylight rule (photo),detected
+0080100000365577,roof_window,0.4,288.0,1.03,182823.6,579548.5,team skylight rule (photo),detected
+0080100000358905,roof_window,0.4,214.0,1.68,182823.0,579535.3,team skylight rule (photo),detected
+0080100000358905,roof_window,0.4,214.0,1.72,182822.7,579533.0,team skylight rule (photo),detected
+0080100000358220,roof_window,46.6,100.0,6.61,182821.8,579520.3,team skylight rule (photo),detected
+0080100000358221,roof_window,64.3,187.0,4.66,182821.9,579589.4,team skylight rule (photo),detected
+0080100000340208,roof_window,0.1,311.0,1.3,182821.4,579544.5,team skylight rule (photo),detected
+0080100000340208,roof_window,0.1,311.0,1.2,182821.3,579545.8,team skylight rule (photo),detected
+0080100000368498,roof_window,0.4,153.0,3.46,182821.0,579475.2,team skylight rule (photo),detected
+0080100000358907,roof_window,49.1,98.0,1.76,182821.0,579575.3,team skylight rule (photo),detected
+0080100000358906,roof_window,4.8,258.0,3.37,182819.4,579581.7,team skylight rule (photo),detected
+0080100000358907,roof_window,45.4,279.0,6.35,182818.6,579575.6,team skylight rule (photo),detected
+0080100000340058,roof_window,33.2,187.0,1.44,182819.0,579506.0,team skylight rule (photo),detected
+0080100000368498,roof_window,0.4,153.0,1.66,182818.8,579477.1,team skylight rule (photo),detected
+0080100000358905,roof_window,0.4,214.0,2.38,182818.5,579529.2,team skylight rule (photo),detected
+0080100000358905,roof_window,0.4,214.0,2.65,182818.0,579532.0,team skylight rule (photo),detected
+0080100000340058,roof_window,0.6,305.0,2.35,182816.5,579509.3,team skylight rule (photo),detected
+0080100000340208,roof_window,0.1,311.0,1.79,182816.5,579543.4,team skylight rule (photo),detected
+0080100000365629,roof_window,0.7,80.0,3.25,182816.2,579559.7,team skylight rule (photo),detected
+0080100000340058,roof_window,0.6,305.0,1.19,182812.1,579514.1,team skylight rule (photo),detected
+0080100000368497,roof_window,2.1,150.0,1.55,182808.4,579463.6,team skylight rule (photo),detected
+0080100000358593,roof_window,0.6,79.0,1.98,182807.9,579449.6,team skylight rule (photo),detected
+0080100000360514,roof_window,0.7,108.0,1.11,182807.5,579500.7,team skylight rule (photo),detected
+0080100000368497,roof_window,58.2,188.0,6.59,182804.7,579462.3,team skylight rule (photo),detected
+0080100000358594,roof_window,50.5,98.0,5.45,182803.7,579440.5,team skylight rule (photo),detected
+0080100000340038,roof_window,0.4,185.0,1.47,182803.4,579425.6,team skylight rule (photo),detected
+0080100000358593,roof_window,0.6,79.0,2.94,182802.3,579450.8,team skylight rule (photo),detected
+0080100000358593,roof_window,0.6,79.0,1.28,182799.1,579453.7,team skylight rule (photo),detected
+0080100000358593,roof_window,0.6,79.0,1.21,182798.8,579451.5,team skylight rule (photo),detected
+0080100010098762,roof_window,0.1,162.0,2.75,182792.9,579784.1,team skylight rule (photo),detected
+0080100000357704,roof_window,64.4,100.0,3.24,182789.2,579751.4,team skylight rule (photo),detected
+0080100000357704,roof_window,55.3,100.0,2.28,182787.2,579736.1,team skylight rule (photo),detected
+0080100000357704,roof_window,0.1,274.0,1.9,182786.5,579766.2,team skylight rule (photo),detected
+0080100000357704,roof_window,0.1,274.0,1.82,182786.1,579769.2,team skylight rule (photo),detected
+0080100000357704,roof_window,0.3,299.0,1.87,182785.4,579758.4,team skylight rule (photo),detected
+0080100000357704,roof_window,0.3,299.0,1.9,182784.7,579754.4,team skylight rule (photo),detected
+0080100000357704,roof_window,0.3,299.0,1.83,182783.2,579745.9,team skylight rule (photo),detected
+0080100000357704,roof_window,0.3,299.0,1.87,182782.2,579740.2,team skylight rule (photo),detected
+0080100000357704,roof_window,56.1,100.0,2.5,182781.8,579704.8,team skylight rule (photo),detected
+0080100000357704,roof_window,0.3,299.0,1.33,182781.3,579735.4,team skylight rule (photo),detected
+0080100000357704,roof_window,0.2,284.0,1.81,182780.3,579729.3,team skylight rule (photo),detected
+0080100000357704,roof_window,0.2,284.0,1.91,182778.9,579720.8,team skylight rule (photo),detected
+0080100000357704,roof_window,0.2,284.0,1.89,182778.0,579716.4,team skylight rule (photo),detected
+0080100000357704,roof_window,0.1,274.0,1.65,182777.9,579763.8,team skylight rule (photo),detected
+0080100000357704,roof_window,0.2,285.0,1.86,182776.6,579708.1,team skylight rule (photo),detected
+0080100000357704,roof_window,0.1,274.0,1.83,182775.9,579768.9,team skylight rule (photo),detected
+0080100000357704,roof_window,0.2,285.0,1.83,182775.9,579704.1,team skylight rule (photo),detected
+0080100000366658,roof_window,1.8,82.0,1.14,182774.3,579648.1,team skylight rule (photo),detected
+0080100000357704,roof_window,0.8,102.0,1.74,182770.9,579767.5,team skylight rule (photo),detected
+0080100000366658,roof_window,1.8,82.0,1.17,182770.9,579642.3,team skylight rule (photo),detected
+0080100000357688,roof_window,0.4,30.0,1.13,182769.7,579684.1,team skylight rule (photo),detected
+0080100000366658,roof_window,7.4,272.0,1.99,182768.0,579640.3,team skylight rule (photo),detected
+0080100000357704,roof_window,0.8,113.0,1.72,182766.8,579766.3,team skylight rule (photo),detected
+0080100000366658,roof_window,1.4,9.0,3.01,182765.8,579640.4,team skylight rule (photo),detected
+0080100000358477,roof_window,4.0,295.0,1.62,182764.0,579620.0,team skylight rule (photo),detected
+0080100000497280,roof_window,2.7,287.0,1.17,182763.1,579631.6,team skylight rule (photo),detected
+0080100000336108,flat_roof_light,0.0,,1.0,182849.8,579689.8,lidar obstacle + bright in photo,likely
+0080100000336117,flat_roof_light,0.0,,1.46,182982.4,579678.0,lidar obstacle + bright in photo,likely
+0080100000336117,flat_roof_light,0.0,,1.5,182935.0,579660.8,lidar obstacle + bright in photo,likely
+0080100000336117,flat_roof_light,0.0,,3.09,182951.7,579656.3,lidar obstacle + bright in photo,likely
+0080100000336117,flat_roof_light,0.0,,1.21,182955.2,579658.8,lidar obstacle + bright in photo,likely
+0080100000336117,flat_roof_light,0.0,,1.52,182963.4,579660.6,lidar obstacle + bright in photo,likely
+0080100000336117,flat_roof_light,0.0,,1.18,182954.0,579669.3,lidar obstacle + bright in photo,likely
+0080100000337042,flat_roof_light,0.0,,0.66,182892.6,579757.9,lidar obstacle + bright in photo,likely
+0080100000337057,flat_roof_light,0.0,,0.73,182885.8,579750.0,lidar obstacle + bright in photo,likely
+0080100000337060,dormer_window,90.0,204.0,,182912.0,579775.2,lidar obstacle on sloped roof (dormer),likely
+0080100000338688,flat_roof_light,0.0,,0.78,182856.4,579415.5,lidar obstacle + bright in photo,likely
+0080100000338702,flat_roof_light,0.0,,0.65,182868.0,579459.2,lidar obstacle + bright in photo,likely
+0080100000339633,dormer_window,90.0,279.0,,182872.9,579481.5,lidar obstacle on sloped roof (dormer),likely
+0080100000339676,flat_roof_light,0.0,,2.86,182863.4,579420.2,lidar obstacle + bright in photo,likely
+0080100000339676,flat_roof_light,0.0,,1.11,182863.1,579414.6,lidar obstacle + bright in photo,likely
+0080100000339679,flat_roof_light,0.0,,5.0,182861.1,579431.9,lidar obstacle + bright in photo,likely
+0080100000339680,flat_roof_light,0.0,,2.66,182870.5,579436.6,lidar obstacle + bright in photo,likely
+0080100000339871,flat_roof_light,0.0,,1.62,182815.3,579418.4,lidar obstacle + bright in photo,likely
+0080100000339871,flat_roof_light,0.0,,0.84,182812.8,579421.6,lidar obstacle + bright in photo,likely
+0080100000340020,flat_roof_light,0.0,,1.76,182838.4,579560.4,lidar obstacle + bright in photo,likely
+0080100000340038,flat_roof_light,0.0,,1.21,182806.2,579427.8,lidar obstacle + bright in photo,likely
+0080100000340062,flat_roof_light,0.0,,3.4,182917.8,579599.8,lidar obstacle + bright in photo,likely
+0080100000340062,flat_roof_light,0.0,,1.87,182914.5,579608.6,lidar obstacle + bright in photo,likely
+0080100000340208,flat_roof_light,0.0,,2.56,182851.5,579536.5,lidar obstacle + bright in photo,likely
+0080100000340208,flat_roof_light,0.0,,2.78,182839.9,579545.4,lidar obstacle + bright in photo,likely
+0080100000340218,flat_roof_light,0.0,,1.2,182827.3,579580.2,lidar obstacle + bright in photo,likely
+0080100000340235,dormer_window,90.0,277.0,,182858.5,579585.3,lidar obstacle on sloped roof (dormer),likely
+0080100000340237,flat_roof_light,0.0,,2.31,182895.9,579624.1,lidar obstacle + bright in photo,likely
+0080100000340280,dormer_window,90.0,187.0,,182987.8,579450.3,lidar obstacle on sloped roof (dormer),likely
+0080100000340409,dormer_window,90.0,277.0,,182944.8,579510.9,lidar obstacle on sloped roof (dormer),likely
+0080100000340992,dormer_window,90.0,277.0,,182943.3,579501.3,lidar obstacle on sloped roof (dormer),likely
+0080100000352313,dormer_window,90.0,269.0,,182938.8,579721.8,lidar obstacle on sloped roof (dormer),likely
+0080100000352314,flat_roof_light,0.0,,1.96,182887.2,579667.7,lidar obstacle + bright in photo,likely
+0080100000352316,dormer_window,90.0,179.0,,182925.2,579721.4,lidar obstacle on sloped roof (dormer),likely
+0080100000352329,dormer_window,90.0,269.0,,182938.0,579752.1,lidar obstacle on sloped roof (dormer),likely
+0080100000352329,dormer_window,90.0,89.0,,182943.7,579752.2,lidar obstacle on sloped roof (dormer),likely
+0080100000352330,dormer_window,90.0,108.0,,182945.0,579761.0,lidar obstacle on sloped roof (dormer),likely
+0080100000352330,dormer_window,90.0,288.0,,182939.6,579762.6,lidar obstacle on sloped roof (dormer),likely
+0080100000352331,dormer_window,90.0,89.0,,182989.7,579753.2,lidar obstacle on sloped roof (dormer),likely
+0080100000352345,dormer_window,90.0,180.0,,182950.2,579700.3,lidar obstacle on sloped roof (dormer),likely
+0080100000352347,dormer_window,90.0,179.0,,182985.9,579700.9,lidar obstacle on sloped roof (dormer),likely
+0080100000352352,dormer_window,90.0,89.0,,182963.5,579752.3,lidar obstacle on sloped roof (dormer),likely
+0080100000352366,dormer_window,90.0,179.0,,182912.4,579701.5,lidar obstacle on sloped roof (dormer),likely
+0080100000352369,dormer_window,90.0,95.0,,182867.4,579672.5,lidar obstacle on sloped roof (dormer),likely
+0080100000352369,flat_roof_light,0.0,,1.36,182851.9,579679.0,lidar obstacle + bright in photo,likely
+0080100000352370,dormer_window,90.0,94.0,,182881.5,579669.2,lidar obstacle on sloped roof (dormer),likely
+0080100000352371,flat_roof_light,0.0,,1.81,182905.6,579667.9,lidar obstacle + bright in photo,likely
+0080100000352377,dormer_window,90.0,199.0,,182964.9,579769.6,lidar obstacle on sloped roof (dormer),likely
+0080100000354091,dormer_window,90.0,280.0,,182839.2,579667.6,lidar obstacle on sloped roof (dormer),likely
+0080100000354092,dormer_window,90.0,96.0,,182850.3,579667.6,lidar obstacle on sloped roof (dormer),likely
+0080100000354092,dormer_window,90.0,276.0,,182845.7,579667.5,lidar obstacle on sloped roof (dormer),likely
+0080100000356931,dormer_window,90.0,179.0,,182979.7,579700.9,lidar obstacle on sloped roof (dormer),likely
+0080100000356937,dormer_window,90.0,108.0,,182950.6,579778.0,lidar obstacle on sloped roof (dormer),likely
+0080100000356937,dormer_window,90.0,288.0,,182945.3,579779.7,lidar obstacle on sloped roof (dormer),likely
+0080100000356938,dormer_window,90.0,108.0,,182948.7,579772.3,lidar obstacle on sloped roof (dormer),likely
+0080100000356938,dormer_window,90.0,289.0,,182943.4,579774.2,lidar obstacle on sloped roof (dormer),likely
+0080100000356939,dormer_window,90.0,273.0,,182863.4,579694.4,lidar obstacle on sloped roof (dormer),likely
+0080100000357319,dormer_window,90.0,108.0,,182947.0,579766.8,lidar obstacle on sloped roof (dormer),likely
+0080100000357320,dormer_window,90.0,89.0,,182943.7,579745.8,lidar obstacle on sloped roof (dormer),likely
+0080100000357321,dormer_window,90.0,89.0,,182944.0,579739.9,lidar obstacle on sloped roof (dormer),likely
+0080100000357322,dormer_window,90.0,269.0,,182938.4,579734.1,lidar obstacle on sloped roof (dormer),likely
+0080100000357322,dormer_window,90.0,89.0,,182944.1,579733.7,lidar obstacle on sloped roof (dormer),likely
+0080100000357324,dormer_window,90.0,89.0,,182964.0,579722.2,lidar obstacle on sloped roof (dormer),likely
+0080100000357328,dormer_window,90.0,88.0,,182963.6,579746.5,lidar obstacle on sloped roof (dormer),likely
+0080100000357330,dormer_window,90.0,89.0,,182990.2,579729.5,lidar obstacle on sloped roof (dormer),likely
+0080100000357331,dormer_window,90.0,89.0,,182990.1,579734.7,lidar obstacle on sloped roof (dormer),likely
+0080100000357331,dormer_window,90.0,268.0,,182984.4,579734.8,lidar obstacle on sloped roof (dormer),likely
+0080100000357337,dormer_window,90.0,199.0,,182970.3,579767.8,lidar obstacle on sloped roof (dormer),likely
+0080100000357338,dormer_window,90.0,199.0,,182976.1,579765.8,lidar obstacle on sloped roof (dormer),likely
+0080100000357340,dormer_window,90.0,179.0,,182907.0,579720.9,lidar obstacle on sloped roof (dormer),likely
+0080100000357342,dormer_window,90.0,179.0,,182930.5,579701.9,lidar obstacle on sloped roof (dormer),likely
+0080100000357343,dormer_window,90.0,179.0,,182936.6,579702.0,lidar obstacle on sloped roof (dormer),likely
+0080100000357657,dormer_window,90.0,199.0,,182987.3,579761.9,lidar obstacle on sloped roof (dormer),likely
+0080100000358229,flat_roof_light,0.0,,4.55,182900.0,579615.6,lidar obstacle + bright in photo,likely
+0080100000358449,dormer_window,90.0,99.0,,182906.5,579505.9,lidar obstacle on sloped roof (dormer),likely
+0080100000358938,dormer_window,90.0,277.0,,182944.0,579505.7,lidar obstacle on sloped roof (dormer),likely
+0080100000358940,dormer_window,90.0,277.0,,182987.9,579501.0,lidar obstacle on sloped roof (dormer),likely
+0080100000360683,dormer_window,90.0,276.0,,182986.1,579486.3,lidar obstacle on sloped roof (dormer),likely
+0080100000360684,dormer_window,90.0,277.0,,182986.9,579491.1,lidar obstacle on sloped roof (dormer),likely
+0080100000360685,dormer_window,90.0,277.0,,182987.1,579495.9,lidar obstacle on sloped roof (dormer),likely
+0080100000361692,flat_roof_light,0.0,,0.6,182949.5,579489.3,lidar obstacle + bright in photo,likely
+0080100000361692,dormer_window,90.0,277.0,,182942.2,579491.7,lidar obstacle on sloped roof (dormer),likely
+0080100000362130,flat_roof_light,0.0,,1.22,182939.5,579453.7,lidar obstacle + bright in photo,likely
+0080100000362798,dormer_window,90.0,278.0,,182880.1,579531.4,lidar obstacle on sloped roof (dormer),likely
+0080100000362800,dormer_window,90.0,139.0,,182865.7,579624.7,lidar obstacle on sloped roof (dormer),likely
+0080100000365242,flat_roof_light,0.0,,1.65,182812.9,579457.8,lidar obstacle + bright in photo,likely
+0080100000365577,flat_roof_light,0.0,,0.76,182830.3,579552.3,lidar obstacle + bright in photo,likely
+0080100000365582,dormer_window,90.0,194.0,,182845.2,579632.8,lidar obstacle on sloped roof (dormer),likely
+0080100000365621,dormer_window,90.0,278.0,,182945.9,579520.5,lidar obstacle on sloped roof (dormer),likely
+0080100000365648,dormer_window,90.0,278.0,,182879.4,579525.7,lidar obstacle on sloped roof (dormer),likely
+0080100000365655,dormer_window,90.0,273.0,,182926.5,579616.7,lidar obstacle on sloped roof (dormer),likely
+0080100000365655,dormer_window,90.0,273.0,,182926.8,579623.1,lidar obstacle on sloped roof (dormer),likely
+0080100000366658,flat_roof_light,0.0,,7.33,182767.7,579637.5,lidar obstacle + bright in photo,likely
+0080100000366658,flat_roof_light,0.0,,4.71,182765.8,579640.2,lidar obstacle + bright in photo,likely
+0080100000366658,flat_roof_light,0.0,,3.92,182764.7,579637.8,lidar obstacle + bright in photo,likely
+0080100000367442,flat_roof_light,0.0,,1.86,182949.0,579452.1,lidar obstacle + bright in photo,likely
+0080100000367445,dormer_window,90.0,277.0,,182941.5,579486.8,lidar obstacle on sloped roof (dormer),likely
+0080100000367480,dormer_window,90.0,277.0,,182867.4,579609.0,lidar obstacle on sloped roof (dormer),likely
+0080100000367480,dormer_window,90.0,277.0,,182866.8,579602.5,lidar obstacle on sloped roof (dormer),likely
+0080100000368501,dormer_window,90.0,277.0,,182940.1,579477.0,lidar obstacle on sloped roof (dormer),likely
+0080100000369239,flat_roof_light,0.0,,1.23,182906.4,579492.4,lidar obstacle + bright in photo,likely
+0080100000369243,dormer_window,90.0,277.0,,182942.8,579496.3,lidar obstacle on sloped roof (dormer),likely
+0080100000500604,dormer_window,90.0,99.0,,182831.1,579627.8,lidar obstacle on sloped roof (dormer),likely
+0080100000336117,facade,90.0,5.0,1.3,182982.7,579680.0,"oblique photo, 2 openings on wall 60",detected
+0080100000336117,facade,90.0,5.0,9.9,182964.3,579679.2,"oblique photo, 6 openings on wall 82",detected
+0080100000336117,facade,90.0,5.0,3.1,182959.7,579667.6,"oblique photo, 4 openings on wall 87",detected
+0080100000336117,facade,90.0,6.0,0.0,182960.7,579679.6,"oblique photo, 0 openings on wall 89",detected
+0080100000336117,facade,90.0,5.0,16.0,182950.7,579680.6,"oblique photo, 10 openings on wall 99",detected
+0080100000336117,facade,90.0,5.0,19.8,182934.0,579670.2,"oblique photo, 5 openings on wall 122",detected
+0080100000336117,facade,90.0,5.0,0.0,182975.5,579680.7,"oblique photo, 0 openings on wall 231",detected
+0080100000336117,facade,90.0,6.0,0.3,182962.7,579664.7,"oblique photo, 1 openings on wall 249",detected
+0080100000336117,facade,90.0,5.0,9.7,182979.1,579680.3,"oblique photo, 4 openings on wall 272",detected
+0080100000336117,facade,90.0,5.0,14.1,182957.2,579680.0,"oblique photo, 7 openings on wall 317",detected
+0080100000336117,facade,90.0,5.0,12.3,182971.0,579681.1,"oblique photo, 3 openings on wall 344",detected
+0080100000336222,facade,90.0,359.0,0.0,182975.8,579739.6,"oblique photo, 0 openings on wall 4",detected
+0080100000336223,facade,90.0,358.0,0.0,182971.8,579739.5,"oblique photo, 0 openings on wall 4",detected
+0080100000336225,facade,90.0,357.0,0.0,182976.2,579727.7,"oblique photo, 0 openings on wall 5",detected
+0080100000336229,facade,90.0,357.0,0.0,182930.8,579726.7,"oblique photo, 0 openings on wall 3",detected
+0080100000336230,facade,90.0,358.0,0.0,182920.7,579735.3,"oblique photo, 0 openings on wall 1",detected
+0080100000336231,facade,90.0,358.0,2.0,182922.8,579735.4,"oblique photo, 1 openings on wall 2",detected
+0080100000336232,facade,90.0,358.0,0.0,182908.6,579735.0,"oblique photo, 0 openings on wall 1",detected
+0080100000336233,facade,90.0,358.0,0.0,182896.6,579734.8,"oblique photo, 0 openings on wall 3",detected
+0080100000336235,facade,90.0,311.0,3.1,182877.4,579744.1,"oblique photo, 6 openings on wall 8",detected
+0080100000337000,facade,90.0,357.0,0.0,182982.1,579758.7,"oblique photo, 0 openings on wall 3",detected
+0080100000337036,facade,90.0,358.0,0.0,182898.7,579734.8,"oblique photo, 0 openings on wall 4",detected
+0080100000337038,facade,90.0,6.0,2.0,182920.9,579680.1,"oblique photo, 1 openings on wall 1",detected
+0080100000337039,facade,90.0,358.0,0.0,182926.8,579693.5,"oblique photo, 0 openings on wall 3",detected
+0080100000337040,facade,90.0,3.0,1.5,182908.9,579683.8,"oblique photo, 1 openings on wall 7",detected
+0080100000337042,facade,90.0,311.0,5.5,182890.9,579759.4,"oblique photo, 2 openings on wall 7",detected
+0080100000337057,facade,90.0,311.0,10.5,182884.6,579752.2,"oblique photo, 5 openings on wall 4",detected
+0080100000337060,facade,90.0,6.0,2.1,182913.1,579782.0,"oblique photo, 4 openings on wall 6",detected
+0080100000337060,facade,90.0,312.0,9.4,182908.7,579779.5,"oblique photo, 12 openings on wall 27",detected
+0080100000337060,facade,90.0,311.0,9.6,182906.0,579776.4,"oblique photo, 11 openings on wall 41",detected
+0080100000337062,facade,90.0,359.0,0.0,182975.6,579751.5,"oblique photo, 0 openings on wall 1",detected
+0080100000337063,facade,90.0,359.0,0.0,182971.5,579751.5,"oblique photo, 0 openings on wall 1",detected
+0080100000337066,facade,90.0,5.0,1.0,182880.0,579708.6,"oblique photo, 4 openings on wall 7",detected
+0080100000337066,facade,90.0,5.0,1.1,182885.8,579708.1,"oblique photo, 4 openings on wall 13",detected
+0080100000337067,facade,90.0,311.0,5.7,182887.9,579756.0,"oblique photo, 4 openings on wall 4",detected
+0080100000337069,facade,90.0,358.0,0.0,182930.2,579750.7,"oblique photo, 0 openings on wall 3",detected
+0080100000337070,facade,90.0,358.0,0.0,182910.7,579735.1,"oblique photo, 0 openings on wall 3",detected
+0080100000337071,facade,90.0,3.0,6.3,182873.6,579680.8,"oblique photo, 6 openings on wall 3",detected
+0080100000337071,facade,90.0,3.0,6.8,182870.6,579680.9,"oblique photo, 4 openings on wall 14",detected
+0080100000337072,facade,90.0,358.0,0.0,182914.7,579693.3,"oblique photo, 0 openings on wall 3",detected
+0080100000337076,facade,90.0,10.0,0.0,182942.4,579787.5,"oblique photo, 0 openings on wall 3",detected
+0080100000337081,facade,90.0,358.0,0.5,182982.4,579694.7,"oblique photo, 1 openings on wall 3",detected
+0080100000338688,facade,90.0,8.0,7.4,182852.7,579424.2,"oblique photo, 3 openings on wall 7",detected
+0080100000338689,facade,90.0,8.0,0.0,182854.2,579446.8,"oblique photo, 0 openings on wall 2",detected
+0080100000338693,facade,90.0,8.0,0.0,182851.9,579432.2,"oblique photo, 0 openings on wall 2",detected
+0080100000338697,facade,90.0,8.0,0.0,182817.9,579436.7,"oblique photo, 0 openings on wall 5",detected
+0080100000338698,facade,90.0,8.0,0.0,182854.5,579449.1,"oblique photo, 0 openings on wall 2",detected
+0080100000338700,facade,90.0,8.0,0.0,182855.9,579458.3,"oblique photo, 0 openings on wall 4",detected
+0080100000338702,facade,90.0,8.0,0.0,182864.6,579457.0,"oblique photo, 0 openings on wall 14",detected
+0080100000338761,facade,90.0,7.0,1.0,182958.8,579474.7,"oblique photo, 2 openings on wall 1",detected
+0080100000338825,facade,90.0,8.0,8.6,182845.7,579423.4,"oblique photo, 4 openings on wall 13",detected
+0080100000338826,facade,90.0,8.0,0.0,182836.8,579486.0,"oblique photo, 0 openings on wall 5",detected
+0080100000338827,facade,90.0,8.0,0.0,182852.8,579437.8,"oblique photo, 0 openings on wall 2",detected
+0080100000338873,facade,90.0,7.0,0.6,182915.4,579478.8,"oblique photo, 1 openings on wall 2",detected
+0080100000338874,facade,90.0,7.0,7.0,182848.3,579475.2,"oblique photo, 3 openings on wall 19",detected
+0080100000338874,facade,90.0,6.0,1.9,182858.6,579473.9,"oblique photo, 1 openings on wall 24",detected
+0080100000338874,facade,90.0,7.0,6.2,182863.7,579473.3,"oblique photo, 3 openings on wall 28",detected
+0080100000338874,facade,90.0,6.0,3.1,182869.0,579472.6,"oblique photo, 2 openings on wall 30",detected
+0080100000339562,facade,90.0,7.0,3.7,182916.2,579465.9,"oblique photo, 1 openings on wall 3",detected
+0080100000339570,facade,90.0,7.0,0.0,182968.6,579536.7,"oblique photo, 0 openings on wall 11",detected
+0080100000339633,facade,90.0,8.0,2.0,182869.7,579481.5,"oblique photo, 2 openings on wall 2",detected
+0080100000339633,facade,90.0,8.0,0.7,182865.4,579482.2,"oblique photo, 1 openings on wall 13",detected
+0080100000339651,facade,90.0,7.0,0.4,182919.0,579484.7,"oblique photo, 1 openings on wall 30",detected
+0080100000339671,facade,90.0,8.0,23.1,182840.6,579424.2,"oblique photo, 6 openings on wall 2",detected
+0080100000339672,facade,90.0,8.0,9.0,182835.6,579424.9,"oblique photo, 5 openings on wall 5",detected
+0080100000339673,facade,90.0,8.0,13.8,182830.5,579425.7,"oblique photo, 5 openings on wall 2",detected
+0080100000339674,facade,90.0,8.0,15.2,182825.5,579426.5,"oblique photo, 8 openings on wall 4",detected
+0080100000339675,facade,90.0,8.0,19.9,182820.4,579427.2,"oblique photo, 5 openings on wall 1",detected
+0080100000339685,facade,90.0,6.0,0.6,182967.7,579525.9,"oblique photo, 2 openings on wall 8",detected
+0080100000339698,facade,90.0,7.0,0.3,182834.7,579449.5,"oblique photo, 1 openings on wall 12",detected
+0080100000339871,facade,90.0,8.0,22.3,182815.3,579428.0,"oblique photo, 10 openings on wall 1",detected
+0080100000340020,facade,90.0,6.0,0.0,182833.5,579567.0,"oblique photo, 0 openings on wall 30",detected
+0080100000340020,facade,90.0,5.0,0.0,182839.4,579565.9,"oblique photo, 0 openings on wall 48",detected
+0080100000340022,facade,90.0,7.0,10.3,182912.9,579627.1,"oblique photo, 7 openings on wall 3",detected
+0080100000340022,facade,90.0,7.0,10.8,182908.5,579627.7,"oblique photo, 10 openings on wall 6",detected
+0080100000340038,facade,90.0,8.0,8.8,182806.0,579431.6,"oblique photo, 2 openings on wall 1",detected
+0080100000340038,facade,90.0,8.0,0.0,182810.8,579429.3,"oblique photo, 0 openings on wall 42",detected
+0080100000340062,facade,90.0,5.0,10.4,182917.3,579626.6,"oblique photo, 7 openings on wall 1",detected
+0080100000340062,facade,90.0,5.0,11.8,182921.2,579626.3,"oblique photo, 8 openings on wall 16",detected
+0080100000340154,facade,90.0,4.0,2.1,182918.0,579565.8,"oblique photo, 4 openings on wall 5",detected
+0080100000340155,facade,90.0,8.0,0.0,182913.0,579565.7,"oblique photo, 0 openings on wall 5",detected
+0080100000340158,facade,90.0,359.0,8.5,182957.5,579624.7,"oblique photo, 6 openings on wall 3",detected
+0080100000340158,facade,90.0,359.0,7.2,182954.6,579624.7,"oblique photo, 5 openings on wall 6",detected
+0080100000340160,facade,90.0,0.0,3.4,182964.0,579624.6,"oblique photo, 2 openings on wall 4",detected
+0080100000340160,facade,90.0,0.0,0.5,182960.7,579624.7,"oblique photo, 1 openings on wall 10",detected
+0080100000340171,facade,90.0,7.0,1.3,182950.5,579480.6,"oblique photo, 1 openings on wall 1",detected
+0080100000340177,facade,90.0,7.0,0.0,182963.2,579508.3,"oblique photo, 0 openings on wall 4",detected
+0080100000340179,facade,90.0,356.0,8.9,182985.7,579625.4,"oblique photo, 4 openings on wall 11",detected
+0080100000340195,facade,90.0,8.0,1.6,182941.8,579417.8,"oblique photo, 1 openings on wall 7",detected
+0080100000340195,facade,90.0,9.0,7.6,182945.3,579418.3,"oblique photo, 1 openings on wall 10",detected
+0080100000340204,facade,90.0,6.0,2.5,182885.9,579566.0,"oblique photo, 1 openings on wall 4",detected
+0080100000340204,facade,90.0,11.0,0.0,182888.9,579565.6,"oblique photo, 0 openings on wall 5",detected
+0080100000340207,facade,90.0,5.0,0.0,182844.5,579603.8,"oblique photo, 0 openings on wall 6",detected
+0080100000340208,facade,90.0,8.0,20.2,182834.6,579546.4,"oblique photo, 7 openings on wall 2",detected
+0080100000340208,facade,90.0,10.0,18.9,182852.7,579543.5,"oblique photo, 12 openings on wall 26",detected
+0080100000340208,facade,90.0,8.0,0.0,182843.5,579550.5,"oblique photo, 0 openings on wall 65",detected
+0080100000340209,facade,90.0,7.0,0.0,182944.1,579426.4,"oblique photo, 0 openings on wall 6",detected
+0080100000340232,facade,90.0,9.0,13.1,182837.0,579639.0,"oblique photo, 4 openings on wall 31",detected
+0080100000340234,facade,90.0,2.0,4.2,182872.9,579588.5,"oblique photo, 5 openings on wall 25",detected
+0080100000340235,facade,90.0,1.0,2.1,182858.2,579588.6,"oblique photo, 2 openings on wall 4",detected
+0080100000340235,facade,90.0,2.0,0.0,182861.5,579588.3,"oblique photo, 0 openings on wall 11",detected
+0080100000340236,facade,90.0,2.0,11.4,182867.1,579588.2,"oblique photo, 2 openings on wall 2",detected
+0080100000340237,facade,90.0,6.0,20.4,182895.4,579629.4,"oblique photo, 4 openings on wall 14",detected
+0080100000340280,facade,90.0,7.0,4.0,182989.2,579456.8,"oblique photo, 3 openings on wall 1",detected
+0080100000340283,facade,90.0,7.0,3.3,182998.0,579455.2,"oblique photo, 2 openings on wall 9",detected
+0080100000340283,facade,90.0,7.0,6.4,182995.2,579455.6,"oblique photo, 2 openings on wall 16",detected
+0080100000340283,facade,90.0,7.0,0.0,182992.4,579455.8,"oblique photo, 0 openings on wall 24",detected
+0080100000340992,facade,90.0,8.0,1.2,182954.3,579499.3,"oblique photo, 1 openings on wall 4",detected
+0080100000352315,facade,90.0,4.0,10.0,182894.3,579687.7,"oblique photo, 4 openings on wall 2",detected
+0080100000352315,facade,90.0,4.0,9.7,182902.3,579687.1,"oblique photo, 4 openings on wall 7",detected
+0080100000352315,facade,90.0,4.0,13.9,182898.5,579687.4,"oblique photo, 8 openings on wall 8",detected
+0080100000352316,facade,90.0,358.0,5.8,182925.1,579727.9,"oblique photo, 4 openings on wall 3",detected
+0080100000352320,facade,90.0,358.0,5.1,182964.3,579707.2,"oblique photo, 1 openings on wall 5",detected
+0080100000352322,facade,90.0,5.0,5.1,182912.1,579662.5,"oblique photo, 8 openings on wall 13",detected
+0080100000352323,facade,90.0,5.0,5.3,182919.4,579661.8,"oblique photo, 6 openings on wall 9",detected
+0080100000352324,facade,90.0,5.0,6.3,182926.7,579661.1,"oblique photo, 8 openings on wall 9",detected
+0080100000352329,facade,90.0,358.0,0.0,182938.9,579755.0,"oblique photo, 0 openings on wall 2",detected
+0080100000352331,facade,90.0,358.0,0.0,182984.9,579755.9,"oblique photo, 0 openings on wall 3",detected
+0080100000352344,facade,90.0,311.0,7.1,182846.2,579708.8,"oblique photo, 5 openings on wall 6",detected
+0080100000352344,facade,90.0,311.0,5.5,182848.6,579711.4,"oblique photo, 4 openings on wall 12",detected
+0080100000352344,facade,90.0,8.0,4.5,182858.1,579711.5,"oblique photo, 2 openings on wall 19",detected
+0080100000352344,facade,90.0,8.0,6.2,182860.4,579711.1,"oblique photo, 2 openings on wall 21",detected
+0080100000352344,facade,90.0,8.0,4.5,182863.8,579710.4,"oblique photo, 3 openings on wall 26",detected
+0080100000352344,facade,90.0,8.0,8.6,182853.3,579712.0,"oblique photo, 5 openings on wall 34",detected
+0080100000352345,facade,90.0,358.0,7.0,182950.4,579706.9,"oblique photo, 6 openings on wall 5",detected
+0080100000352346,facade,90.0,358.0,9.0,182971.4,579707.3,"oblique photo, 4 openings on wall 1",detected
+0080100000352347,facade,90.0,358.0,5.7,182985.7,579707.6,"oblique photo, 3 openings on wall 3",detected
+0080100000352348,facade,90.0,304.0,2.9,182886.1,579743.2,"oblique photo, 2 openings on wall 4",detected
+0080100000352348,facade,90.0,20.0,3.8,182894.5,579744.8,"oblique photo, 5 openings on wall 17",detected
+0080100000352349,facade,90.0,310.0,6.9,182897.5,579766.8,"oblique photo, 4 openings on wall 8",detected
+0080100000352352,facade,90.0,359.0,1.2,182958.5,579755.4,"oblique photo, 1 openings on wall 1",detected
+0080100000352352,facade,90.0,359.0,0.0,182962.3,579755.4,"oblique photo, 0 openings on wall 2",detected
+0080100000352363,facade,90.0,5.0,2.3,182877.1,579708.8,"oblique photo, 2 openings on wall 1",detected
+0080100000352363,facade,90.0,5.0,0.7,182869.0,579709.6,"oblique photo, 4 openings on wall 11",detected
+0080100000352363,facade,90.0,5.0,0.0,182873.9,579708.9,"oblique photo, 0 openings on wall 33",detected
+0080100000352364,facade,90.0,311.0,5.2,182900.7,579770.5,"oblique photo, 4 openings on wall 12",detected
+0080100000352365,facade,90.0,11.0,7.9,182843.9,579686.5,"oblique photo, 4 openings on wall 2",detected
+0080100000352366,facade,90.0,358.0,5.8,182912.4,579708.1,"oblique photo, 4 openings on wall 5",detected
+0080100000352367,facade,90.0,310.0,9.9,182865.0,579729.9,"oblique photo, 3 openings on wall 9",detected
+0080100000352369,facade,90.0,6.0,11.5,182867.6,579680.2,"oblique photo, 2 openings on wall 39",detected
+0080100000352372,facade,90.0,358.0,0.0,182894.9,579727.2,"oblique photo, 0 openings on wall 1",detected
+0080100000352377,facade,90.0,18.0,7.1,182966.8,579775.9,"oblique photo, 5 openings on wall 1",detected
+0080100000352596,facade,90.0,9.0,9.8,182862.6,579633.8,"oblique photo, 7 openings on wall 22",detected
+0080100000352597,facade,90.0,8.0,23.9,182877.5,579631.6,"oblique photo, 8 openings on wall 9",detected
+0080100000354409,facade,90.0,309.0,5.8,182913.7,579785.3,"oblique photo, 17 openings on wall 3",detected
+0080100000354409,facade,90.0,4.0,27.1,182925.4,579788.9,"oblique photo, 12 openings on wall 4",detected
+0080100000354409,facade,90.0,309.0,9.4,182915.9,579787.9,"oblique photo, 17 openings on wall 9",detected
+0080100000356930,facade,90.0,358.0,6.4,182957.3,579707.1,"oblique photo, 9 openings on wall 3",detected
+0080100000356931,facade,90.0,358.0,9.8,182978.6,579707.5,"oblique photo, 6 openings on wall 3",detected
+0080100000356935,facade,90.0,358.0,4.6,182924.5,579708.4,"oblique photo, 4 openings on wall 3",detected
+0080100000356937,facade,90.0,18.0,1.5,182950.7,579781.2,"oblique photo, 1 openings on wall 4",detected
+0080100000356937,facade,90.0,18.0,0.0,182947.2,579782.4,"oblique photo, 0 openings on wall 6",detected
+0080100000357337,facade,90.0,18.0,7.7,182972.6,579773.9,"oblique photo, 3 openings on wall 5",detected
+0080100000357339,facade,90.0,358.0,4.7,182901.0,579727.4,"oblique photo, 3 openings on wall 3",detected
+0080100000357340,facade,90.0,358.0,3.5,182907.0,579727.5,"oblique photo, 2 openings on wall 3",detected
+0080100000357341,facade,90.0,358.0,1.1,182919.0,579727.8,"oblique photo, 1 openings on wall 3",detected
+0080100000357342,facade,90.0,358.0,4.9,182930.5,579708.5,"oblique photo, 4 openings on wall 3",detected
+0080100000357343,facade,90.0,358.0,5.2,182936.5,579708.6,"oblique photo, 2 openings on wall 3",detected
+0080100000357344,facade,90.0,358.0,2.4,182918.5,579708.3,"oblique photo, 1 openings on wall 4",detected
+0080100000357626,facade,90.0,311.0,2.0,182880.3,579747.3,"oblique photo, 2 openings on wall 11",detected
+0080100000357645,facade,90.0,358.0,3.0,182913.0,579727.6,"oblique photo, 1 openings on wall 3",detected
+0080100000357704,facade,90.0,352.0,11.0,182787.0,579774.0,"oblique photo, 6 openings on wall 29",detected
+0080100000357704,facade,90.0,352.0,1.2,182784.7,579773.6,"oblique photo, 2 openings on wall 32",detected
+0080100000357704,facade,90.0,352.0,29.6,182778.4,579772.8,"oblique photo, 13 openings on wall 36",detected
+0080100000357704,facade,90.0,352.0,18.1,182764.3,579770.9,"oblique photo, 8 openings on wall 37",detected
+0080100000357704,facade,90.0,352.0,10.0,182790.6,579774.4,"oblique photo, 5 openings on wall 60",detected
+0080100000357704,facade,90.0,352.0,19.5,182770.1,579771.7,"oblique photo, 9 openings on wall 79",detected
+0080100000357715,facade,90.0,358.0,2.6,182942.6,579708.8,"oblique photo, 1 openings on wall 3",detected
+0080100000358221,facade,90.0,3.0,14.2,182824.1,579595.3,"oblique photo, 3 openings on wall 20",detected
+0080100000358223,facade,90.0,2.0,3.7,182948.0,579607.3,"oblique photo, 3 openings on wall 19",detected
+0080100000358223,facade,90.0,2.0,4.7,182937.4,579607.8,"oblique photo, 3 openings on wall 36",detected
+0080100000358223,facade,90.0,2.0,4.4,182939.9,579606.4,"oblique photo, 2 openings on wall 48",detected
+0080100000358228,facade,90.0,1.0,10.3,182937.9,579624.8,"oblique photo, 5 openings on wall 1",detected
+0080100000358232,facade,90.0,6.0,0.8,182975.3,579507.0,"oblique photo, 2 openings on wall 4",detected
+0080100000358232,facade,90.0,8.0,0.0,182972.3,579507.4,"oblique photo, 0 openings on wall 15",detected
+0080100000358232,facade,90.0,6.0,0.0,182967.2,579507.8,"oblique photo, 0 openings on wall 18",detected
+0080100000358449,facade,90.0,9.0,0.9,182908.7,579505.3,"oblique photo, 2 openings on wall 12",detected
+0080100000358450,facade,90.0,9.0,0.0,182913.1,579533.8,"oblique photo, 0 openings on wall 1",detected
+0080100000358452,facade,90.0,6.0,0.0,182923.8,579513.1,"oblique photo, 0 openings on wall 16",detected
+0080100000358454,facade,90.0,7.0,0.0,182922.5,579503.7,"oblique photo, 0 openings on wall 2",detected
+0080100000358477,facade,90.0,4.0,1.1,182762.5,579622.3,"oblique photo, 1 openings on wall 8",detected
+0080100000358545,facade,90.0,9.0,2.8,182914.3,579444.7,"oblique photo, 2 openings on wall 43",detected
+0080100000358616,facade,90.0,7.0,3.7,182944.7,579462.1,"oblique photo, 1 openings on wall 6",detected
+0080100000358908,facade,90.0,2.0,3.0,182884.1,579587.9,"oblique photo, 2 openings on wall 16",detected
+0080100000358908,facade,90.0,2.0,1.9,182881.1,579588.4,"oblique photo, 5 openings on wall 29",detected
+0080100000358913,facade,90.0,355.0,0.0,182995.9,579626.3,"oblique photo, 0 openings on wall 4",detected
+0080100000358913,facade,90.0,355.0,2.5,182993.2,579626.0,"oblique photo, 1 openings on wall 5",detected
+0080100000358937,facade,90.0,2.0,6.6,182936.0,579585.3,"oblique photo, 2 openings on wall 9",detected
+0080100000358938,facade,90.0,7.0,0.0,182955.2,579506.9,"oblique photo, 0 openings on wall 12",detected
+0080100000358939,facade,90.0,6.0,1.7,182966.3,579500.3,"oblique photo, 2 openings on wall 1",detected
+0080100000358940,facade,90.0,6.0,0.0,182987.9,579503.3,"oblique photo, 0 openings on wall 6",detected
+0080100000358940,facade,90.0,8.0,0.0,182990.4,579503.0,"oblique photo, 0 openings on wall 7",detected
+0080100000358940,facade,90.0,8.0,0.0,182993.3,579502.6,"oblique photo, 0 openings on wall 12",detected
+0080100000358976,facade,90.0,7.0,11.0,182932.3,579440.6,"oblique photo, 6 openings on wall 26",detected
+0080100000360514,facade,90.0,8.0,0.0,182827.4,579501.5,"oblique photo, 0 openings on wall 17",detected
+0080100000360546,facade,90.0,4.0,0.4,182983.3,579444.5,"oblique photo, 1 openings on wall 17",detected
+0080100000360547,facade,90.0,8.0,1.1,182900.6,579452.5,"oblique photo, 1 openings on wall 6",detected
+0080100000360679,facade,90.0,1.0,0.0,182927.7,579551.2,"oblique photo, 0 openings on wall 6",detected
+0080100000360680,facade,90.0,7.0,3.2,182925.7,579464.6,"oblique photo, 2 openings on wall 2",detected
+0080100000360989,facade,90.0,2.0,10.1,182930.0,579585.8,"oblique photo, 5 openings on wall 6",detected
+0080100000361750,facade,90.0,6.0,1.6,182962.5,579491.3,"oblique photo, 3 openings on wall 17",detected
+0080100000362083,facade,90.0,6.0,0.0,182966.8,579547.8,"oblique photo, 0 openings on wall 2",detected
+0080100000362083,facade,90.0,7.0,0.0,182969.6,579547.4,"oblique photo, 0 openings on wall 4",detected
+0080100000362130,facade,90.0,7.0,2.5,182938.8,579462.9,"oblique photo, 1 openings on wall 11",detected
+0080100000362132,facade,90.0,2.0,15.8,182924.0,579585.9,"oblique photo, 6 openings on wall 3",detected
+0080100000362800,facade,90.0,8.0,6.0,182868.3,579633.0,"oblique photo, 2 openings on wall 13",detected
+0080100000363439,facade,90.0,7.0,0.9,182929.3,579464.2,"oblique photo, 1 openings on wall 5",detected
+0080100000363442,facade,90.0,7.0,4.0,182910.5,579495.8,"oblique photo, 2 openings on wall 21",detected
+0080100000363871,facade,90.0,7.0,4.3,182919.8,579465.4,"oblique photo, 1 openings on wall 8",detected
+0080100000365578,facade,90.0,3.0,5.3,182830.8,579594.9,"oblique photo, 1 openings on wall 7",detected
+0080100000365579,facade,90.0,7.0,7.0,182873.6,579561.5,"oblique photo, 3 openings on wall 1",detected
+0080100000365579,facade,90.0,7.0,0.0,182853.3,579564.2,"oblique photo, 0 openings on wall 11",detected
+0080100000365580,facade,90.0,2.0,0.0,182850.0,579593.9,"oblique photo, 0 openings on wall 3",detected
+0080100000365581,facade,90.0,7.0,0.0,182882.9,579538.5,"oblique photo, 0 openings on wall 10",detected
+0080100000365581,facade,90.0,7.0,0.0,182886.8,579538.0,"oblique photo, 0 openings on wall 13",detected
+0080100000365581,facade,90.0,7.0,8.6,182873.5,579536.7,"oblique photo, 4 openings on wall 22",detected
+0080100000365582,facade,90.0,13.0,17.9,182845.7,579637.7,"oblique photo, 8 openings on wall 16",detected
+0080100000365583,facade,90.0,13.0,26.5,182857.1,579635.0,"oblique photo, 7 openings on wall 1",detected
+0080100000365583,facade,90.0,13.0,0.0,182852.2,579636.1,"oblique photo, 0 openings on wall 24",detected
+0080100000365621,facade,90.0,7.0,0.7,182954.1,579518.8,"oblique photo, 2 openings on wall 12",detected
+0080100000365621,facade,90.0,7.0,1.6,182947.5,579522.6,"oblique photo, 2 openings on wall 15",detected
+0080100000365621,facade,90.0,7.0,1.3,182951.6,579522.1,"oblique photo, 1 openings on wall 16",detected
+0080100000365631,facade,90.0,11.0,0.0,182842.0,579619.4,"oblique photo, 0 openings on wall 21",detected
+0080100000365648,facade,90.0,9.0,2.3,182875.1,579525.2,"oblique photo, 3 openings on wall 8",detected
+0080100000365648,facade,90.0,8.0,0.0,182867.8,579526.6,"oblique photo, 0 openings on wall 13",detected
+0080100000365649,facade,90.0,7.0,0.0,182896.0,579586.2,"oblique photo, 0 openings on wall 8",detected
+0080100000365650,facade,90.0,8.0,0.0,182909.2,579561.5,"oblique photo, 0 openings on wall 1",detected
+0080100000365650,facade,90.0,6.0,0.0,182917.0,579560.2,"oblique photo, 0 openings on wall 5",detected
+0080100000365650,facade,90.0,7.0,0.0,182912.2,579561.1,"oblique photo, 0 openings on wall 10",detected
+0080100000365650,facade,90.0,7.0,0.0,182914.7,579560.7,"oblique photo, 0 openings on wall 13",detected
+0080100000365651,facade,90.0,2.0,11.6,182912.1,579586.5,"oblique photo, 5 openings on wall 13",detected
+0080100000365652,facade,90.0,2.0,10.3,182918.1,579586.4,"oblique photo, 4 openings on wall 10",detected
+0080100000365653,facade,90.0,2.0,0.0,182890.1,579609.3,"oblique photo, 0 openings on wall 10",detected
+0080100000365653,facade,90.0,2.0,0.0,182894.2,579609.1,"oblique photo, 0 openings on wall 11",detected
+0080100000365654,facade,90.0,5.0,3.1,182889.2,579630.1,"oblique photo, 4 openings on wall 5",detected
+0080100000365654,facade,90.0,5.0,3.0,182886.8,579630.3,"oblique photo, 3 openings on wall 10",detected
+0080100000365655,facade,90.0,5.0,14.8,182932.4,579625.1,"oblique photo, 12 openings on wall 8",detected
+0080100000365655,facade,90.0,5.0,15.7,182927.4,579625.6,"oblique photo, 14 openings on wall 10",detected
+0080100000365950,facade,90.0,7.0,2.7,182954.3,579460.9,"oblique photo, 1 openings on wall 2",detected
+0080100000365951,facade,90.0,7.0,0.0,182957.6,579460.0,"oblique photo, 0 openings on wall 3",detected
+0080100000365951,facade,90.0,7.0,1.0,182965.2,579459.5,"oblique photo, 2 openings on wall 9",detected
+0080100000365951,facade,90.0,7.0,2.4,182969.5,579458.9,"oblique photo, 4 openings on wall 11",detected
+0080100000365962,facade,90.0,7.0,1.0,182935.2,579463.4,"oblique photo, 2 openings on wall 1",detected
+0080100000365963,facade,90.0,7.0,0.0,182910.2,579466.7,"oblique photo, 0 openings on wall 8",detected
+0080100000365965,facade,90.0,7.0,6.8,182983.1,579457.6,"oblique photo, 5 openings on wall 6",detected
+0080100000365966,facade,90.0,7.0,0.0,182993.6,579435.2,"oblique photo, 0 openings on wall 15",detected
+0080100000365966,facade,90.0,7.0,0.0,182990.1,579435.7,"oblique photo, 0 openings on wall 19",detected
+0080100000365966,facade,90.0,7.0,3.8,182986.7,579436.1,"oblique photo, 5 openings on wall 24",detected
+0080100000365971,facade,90.0,7.0,0.0,182952.5,579420.2,"oblique photo, 0 openings on wall 6",detected
+0080100000365971,facade,90.0,8.0,1.2,182949.2,579417.7,"oblique photo, 2 openings on wall 10",detected
+0080100000365972,facade,90.0,8.0,10.6,182936.8,579415.3,"oblique photo, 2 openings on wall 13",detected
+0080100000366658,facade,90.0,17.0,10.7,182772.7,579650.5,"oblique photo, 5 openings on wall 7",detected
+0080100000366708,facade,90.0,19.0,8.9,182768.6,579651.9,"oblique photo, 6 openings on wall 3",detected
+0080100000366708,facade,90.0,19.0,8.0,182766.2,579652.7,"oblique photo, 4 openings on wall 5",detected
+0080100000367157,facade,90.0,2.0,0.0,182936.1,579558.6,"oblique photo, 0 openings on wall 2",detected
+0080100000367157,facade,90.0,1.0,0.0,182928.0,579558.9,"oblique photo, 0 openings on wall 7",detected
+0080100000367157,facade,90.0,1.0,0.0,182933.1,579558.7,"oblique photo, 0 openings on wall 9",detected
+0080100000367157,facade,90.0,1.0,0.6,182930.5,579558.8,"oblique photo, 1 openings on wall 13",detected
+0080100000367442,facade,90.0,7.0,0.8,182948.4,579461.7,"oblique photo, 1 openings on wall 9",detected
+0080100000367446,facade,90.0,8.0,0.0,182922.1,579501.8,"oblique photo, 0 openings on wall 5",detected
+0080100000367447,facade,90.0,9.0,0.8,182914.5,579543.3,"oblique photo, 2 openings on wall 6",detected
+0080100000367479,facade,90.0,356.0,8.3,182968.8,579624.8,"oblique photo, 5 openings on wall 64",detected
+0080100000367479,facade,90.0,357.0,0.0,182974.6,579624.9,"oblique photo, 0 openings on wall 70",detected
+0080100000367481,facade,90.0,7.0,0.0,182857.9,579610.0,"oblique photo, 0 openings on wall 3",detected
+0080100000367481,facade,90.0,5.0,5.3,182853.7,579606.7,"oblique photo, 3 openings on wall 5",detected
+0080100000368091,facade,90.0,6.0,6.2,182985.0,579477.1,"oblique photo, 2 openings on wall 2",detected
+0080100000368171,facade,90.0,9.0,1.0,182872.9,579503.0,"oblique photo, 1 openings on wall 7",detected
+0080100000368466,facade,90.0,7.0,0.0,182965.8,579422.9,"oblique photo, 0 openings on wall 8",detected
+0080100000368466,facade,90.0,6.0,0.0,182956.0,579424.1,"oblique photo, 0 openings on wall 10",detected
+0080100000368466,facade,90.0,6.0,0.0,182961.2,579423.5,"oblique photo, 0 openings on wall 11",detected
+0080100000368495,facade,90.0,358.0,19.0,182990.6,579412.6,"oblique photo, 6 openings on wall 11",detected
+0080100000368496,facade,90.0,7.0,2.5,182996.2,579428.6,"oblique photo, 5 openings on wall 3",detected
+0080100000368498,facade,90.0,8.0,0.0,182830.1,579480.6,"oblique photo, 0 openings on wall 7",detected
+0080100000368499,facade,90.0,8.0,0.2,182904.9,579465.3,"oblique photo, 1 openings on wall 5",detected
+0080100000368499,facade,90.0,7.0,4.4,182898.6,579468.2,"oblique photo, 3 openings on wall 15",detected
+0080100000368499,facade,90.0,7.0,2.2,182895.2,579468.6,"oblique photo, 3 openings on wall 16",detected
+0080100000368500,facade,90.0,7.0,0.0,182919.8,579482.5,"oblique photo, 0 openings on wall 14",detected
+0080100000369240,facade,90.0,8.0,0.0,182921.2,579494.2,"oblique photo, 0 openings on wall 8",detected
+0080100000369241,facade,90.0,7.0,0.0,182924.9,579520.6,"oblique photo, 0 openings on wall 10",detected
+0080100000369246,facade,90.0,7.0,0.0,182973.6,579576.6,"oblique photo, 0 openings on wall 1",detected
+0080100000369246,facade,90.0,6.0,2.5,182979.7,579574.6,"oblique photo, 1 openings on wall 14",detected
+0080100000487743,facade,90.0,10.0,0.0,182854.4,579481.3,"oblique photo, 0 openings on wall 1",detected
+0080100000488226,facade,90.0,356.0,0.0,182769.7,579794.0,"oblique photo, 0 openings on wall 3",detected
+0080100000493864,facade,90.0,305.0,0.0,182906.5,579755.9,"oblique photo, 0 openings on wall 3",detected
+0080100000493866,facade,90.0,305.0,0.0,182904.5,579753.1,"oblique photo, 0 openings on wall 3",detected
+0080100000494444,facade,90.0,8.0,0.0,182824.7,579435.6,"oblique photo, 0 openings on wall 4",detected
+0080100000494445,facade,90.0,8.0,0.0,182821.3,579436.2,"oblique photo, 0 openings on wall 4",detected
+0080100000495045,facade,90.0,8.0,0.0,182839.9,579485.5,"oblique photo, 0 openings on wall 2",detected
+0080100000495046,facade,90.0,8.0,0.0,182843.0,579485.0,"oblique photo, 0 openings on wall 4",detected
+0080100000495047,facade,90.0,8.0,0.0,182846.0,579484.6,"oblique photo, 0 openings on wall 4",detected
+0080100000495048,facade,90.0,8.0,0.0,182849.1,579484.1,"oblique photo, 0 openings on wall 4",detected
+0080100000495059,facade,90.0,8.0,0.0,182859.0,579519.2,"oblique photo, 0 openings on wall 1",detected
+0080100000495588,facade,90.0,311.0,3.7,182868.0,579733.5,"oblique photo, 1 openings on wall 14",detected
+0080100000495588,facade,90.0,311.0,6.3,182870.6,579736.4,"oblique photo, 2 openings on wall 29",detected
+0080100000495588,facade,90.0,311.0,3.8,182873.8,579739.9,"oblique photo, 1 openings on wall 30",detected
+0080100000496599,facade,90.0,358.0,6.7,182981.7,579625.1,"oblique photo, 3 openings on wall 16",detected
+0080100000497456,facade,90.0,6.0,11.4,182888.7,579689.0,"oblique photo, 4 openings on wall 10",detected
+0080100000501449,facade,90.0,358.0,1.4,182916.8,579693.3,"oblique photo, 1 openings on wall 3",detected
+0080100000501450,facade,90.0,358.0,0.0,182928.9,579693.5,"oblique photo, 0 openings on wall 3",detected
+0080100000501451,facade,90.0,358.0,0.0,182941.1,579693.8,"oblique photo, 0 openings on wall 3",detected
+0080100000501454,facade,90.0,358.0,0.0,182984.4,579694.7,"oblique photo, 0 openings on wall 3",detected
+0080100010085151,facade,90.0,357.0,0.0,182984.4,579758.8,"oblique photo, 0 openings on wall 3",detected
+0080100010088233,facade,90.0,358.0,0.0,182988.5,579668.9,"oblique photo, 0 openings on wall 3",detected
+0080100011115179,facade,90.0,7.0,0.0,182932.4,579448.2,"oblique photo, 0 openings on wall 6",detected
+0080100011115800,facade,90.0,7.0,0.0,182954.2,579487.7,"oblique photo, 0 openings on wall 2",detected
+0080100011115802,facade,90.0,7.0,0.0,182956.5,579516.3,"oblique photo, 0 openings on wall 4",detected
+0080100011115804,facade,90.0,8.0,0.0,182919.1,579494.4,"oblique photo, 0 openings on wall 4",detected
+0080100011115808,facade,90.0,6.0,0.5,182921.5,579513.4,"oblique photo, 1 openings on wall 1",detected
+0080100011115811,facade,90.0,9.0,0.0,182921.4,579530.7,"oblique photo, 0 openings on wall 2",detected
+0080100011115812,facade,90.0,7.0,0.0,182922.8,579532.6,"oblique photo, 0 openings on wall 1",detected
+0080100011115814,facade,90.0,1.0,1.6,182925.1,579541.7,"oblique photo, 2 openings on wall 1",detected
+0080100011115815,facade,90.0,3.0,0.0,182924.3,579549.3,"oblique photo, 0 openings on wall 2",detected
+0080100011115816,facade,90.0,1.0,0.0,182925.5,579551.1,"oblique photo, 0 openings on wall 4",detected
+0080100011115818,facade,90.0,6.0,0.0,182920.2,579559.9,"oblique photo, 0 openings on wall 1",detected
+0080100011115819,facade,90.0,6.0,0.2,182919.2,579552.5,"oblique photo, 1 openings on wall 1",detected
+0080100011115822,facade,90.0,8.0,0.0,182917.6,579540.8,"oblique photo, 0 openings on wall 1",detected
+0080100011115823,facade,90.0,8.0,0.0,182913.9,579521.8,"oblique photo, 0 openings on wall 4",detected
+0080100011115826,facade,90.0,8.0,0.0,182871.0,579514.3,"oblique photo, 0 openings on wall 2",detected
+0080100011115827,facade,90.0,8.0,0.0,182872.0,579523.8,"oblique photo, 0 openings on wall 4",detected
+0080100011117794,facade,90.0,6.0,0.0,182911.7,579488.1,"oblique photo, 0 openings on wall 1",detected
+0080100011119102,facade,90.0,7.0,0.0,182837.1,579569.3,"oblique photo, 0 openings on wall 6",detected
+0080100011119160,facade,90.0,358.0,0.0,182930.7,579734.6,"oblique photo, 0 openings on wall 1",detected
+0080100011121791,facade,90.0,6.0,0.0,182927.0,579679.4,"oblique photo, 0 openings on wall 4",detected
+0080100011127867,facade,90.0,307.0,0.0,182902.5,579750.4,"oblique photo, 0 openings on wall 3",detected
+0080100011127868,facade,90.0,358.0,0.0,182931.6,579693.9,"oblique photo, 0 openings on wall 6",detected
+0080100011127869,facade,90.0,4.0,1.3,182921.6,579565.5,"oblique photo, 1 openings on wall 2",detected
+0080100011127870,facade,90.0,1.0,0.0,182927.8,579568.7,"oblique photo, 0 openings on wall 1",detected
+0080100011128124,facade,90.0,7.0,0.0,182912.3,579451.8,"oblique photo, 0 openings on wall 4",detected
+0080100011128131,facade,90.0,5.0,0.0,182998.5,579486.0,"oblique photo, 0 openings on wall 3",detected
+0080100011128137,facade,90.0,8.0,0.0,182918.5,579535.6,"oblique photo, 0 openings on wall 2",detected
+0080100011128138,facade,90.0,8.0,0.0,182917.9,579531.1,"oblique photo, 0 openings on wall 1",detected
+0080100011128139,facade,90.0,8.0,0.0,182917.2,579526.2,"oblique photo, 0 openings on wall 1",detected
+0080100011128140,facade,90.0,7.0,0.0,182913.4,579502.5,"oblique photo, 0 openings on wall 2",detected
+0080100011128141,facade,90.0,8.0,0.0,182859.5,579480.4,"oblique photo, 0 openings on wall 2",detected
+0080100011133355,facade,90.0,358.0,0.0,182905.3,579735.0,"oblique photo, 0 openings on wall 2",detected
+0080100011133356,facade,90.0,5.0,0.0,182915.4,579670.0,"oblique photo, 0 openings on wall 1",detected
+0080100011133357,facade,90.0,5.0,1.4,182918.0,579669.8,"oblique photo, 1 openings on wall 4",detected
+0080100011133363,facade,90.0,6.0,0.9,182963.5,579500.7,"oblique photo, 2 openings on wall 6",detected
+0080100011133364,facade,90.0,6.0,0.0,182963.3,579498.5,"oblique photo, 0 openings on wall 4",detected
+0080100011139501,facade,90.0,5.0,0.0,182864.2,579566.8,"oblique photo, 0 openings on wall 2",detected
+0080100011139505,facade,90.0,7.0,0.0,182968.6,579562.8,"oblique photo, 0 openings on wall 2",detected
+0080100011139506,facade,90.0,7.0,0.0,182964.9,579529.9,"oblique photo, 0 openings on wall 1",detected
+0080100011139507,facade,90.0,7.0,0.0,182961.9,579517.5,"oblique photo, 0 openings on wall 4",detected
+0080100011139509,facade,90.0,9.0,0.0,182928.7,579447.3,"oblique photo, 0 openings on wall 4",detected
+0080100011150371,facade,90.0,8.0,0.0,182830.8,579454.2,"oblique photo, 0 openings on wall 1",detected
+0080100000336117,facade,90.0,88.0,3.6,182990.4,579650.7,"oblique photo, 7 openings on wall 5",detected
+0080100000336117,facade,90.0,89.0,0.0,182990.3,579654.4,"oblique photo, 0 openings on wall 10",detected
+0080100000336117,facade,90.0,95.0,0.0,182982.5,579663.9,"oblique photo, 0 openings on wall 32",detected
+0080100000336117,facade,90.0,95.0,0.0,182983.6,579674.8,"oblique photo, 0 openings on wall 53",detected
+0080100000336117,facade,90.0,95.0,3.9,182983.3,579671.2,"oblique photo, 2 openings on wall 214",detected
+0080100000336117,facade,90.0,95.0,3.3,182982.9,579667.5,"oblique photo, 1 openings on wall 215",detected
+0080100000336117,facade,90.0,95.0,0.0,182984.0,579678.4,"oblique photo, 0 openings on wall 232",detected
+0080100000336117,facade,90.0,89.0,0.0,182985.5,579659.2,"oblique photo, 0 openings on wall 339",detected
+0080100000336117,facade,90.0,95.0,17.8,182972.3,579661.0,"oblique photo, 6 openings on wall 366",detected
+0080100000336217,facade,90.0,88.0,2.7,182932.2,579735.6,"oblique photo, 2 openings on wall 4",detected
+0080100000336218,facade,90.0,88.0,0.0,182932.2,579737.7,"oblique photo, 0 openings on wall 4",detected
+0080100000336221,facade,90.0,86.0,0.0,182972.8,579758.2,"oblique photo, 0 openings on wall 2",detected
+0080100000336222,facade,90.0,89.0,0.0,182977.3,579738.6,"oblique photo, 0 openings on wall 1",detected
+0080100000336223,facade,90.0,88.0,0.0,182973.2,579738.5,"oblique photo, 0 openings on wall 1",detected
+0080100000336224,facade,90.0,88.0,0.0,182973.2,579736.4,"oblique photo, 0 openings on wall 2",detected
+0080100000336225,facade,90.0,87.0,0.0,182977.7,579726.7,"oblique photo, 0 openings on wall 4",detected
+0080100000336226,facade,90.0,89.0,0.0,182973.6,579724.6,"oblique photo, 0 openings on wall 2",detected
+0080100000336227,facade,90.0,89.0,0.0,182973.6,579726.6,"oblique photo, 0 openings on wall 1",detected
+0080100000336229,facade,90.0,87.0,2.0,182932.2,579725.7,"oblique photo, 1 openings on wall 2",detected
+0080100000336996,facade,90.0,108.0,0.0,182936.0,579768.0,"oblique photo, 0 openings on wall 1",detected
+0080100000337002,facade,90.0,89.0,0.0,182973.0,579748.4,"oblique photo, 0 openings on wall 1",detected
+0080100000337029,facade,90.0,99.0,51.7,182778.8,579684.4,"oblique photo, 12 openings on wall 23",detected
+0080100000337035,facade,90.0,87.0,2.8,182932.3,579723.7,"oblique photo, 1 openings on wall 2",detected
+0080100000337036,facade,90.0,88.0,0.0,182899.8,579733.4,"oblique photo, 0 openings on wall 1",detected
+0080100000337040,facade,90.0,93.0,0.1,182910.4,579682.5,"oblique photo, 1 openings on wall 8",detected
+0080100000337049,facade,90.0,89.0,0.0,182977.3,579736.5,"oblique photo, 0 openings on wall 1",detected
+0080100000337051,facade,90.0,89.0,2.2,182977.1,579748.5,"oblique photo, 1 openings on wall 1",detected
+0080100000337052,facade,90.0,88.0,0.0,182973.4,579693.0,"oblique photo, 0 openings on wall 1",detected
+0080100000337057,facade,90.0,116.0,0.0,182899.7,579746.1,"oblique photo, 0 openings on wall 2",detected
+0080100000337059,facade,90.0,127.0,4.7,182918.5,579761.5,"oblique photo, 1 openings on wall 1",detected
+0080100000337060,facade,90.0,96.0,9.3,182926.7,579769.2,"oblique photo, 13 openings on wall 1",detected
+0080100000337060,facade,90.0,96.0,6.6,182926.3,579765.1,"oblique photo, 11 openings on wall 2",detected
+0080100000337060,facade,90.0,96.0,16.5,182927.4,579775.9,"oblique photo, 20 openings on wall 32",detected
+0080100000337062,facade,90.0,89.0,1.7,182977.0,579750.5,"oblique photo, 1 openings on wall 2",detected
+0080100000337063,facade,90.0,89.0,0.0,182973.0,579750.5,"oblique photo, 0 openings on wall 2",detected
+0080100000337066,facade,90.0,95.0,8.6,182886.5,579695.3,"oblique photo, 9 openings on wall 6",detected
+0080100000337066,facade,90.0,95.0,0.2,182887.0,579704.6,"oblique photo, 1 openings on wall 9",detected
+0080100000337068,facade,90.0,88.0,2.2,182931.7,579747.6,"oblique photo, 2 openings on wall 2",detected
+0080100000337069,facade,90.0,88.0,1.9,182931.7,579749.7,"oblique photo, 1 openings on wall 2",detected
+0080100000337070,facade,90.0,88.0,0.0,182911.8,579733.7,"oblique photo, 0 openings on wall 2",detected
+0080100000337074,facade,90.0,96.0,0.0,182912.6,579671.8,"oblique photo, 0 openings on wall 6",detected
+0080100000337082,facade,90.0,89.0,0.0,182990.1,579662.7,"oblique photo, 0 openings on wall 4",detected
+0080100000338692,facade,90.0,98.0,0.0,182857.2,579486.5,"oblique photo, 0 openings on wall 4",detected
+0080100000338700,facade,90.0,98.0,0.0,182858.2,579456.9,"oblique photo, 0 openings on wall 1",detected
+0080100000338702,facade,90.0,99.0,2.6,182871.1,579458.2,"oblique photo, 1 openings on wall 9",detected
+0080100000338702,facade,90.0,98.0,6.2,182873.8,579452.6,"oblique photo, 3 openings on wall 18",detected
+0080100000338746,facade,90.0,96.0,0.0,182997.0,579470.6,"oblique photo, 0 openings on wall 5",detected
+0080100000338825,facade,90.0,98.0,0.0,182846.8,579413.2,"oblique photo, 0 openings on wall 15",detected
+0080100000338875,facade,90.0,98.0,0.7,182879.1,579474.4,"oblique photo, 1 openings on wall 1",detected
+0080100000339447,facade,90.0,98.0,1.7,182880.7,579485.2,"oblique photo, 3 openings on wall 1",detected
+0080100000339562,facade,90.0,98.0,0.8,182914.0,579456.5,"oblique photo, 1 openings on wall 15",detected
+0080100000339570,facade,90.0,96.0,6.6,182980.3,579534.5,"oblique photo, 3 openings on wall 7",detected
+0080100000339633,facade,90.0,98.0,0.0,182880.1,579481.1,"oblique photo, 0 openings on wall 8",detected
+0080100000339650,facade,90.0,96.0,5.8,182973.9,579481.0,"oblique photo, 2 openings on wall 2",detected
+0080100000339651,facade,90.0,97.0,5.4,182930.0,579484.2,"oblique photo, 3 openings on wall 9",detected
+0080100000339676,facade,90.0,98.0,0.0,182868.8,579419.4,"oblique photo, 0 openings on wall 10",detected
+0080100000339676,facade,90.0,98.0,0.0,182868.2,579415.1,"oblique photo, 0 openings on wall 11",detected
+0080100000339678,facade,90.0,98.0,6.0,182869.6,579424.4,"oblique photo, 3 openings on wall 3",detected
+0080100000339679,facade,90.0,98.0,6.3,182870.4,579430.0,"oblique photo, 4 openings on wall 1",detected
+0080100000339680,facade,90.0,98.0,6.2,182871.3,579435.7,"oblique photo, 3 openings on wall 1",detected
+0080100000339681,facade,90.0,98.0,7.9,182872.1,579441.3,"oblique photo, 7 openings on wall 1",detected
+0080100000339682,facade,90.0,98.0,6.3,182873.0,579447.0,"oblique photo, 3 openings on wall 5",detected
+0080100000339685,facade,90.0,96.0,6.5,182979.0,579523.8,"oblique photo, 4 openings on wall 14",detected
+0080100000340059,facade,90.0,98.0,8.1,182884.9,579513.2,"oblique photo, 2 openings on wall 11",detected
+0080100000340060,facade,90.0,98.0,6.7,182891.3,579582.1,"oblique photo, 6 openings on wall 12",detected
+0080100000340074,facade,90.0,96.0,0.0,182992.6,579469.2,"oblique photo, 0 openings on wall 3",detected
+0080100000340074,facade,90.0,96.0,0.9,182992.4,579480.6,"oblique photo, 3 openings on wall 8",detected
+0080100000340074,facade,90.0,96.0,0.0,182992.9,579472.2,"oblique photo, 0 openings on wall 18",detected
+0080100000340074,facade,90.0,96.0,0.0,182993.2,579474.6,"oblique photo, 0 openings on wall 23",detected
+0080100000340171,facade,90.0,98.0,3.4,182948.1,579482.5,"oblique photo, 4 openings on wall 9",detected
+0080100000340171,facade,90.0,97.0,0.0,182952.9,579479.3,"oblique photo, 0 openings on wall 10",detected
+0080100000340172,facade,90.0,99.0,2.6,182900.0,579456.9,"oblique photo, 1 openings on wall 8",detected
+0080100000340204,facade,90.0,98.0,0.0,182889.8,579563.0,"oblique photo, 0 openings on wall 7",detected
+0080100000340208,facade,90.0,99.0,0.0,182860.0,579536.6,"oblique photo, 0 openings on wall 1",detected
+0080100000340208,facade,90.0,98.0,4.3,182846.7,579547.3,"oblique photo, 2 openings on wall 10",detected
+0080100000340208,facade,90.0,99.0,0.0,182855.2,579529.8,"oblique photo, 0 openings on wall 30",detected
+0080100000340209,facade,90.0,96.0,0.0,182947.8,579423.9,"oblique photo, 0 openings on wall 3",detected
+0080100000340218,facade,90.0,99.0,13.6,182832.0,579584.8,"oblique photo, 3 openings on wall 12",detected
+0080100000340218,facade,90.0,99.0,5.2,182831.1,579578.7,"oblique photo, 2 openings on wall 14",detected
+0080100000340231,facade,90.0,101.0,0.0,182844.7,579620.8,"oblique photo, 0 openings on wall 5",detected
+0080100000340234,facade,90.0,95.0,0.0,182878.7,579575.5,"oblique photo, 0 openings on wall 12",detected
+0080100000340280,facade,90.0,96.0,0.0,182990.3,579449.9,"oblique photo, 0 openings on wall 2",detected
+0080100000340280,facade,90.0,97.0,0.0,182990.9,579455.0,"oblique photo, 0 openings on wall 3",detected
+0080100000340283,facade,90.0,99.0,0.0,182994.3,579443.7,"oblique photo, 0 openings on wall 21",detected
+0080100000340409,facade,90.0,97.0,1.7,182951.9,579510.5,"oblique photo, 1 openings on wall 12",detected
+0080100000340992,facade,90.0,97.0,2.9,182950.7,579501.1,"oblique photo, 1 openings on wall 11",detected
+0080100000352313,facade,90.0,88.0,4.4,182945.3,579721.9,"oblique photo, 4 openings on wall 4",detected
+0080100000352316,facade,90.0,88.0,0.0,182928.3,579722.3,"oblique photo, 0 openings on wall 5",detected
+0080100000352316,facade,90.0,88.0,0.0,182928.2,579726.1,"oblique photo, 0 openings on wall 6",detected
+0080100000352329,facade,90.0,88.0,3.2,182944.6,579752.1,"oblique photo, 3 openings on wall 5",detected
+0080100000352330,facade,90.0,108.0,4.1,182945.8,579760.5,"oblique photo, 3 openings on wall 5",detected
+0080100000352331,facade,90.0,88.0,4.5,182990.6,579753.0,"oblique photo, 4 openings on wall 2",detected
+0080100000352347,facade,90.0,88.0,1.3,182989.3,579702.0,"oblique photo, 1 openings on wall 5",detected
+0080100000352347,facade,90.0,88.0,0.0,182989.3,579705.8,"oblique photo, 0 openings on wall 6",detected
+0080100000352348,facade,90.0,116.0,0.0,182897.7,579742.0,"oblique photo, 0 openings on wall 1",detected
+0080100000352348,facade,90.0,116.0,4.5,182894.5,579736.1,"oblique photo, 2 openings on wall 15",detected
+0080100000352348,facade,90.0,116.0,0.0,182896.0,579739.1,"oblique photo, 0 openings on wall 23",detected
+0080100000352352,facade,90.0,89.0,3.4,182964.3,579752.4,"oblique photo, 2 openings on wall 3",detected
+0080100000352363,facade,90.0,91.0,8.9,182871.0,579693.6,"oblique photo, 4 openings on wall 7",detected
+0080100000352364,facade,90.0,125.0,0.0,182911.4,579762.8,"oblique photo, 0 openings on wall 6",detected
+0080100000352367,facade,90.0,101.0,0.0,182874.0,579721.1,"oblique photo, 0 openings on wall 7",detected
+0080100000352367,facade,90.0,117.0,12.6,182876.2,579725.8,"oblique photo, 4 openings on wall 15",detected
+0080100000352369,facade,90.0,96.0,11.2,182863.5,579682.7,"oblique photo, 4 openings on wall 28",detected
+0080100000352370,facade,90.0,96.0,0.0,182884.4,579675.3,"oblique photo, 0 openings on wall 39",detected
+0080100000352371,facade,90.0,93.0,0.0,182908.6,579668.8,"oblique photo, 0 openings on wall 9",detected
+0080100000354409,facade,90.0,96.0,0.7,182933.0,579782.9,"oblique photo, 1 openings on wall 10",detected
+0080100000354409,facade,90.0,96.0,0.7,182933.4,579786.4,"oblique photo, 1 openings on wall 11",detected
+0080100000356937,facade,90.0,108.0,4.9,182951.5,579777.7,"oblique photo, 3 openings on wall 2",detected
+0080100000356938,facade,90.0,108.0,4.8,182949.6,579771.9,"oblique photo, 3 openings on wall 4",detected
+0080100000357319,facade,90.0,108.0,2.7,182947.7,579766.2,"oblique photo, 2 openings on wall 1",detected
+0080100000357320,facade,90.0,88.0,3.2,182944.8,579746.0,"oblique photo, 3 openings on wall 2",detected
+0080100000357321,facade,90.0,88.0,7.0,182944.9,579740.0,"oblique photo, 4 openings on wall 2",detected
+0080100000357322,facade,90.0,88.0,7.0,182945.0,579734.0,"oblique photo, 5 openings on wall 3",detected
+0080100000357323,facade,90.0,88.0,3.2,182945.1,579728.4,"oblique photo, 2 openings on wall 13",detected
+0080100000357323,facade,90.0,88.0,0.4,182945.2,579726.1,"oblique photo, 2 openings on wall 15",detected
+0080100000357324,facade,90.0,89.0,3.2,182964.8,579722.3,"oblique photo, 1 openings on wall 6",detected
+0080100000357325,facade,90.0,89.0,3.7,182964.7,579728.5,"oblique photo, 3 openings on wall 9",detected
+0080100000357326,facade,90.0,89.0,3.5,182964.6,579734.3,"oblique photo, 2 openings on wall 1",detected
+0080100000357327,facade,90.0,89.0,5.5,182964.5,579741.0,"oblique photo, 3 openings on wall 11",detected
+0080100000357328,facade,90.0,89.0,5.2,182964.4,579746.4,"oblique photo, 4 openings on wall 1",detected
+0080100000357329,facade,90.0,88.0,4.6,182991.3,579722.8,"oblique photo, 5 openings on wall 1",detected
+0080100000357330,facade,90.0,88.0,4.8,182991.2,579728.8,"oblique photo, 4 openings on wall 1",detected
+0080100000357331,facade,90.0,88.0,4.5,182991.0,579734.9,"oblique photo, 4 openings on wall 1",detected
+0080100000357332,facade,90.0,88.0,7.0,182990.9,579740.9,"oblique photo, 5 openings on wall 1",detected
+0080100000357333,facade,90.0,88.0,3.1,182990.8,579746.9,"oblique photo, 2 openings on wall 1",detected
+0080100000357657,facade,90.0,108.0,4.5,182990.8,579761.8,"oblique photo, 2 openings on wall 5",detected
+0080100000357657,facade,90.0,108.0,0.0,182992.0,579765.3,"oblique photo, 0 openings on wall 6",detected
+0080100000357704,facade,90.0,93.0,37.6,182792.5,579768.9,"oblique photo, 17 openings on wall 10",detected
+0080100000357704,facade,90.0,99.0,35.1,182783.2,579710.7,"oblique photo, 18 openings on wall 22",detected
+0080100000357704,facade,90.0,99.0,30.1,182784.5,579718.3,"oblique photo, 14 openings on wall 34",detected
+0080100000357704,facade,90.0,99.0,23.9,182785.6,579724.8,"oblique photo, 12 openings on wall 35",detected
+0080100000357704,facade,90.0,99.0,52.7,182790.3,579752.8,"oblique photo, 22 openings on wall 42",detected
+0080100000357704,facade,90.0,99.0,26.0,182791.6,579760.9,"oblique photo, 9 openings on wall 48",detected
+0080100000357704,facade,90.0,99.0,64.2,182788.1,579739.7,"oblique photo, 25 openings on wall 57",detected
+0080100000357704,facade,90.0,99.0,21.5,182781.4,579699.9,"oblique photo, 8 openings on wall 65",detected
+0080100000357704,facade,90.0,99.0,11.1,182782.2,579704.8,"oblique photo, 5 openings on wall 68",detected
+0080100000357704,facade,90.0,99.0,18.3,182786.5,579730.0,"oblique photo, 10 openings on wall 73",detected
+0080100000357715,facade,90.0,88.0,0.0,182945.7,579707.0,"oblique photo, 0 openings on wall 6",detected
+0080100000358220,facade,90.0,98.0,6.7,182822.7,579521.1,"oblique photo, 1 openings on wall 16",detected
+0080100000358222,facade,90.0,98.0,1.5,182885.7,579518.5,"oblique photo, 1 openings on wall 2",detected
+0080100000358223,facade,90.0,91.0,0.9,182952.6,579605.0,"oblique photo, 1 openings on wall 13",detected
+0080100000358223,facade,90.0,91.0,0.0,182950.7,579599.1,"oblique photo, 0 openings on wall 20",detected
+0080100000358230,facade,90.0,94.0,0.3,182913.0,579601.8,"oblique photo, 1 openings on wall 5",detected
+0080100000358232,facade,90.0,96.0,4.6,182976.6,579503.7,"oblique photo, 4 openings on wall 1",detected
+0080100000358449,facade,90.0,99.0,2.4,182907.8,579507.0,"oblique photo, 1 openings on wall 9",detected
+0080100000358450,facade,90.0,98.0,0.0,182914.0,579532.6,"oblique photo, 0 openings on wall 2",detected
+0080100000358450,facade,90.0,98.0,1.8,182912.1,579535.3,"oblique photo, 1 openings on wall 10",detected
+0080100000358451,facade,90.0,99.0,0.0,182912.6,579523.1,"oblique photo, 0 openings on wall 1",detected
+0080100000358451,facade,90.0,98.0,2.2,182910.7,579525.6,"oblique photo, 1 openings on wall 12",detected
+0080100000358452,facade,90.0,97.0,8.5,182933.7,579512.8,"oblique photo, 5 openings on wall 8",detected
+0080100000358453,facade,90.0,97.0,4.9,182930.4,579487.8,"oblique photo, 4 openings on wall 2",detected
+0080100000358454,facade,90.0,97.0,5.9,182932.4,579503.3,"oblique photo, 4 openings on wall 9",detected
+0080100000358455,facade,90.0,97.0,5.1,182932.9,579506.9,"oblique photo, 6 openings on wall 1",detected
+0080100000358477,facade,90.0,98.0,12.1,182771.7,579618.7,"oblique photo, 13 openings on wall 19",detected
+0080100000358593,facade,90.0,97.0,2.7,182814.8,579446.9,"oblique photo, 6 openings on wall 1",detected
+0080100000358593,facade,90.0,98.0,0.0,182814.3,579451.5,"oblique photo, 0 openings on wall 3",detected
+0080100000358594,facade,90.0,99.0,2.7,182804.0,579438.1,"oblique photo, 1 openings on wall 2",detected
+0080100000358594,facade,90.0,98.0,1.7,182814.9,579439.1,"oblique photo, 3 openings on wall 4",detected
+0080100000358616,facade,90.0,97.0,1.7,182942.9,579449.0,"oblique photo, 2 openings on wall 4",detected
+0080100000358616,facade,90.0,97.0,1.4,182942.5,579452.9,"oblique photo, 1 openings on wall 16",detected
+0080100000358617,facade,90.0,96.0,3.8,182969.9,579447.2,"oblique photo, 4 openings on wall 2",detected
+0080100000358905,facade,90.0,99.0,31.1,182824.7,579531.5,"oblique photo, 7 openings on wall 7",detected
+0080100000358907,facade,90.0,97.0,9.2,182833.2,579570.7,"oblique photo, 4 openings on wall 5",detected
+0080100000358908,facade,90.0,98.0,0.0,182885.5,579575.2,"oblique photo, 0 openings on wall 9",detected
+0080100000358937,facade,90.0,92.0,5.1,182938.3,579571.9,"oblique photo, 4 openings on wall 7",detected
+0080100000358937,facade,90.0,92.0,0.0,182938.7,579581.0,"oblique photo, 0 openings on wall 8",detected
+0080100000358937,facade,90.0,92.0,5.3,182938.0,579564.9,"oblique photo, 1 openings on wall 15",detected
+0080100000358938,facade,90.0,97.0,0.0,182958.9,579505.2,"oblique photo, 0 openings on wall 3",detected
+0080100000358939,facade,90.0,96.0,4.8,182976.2,579500.0,"oblique photo, 3 openings on wall 7",detected
+0080100000358940,facade,90.0,96.0,0.0,182997.0,579498.5,"oblique photo, 0 openings on wall 15",detected
+0080100000358940,facade,90.0,96.0,4.7,182994.9,579501.1,"oblique photo, 3 openings on wall 17",detected
+0080100000358976,facade,90.0,98.0,0.7,182936.8,579420.6,"oblique photo, 2 openings on wall 2",detected
+0080100000358976,facade,90.0,98.0,0.0,182935.6,579428.5,"oblique photo, 0 openings on wall 3",detected
+0080100000358976,facade,90.0,99.0,0.0,182935.4,579436.7,"oblique photo, 0 openings on wall 18",detected
+0080100000360514,facade,90.0,99.0,0.0,182828.0,579491.2,"oblique photo, 0 openings on wall 7",detected
+0080100000360514,facade,90.0,98.0,14.8,182828.8,579496.6,"oblique photo, 2 openings on wall 13",detected
+0080100000360514,facade,90.0,98.0,40.2,182827.2,579485.6,"oblique photo, 6 openings on wall 15",detected
+0080100000360547,facade,90.0,99.0,0.0,182901.5,579451.3,"oblique photo, 0 openings on wall 5",detected
+0080100000360547,facade,90.0,99.0,4.4,182899.6,579454.2,"oblique photo, 1 openings on wall 17",detected
+0080100000360677,facade,90.0,97.0,4.6,182936.6,579535.4,"oblique photo, 7 openings on wall 1",detected
+0080100000360678,facade,90.0,92.0,4.4,182937.2,579542.2,"oblique photo, 5 openings on wall 7",detected
+0080100000360679,facade,90.0,92.0,4.1,182937.5,579551.8,"oblique photo, 4 openings on wall 5",detected
+0080100000360680,facade,90.0,95.0,0.7,182923.5,579455.3,"oblique photo, 1 openings on wall 16",detected
+0080100000360683,facade,90.0,96.0,0.0,182995.5,579486.6,"oblique photo, 0 openings on wall 2",detected
+0080100000360683,facade,90.0,96.0,2.4,182992.9,579484.5,"oblique photo, 1 openings on wall 8",detected
+0080100000360684,facade,90.0,96.0,0.0,182995.8,579488.7,"oblique photo, 0 openings on wall 6",detected
+0080100000360684,facade,90.0,97.0,0.7,182993.7,579491.4,"oblique photo, 1 openings on wall 7",detected
+0080100000360685,facade,90.0,96.0,4.3,182994.1,579494.1,"oblique photo, 2 openings on wall 5",detected
+0080100000360685,facade,90.0,96.0,0.0,182996.7,579496.3,"oblique photo, 0 openings on wall 10",detected
+0080100000360989,facade,90.0,94.0,0.0,182928.4,579575.6,"oblique photo, 0 openings on wall 11",detected
+0080100000360990,facade,90.0,96.0,6.3,182981.0,579539.8,"oblique photo, 4 openings on wall 3",detected
+0080100000361692,facade,90.0,97.0,2.0,182949.4,579491.7,"oblique photo, 1 openings on wall 1",detected
+0080100000361692,facade,90.0,97.0,1.0,182952.8,579489.0,"oblique photo, 2 openings on wall 12",detected
+0080100000361749,facade,90.0,96.0,3.9,182975.5,579494.1,"oblique photo, 5 openings on wall 1",detected
+0080100000361750,facade,90.0,96.0,4.4,182975.1,579490.5,"oblique photo, 4 openings on wall 6",detected
+0080100000361751,facade,90.0,98.0,0.0,182906.8,579485.2,"oblique photo, 0 openings on wall 2",detected
+0080100000361751,facade,90.0,99.0,0.5,182904.8,579488.0,"oblique photo, 2 openings on wall 5",detected
+0080100000361752,facade,90.0,96.0,0.3,182911.1,579513.6,"oblique photo, 1 openings on wall 5",detected
+0080100000361752,facade,90.0,99.0,2.5,182909.2,579516.3,"oblique photo, 1 openings on wall 17",detected
+0080100000361753,facade,90.0,98.0,0.9,182909.4,579502.1,"oblique photo, 2 openings on wall 10",detected
+0080100000361754,facade,90.0,97.0,0.0,182981.8,579416.5,"oblique photo, 0 openings on wall 10",detected
+0080100000362082,facade,90.0,96.0,4.7,182983.4,579560.4,"oblique photo, 5 openings on wall 9",detected
+0080100000362083,facade,90.0,96.0,5.2,182981.6,579545.2,"oblique photo, 4 openings on wall 1",detected
+0080100000362084,facade,90.0,96.0,2.1,182979.9,579530.7,"oblique photo, 2 openings on wall 12",detected
+0080100000362084,facade,90.0,96.0,4.7,182979.5,579528.0,"oblique photo, 4 openings on wall 13",detected
+0080100000362085,facade,90.0,96.0,9.2,182978.4,579518.3,"oblique photo, 3 openings on wall 3",detected
+0080100000362130,facade,90.0,97.0,0.0,182939.9,579449.4,"oblique photo, 0 openings on wall 5",detected
+0080100000362132,facade,90.0,92.0,0.3,182922.6,579576.0,"oblique photo, 1 openings on wall 10",detected
+0080100000362453,facade,90.0,98.0,5.6,182911.1,579528.4,"oblique photo, 2 openings on wall 4",detected
+0080100000362453,facade,90.0,98.0,0.3,182913.7,579530.5,"oblique photo, 1 openings on wall 19",detected
+0080100000363441,facade,90.0,96.0,0.0,182982.3,579419.0,"oblique photo, 0 openings on wall 1",detected
+0080100000363442,facade,90.0,99.0,4.6,182906.3,579497.5,"oblique photo, 3 openings on wall 8",detected
+0080100000363442,facade,90.0,95.0,0.2,182913.7,579494.0,"oblique photo, 1 openings on wall 10",detected
+0080100000363871,facade,90.0,97.0,0.0,182920.7,579449.5,"oblique photo, 0 openings on wall 2",detected
+0080100000363871,facade,90.0,96.0,0.0,182921.1,579452.9,"oblique photo, 0 openings on wall 3",detected
+0080100000365242,facade,90.0,96.0,0.0,182827.4,579455.9,"oblique photo, 0 openings on wall 6",detected
+0080100000365245,facade,90.0,96.0,4.4,182977.9,579514.5,"oblique photo, 3 openings on wall 10",detected
+0080100000365245,facade,90.0,96.0,0.0,182977.3,579508.8,"oblique photo, 0 openings on wall 13",detected
+0080100000365245,facade,90.0,96.0,4.7,182977.6,579511.7,"oblique photo, 2 openings on wall 26",detected
+0080100000365577,facade,90.0,98.0,18.3,182830.7,579549.4,"oblique photo, 6 openings on wall 19",detected
+0080100000365578,facade,90.0,95.0,3.4,182833.8,579589.1,"oblique photo, 4 openings on wall 5",detected
+0080100000365578,facade,90.0,95.0,3.3,182834.1,579592.8,"oblique photo, 2 openings on wall 8",detected
+0080100000365580,facade,90.0,97.0,0.0,182857.4,579590.0,"oblique photo, 0 openings on wall 12",detected
+0080100000365620,facade,90.0,98.0,2.1,182912.5,579538.0,"oblique photo, 1 openings on wall 8",detected
+0080100000365620,facade,90.0,99.0,0.0,182915.1,579540.1,"oblique photo, 0 openings on wall 9",detected
+0080100000365621,facade,90.0,97.0,4.9,182953.0,579520.3,"oblique photo, 4 openings on wall 13",detected
+0080100000365630,facade,90.0,99.0,3.8,182832.7,579623.8,"oblique photo, 3 openings on wall 13",detected
+0080100000365631,facade,90.0,97.0,1.0,182847.3,579611.0,"oblique photo, 1 openings on wall 20",detected
+0080100000365631,facade,90.0,97.0,0.0,182848.0,579615.8,"oblique photo, 0 openings on wall 22",detected
+0080100000365649,facade,90.0,98.0,4.1,182898.1,579580.2,"oblique photo, 11 openings on wall 7",detected
+0080100000365650,facade,90.0,99.0,0.0,182918.0,579559.1,"oblique photo, 0 openings on wall 6",detected
+0080100000365650,facade,90.0,99.0,5.1,182915.4,579557.1,"oblique photo, 5 openings on wall 8",detected
+0080100000365654,facade,90.0,95.0,0.0,182888.3,579612.5,"oblique photo, 0 openings on wall 19",detected
+0080100000365950,facade,90.0,97.0,0.0,182955.8,579457.9,"oblique photo, 0 openings on wall 4",detected
+0080100000365950,facade,90.0,97.0,0.0,182955.3,579454.2,"oblique photo, 0 openings on wall 16",detected
+0080100000365951,facade,90.0,96.0,3.0,182971.0,579456.8,"oblique photo, 3 openings on wall 7",detected
+0080100000365962,facade,90.0,97.0,0.0,182932.7,579451.8,"oblique photo, 0 openings on wall 11",detected
+0080100000365964,facade,90.0,96.0,4.1,182970.3,579450.8,"oblique photo, 6 openings on wall 1",detected
+0080100000365966,facade,90.0,97.0,8.9,182994.8,579431.9,"oblique photo, 1 openings on wall 13",detected
+0080100000366654,facade,90.0,99.0,8.4,182772.6,579624.1,"oblique photo, 4 openings on wall 7",detected
+0080100000366658,facade,90.0,98.0,7.9,182775.8,579645.7,"oblique photo, 4 openings on wall 20",detected
+0080100000366658,facade,90.0,97.0,8.9,182774.4,579636.3,"oblique photo, 3 openings on wall 33",detected
+0080100000367154,facade,90.0,99.0,2.6,182908.2,579509.5,"oblique photo, 1 openings on wall 6",detected
+0080100000367154,facade,90.0,98.0,0.0,182910.8,579511.5,"oblique photo, 0 openings on wall 15",detected
+0080100000367155,facade,90.0,96.0,0.0,182916.9,579551.7,"oblique photo, 0 openings on wall 6",detected
+0080100000367155,facade,90.0,99.0,3.3,182915.0,579554.4,"oblique photo, 1 openings on wall 7",detected
+0080100000367156,facade,90.0,97.0,3.9,182935.4,579525.9,"oblique photo, 5 openings on wall 1",detected
+0080100000367157,facade,90.0,92.0,4.1,182937.7,579555.4,"oblique photo, 6 openings on wall 5",detected
+0080100000367444,facade,90.0,96.0,3.7,182984.2,579566.9,"oblique photo, 2 openings on wall 2",detected
+0080100000367445,facade,90.0,97.0,0.0,182952.5,579486.7,"oblique photo, 0 openings on wall 3",detected
+0080100000367446,facade,90.0,97.0,4.5,182931.7,579497.3,"oblique photo, 4 openings on wall 2",detected
+0080100000367447,facade,90.0,96.0,0.0,182913.6,579544.8,"oblique photo, 0 openings on wall 5",detected
+0080100000367479,facade,90.0,93.0,0.0,182973.7,579595.9,"oblique photo, 0 openings on wall 13",detected
+0080100000367479,facade,90.0,93.0,1.1,182978.0,579608.3,"oblique photo, 1 openings on wall 14",detected
+0080100000367479,facade,90.0,106.0,5.0,182974.9,579601.3,"oblique photo, 4 openings on wall 22",detected
+0080100000367480,facade,90.0,94.0,0.0,182882.5,579601.9,"oblique photo, 0 openings on wall 23",detected
+0080100000367480,facade,90.0,94.0,0.0,182883.1,579609.7,"oblique photo, 0 openings on wall 45",detected
+0080100000368169,facade,90.0,97.0,4.0,182936.1,579531.8,"oblique photo, 4 openings on wall 4",detected
+0080100000368170,facade,90.0,97.0,4.2,182934.9,579522.3,"oblique photo, 5 openings on wall 4",detected
+0080100000368466,facade,90.0,97.0,8.1,182966.2,579418.3,"oblique photo, 7 openings on wall 15",detected
+0080100000368467,facade,90.0,96.0,0.0,182982.6,579422.2,"oblique photo, 0 openings on wall 5",detected
+0080100000368494,facade,90.0,95.0,0.0,182981.7,579413.0,"oblique photo, 0 openings on wall 5",detected
+0080100000368497,facade,90.0,99.0,3.0,182819.9,579465.7,"oblique photo, 5 openings on wall 1",detected
+0080100000368497,facade,90.0,97.0,0.0,182822.0,579460.0,"oblique photo, 0 openings on wall 13",detected
+0080100000368497,facade,90.0,98.0,16.2,182811.1,579467.9,"oblique photo, 7 openings on wall 28",detected
+0080100000368499,facade,90.0,97.0,3.8,182901.6,579466.8,"oblique photo, 5 openings on wall 20",detected
+0080100000368500,facade,90.0,97.0,8.0,182929.2,579478.2,"oblique photo, 5 openings on wall 2",detected
+0080100000368501,facade,90.0,96.0,0.7,182955.3,579476.5,"oblique photo, 1 openings on wall 1",detected
+0080100000368502,facade,90.0,97.0,0.7,182903.7,579481.0,"oblique photo, 1 openings on wall 5",detected
+0080100000368502,facade,90.0,98.0,0.0,182906.5,579483.1,"oblique photo, 0 openings on wall 8",detected
+0080100000368507,facade,90.0,96.0,6.8,182974.4,579484.6,"oblique photo, 4 openings on wall 3",detected
+0080100000368541,facade,90.0,96.0,1.6,182973.3,579476.0,"oblique photo, 4 openings on wall 2",detected
+0080100000368541,facade,90.0,96.0,3.4,182972.4,579472.4,"oblique photo, 4 openings on wall 7",detected
+0080100000368864,facade,90.0,97.0,2.2,182914.0,579547.5,"oblique photo, 3 openings on wall 8",detected
+0080100000368865,facade,90.0,92.0,2.3,182937.3,579545.8,"oblique photo, 4 openings on wall 1",detected
+0080100000368866,facade,90.0,98.0,6.2,182883.9,579506.6,"oblique photo, 2 openings on wall 1",detected
+0080100000369238,facade,90.0,98.0,2.2,182881.7,579491.7,"oblique photo, 3 openings on wall 4",detected
+0080100000369240,facade,90.0,97.0,4.2,182931.2,579493.7,"oblique photo, 5 openings on wall 7",detected
+0080100000369241,facade,90.0,97.0,3.9,182934.1,579516.4,"oblique photo, 5 openings on wall 2",detected
+0080100000369242,facade,90.0,99.0,0.0,182912.3,579521.0,"oblique photo, 0 openings on wall 10",detected
+0080100000369242,facade,90.0,99.0,2.5,182909.6,579518.7,"oblique photo, 2 openings on wall 18",detected
+0080100000369243,facade,90.0,96.0,0.0,182957.8,579495.5,"oblique photo, 0 openings on wall 1",detected
+0080100000369244,facade,90.0,97.0,0.0,182955.0,579515.5,"oblique photo, 0 openings on wall 4",detected
+0080100000369244,facade,90.0,97.0,5.2,182952.3,579513.5,"oblique photo, 2 openings on wall 13",detected
+0080100000369245,facade,90.0,96.0,2.7,182983.1,579557.7,"oblique photo, 2 openings on wall 18",detected
+0080100000369245,facade,90.0,96.0,0.0,182982.7,579554.6,"oblique photo, 0 openings on wall 20",detected
+0080100000369246,facade,90.0,96.0,3.5,182984.7,579571.0,"oblique photo, 1 openings on wall 3",detected
+0080100000369247,facade,90.0,96.0,8.6,182982.2,579550.6,"oblique photo, 3 openings on wall 15",detected
+0080100000487743,facade,90.0,100.0,0.0,182855.3,579480.0,"oblique photo, 0 openings on wall 2",detected
+0080100000493863,facade,90.0,127.0,5.2,182914.3,579756.1,"oblique photo, 1 openings on wall 2",detected
+0080100000493864,facade,90.0,127.0,5.2,182912.2,579753.4,"oblique photo, 1 openings on wall 2",detected
+0080100000493865,facade,90.0,127.0,4.7,182916.4,579758.7,"oblique photo, 1 openings on wall 2",detected
+0080100000493866,facade,90.0,127.0,0.0,182910.2,579750.7,"oblique photo, 0 openings on wall 2",detected
+0080100000494446,facade,90.0,98.0,0.5,182843.4,579430.9,"oblique photo, 1 openings on wall 2",detected
+0080100000494452,facade,90.0,97.0,5.5,182803.4,579434.2,"oblique photo, 1 openings on wall 11",detected
+0080100000495048,facade,90.0,98.0,0.8,182850.9,579478.9,"oblique photo, 1 openings on wall 1",detected
+0080100000495048,facade,90.0,98.0,0.0,182850.4,579482.1,"oblique photo, 0 openings on wall 3",detected
+0080100000495049,facade,90.0,98.0,0.0,182857.7,579489.6,"oblique photo, 0 openings on wall 4",detected
+0080100000495052,facade,90.0,98.0,0.0,182859.1,579498.8,"oblique photo, 0 openings on wall 4",detected
+0080100000495054,facade,90.0,98.0,0.0,182859.5,579501.9,"oblique photo, 0 openings on wall 4",detected
+0080100000495056,facade,90.0,98.0,0.0,182860.5,579508.0,"oblique photo, 0 openings on wall 2",detected
+0080100000495057,facade,90.0,98.0,0.0,182860.9,579511.1,"oblique photo, 0 openings on wall 2",detected
+0080100000495058,facade,90.0,98.0,0.0,182861.4,579514.2,"oblique photo, 0 openings on wall 4",detected
+0080100000495059,facade,90.0,98.0,0.0,182861.9,579517.2,"oblique photo, 0 openings on wall 4",detected
+0080100000495588,facade,90.0,98.0,4.4,182882.5,579733.1,"oblique photo, 4 openings on wall 41",detected
+0080100000496598,facade,90.0,94.0,0.0,182996.9,579607.1,"oblique photo, 0 openings on wall 5",detected
+0080100000497280,facade,90.0,99.0,9.0,182773.7,579631.2,"oblique photo, 5 openings on wall 8",detected
+0080100000497280,facade,90.0,99.0,10.1,182773.3,579628.2,"oblique photo, 6 openings on wall 10",detected
+0080100000501452,facade,90.0,88.0,0.0,182953.2,579692.6,"oblique photo, 0 openings on wall 1",detected
+0080100000501453,facade,90.0,86.0,0.0,182968.3,579692.9,"oblique photo, 0 openings on wall 1",detected
+0080100010085152,facade,90.0,89.0,0.0,182964.9,579757.9,"oblique photo, 0 openings on wall 1",detected
+0080100010088232,facade,90.0,89.0,0.0,182990.1,579665.2,"oblique photo, 0 openings on wall 4",detected
+0080100010088233,facade,90.0,89.0,0.0,182990.0,579667.7,"oblique photo, 0 openings on wall 4",detected
+0080100011103035,facade,90.0,91.0,0.6,182952.9,579597.1,"oblique photo, 1 openings on wall 2",detected
+0080100011115178,facade,90.0,97.0,0.0,182937.0,579445.5,"oblique photo, 0 openings on wall 1",detected
+0080100011115179,facade,90.0,99.0,0.0,182934.7,579445.9,"oblique photo, 0 openings on wall 3",detected
+0080100011115798,facade,90.0,98.0,0.0,182998.1,579496.1,"oblique photo, 0 openings on wall 1",detected
+0080100011115800,facade,90.0,97.0,0.0,182955.6,579486.3,"oblique photo, 0 openings on wall 1",detected
+0080100011115818,facade,90.0,97.0,0.0,182922.2,579558.6,"oblique photo, 0 openings on wall 2",detected
+0080100011115819,facade,90.0,98.0,0.0,182921.1,579551.2,"oblique photo, 0 openings on wall 2",detected
+0080100011115822,facade,90.0,99.0,1.0,182919.6,579539.1,"oblique photo, 1 openings on wall 5",detected
+0080100011115824,facade,90.0,97.0,0.0,182910.3,579491.9,"oblique photo, 0 openings on wall 1",detected
+0080100011115825,facade,90.0,98.0,0.0,182865.4,579509.7,"oblique photo, 0 openings on wall 3",detected
+0080100011117794,facade,90.0,96.0,0.0,182912.5,579485.5,"oblique photo, 0 openings on wall 4",detected
+0080100011119102,facade,90.0,97.0,0.0,182841.0,579567.4,"oblique photo, 0 openings on wall 5",detected
+0080100011119160,facade,90.0,88.0,3.5,182932.1,579732.6,"oblique photo, 3 openings on wall 2",detected
+0080100011121791,facade,90.0,96.0,0.0,182929.7,579676.0,"oblique photo, 0 openings on wall 1",detected
+0080100011127867,facade,90.0,125.0,0.0,182905.0,579749.2,"oblique photo, 0 openings on wall 1",detected
+0080100011128124,facade,90.0,97.0,0.2,182913.2,579450.1,"oblique photo, 1 openings on wall 1",detected
+0080100011128125,facade,90.0,98.0,0.8,182908.2,579450.6,"oblique photo, 3 openings on wall 6",detected
+0080100011128131,facade,90.0,95.0,0.8,182999.4,579483.4,"oblique photo, 2 openings on wall 2",detected
+0080100011128137,facade,90.0,98.0,0.0,182919.3,579533.2,"oblique photo, 0 openings on wall 1",detected
+0080100011128138,facade,90.0,98.0,0.0,182918.6,579528.5,"oblique photo, 0 openings on wall 4",detected
+0080100011128139,facade,90.0,98.0,0.0,182917.9,579523.6,"oblique photo, 0 openings on wall 4",detected
+0080100011128140,facade,90.0,97.0,0.0,182914.5,579499.8,"oblique photo, 0 openings on wall 1",detected
+0080100011128141,facade,90.0,98.0,0.0,182860.7,579477.4,"oblique photo, 0 openings on wall 1",detected
+0080100011128142,facade,90.0,99.0,0.2,182863.1,579493.8,"oblique photo, 1 openings on wall 1",detected
+0080100011128143,facade,90.0,99.0,0.0,182863.9,579498.9,"oblique photo, 0 openings on wall 2",detected
+0080100011128144,facade,90.0,99.0,0.6,182864.6,579504.5,"oblique photo, 2 openings on wall 1",detected
+0080100011128145,facade,90.0,98.0,0.0,182859.9,579524.5,"oblique photo, 0 openings on wall 1",detected
+0080100011128192,facade,90.0,97.0,0.0,182862.4,579488.4,"oblique photo, 0 openings on wall 2",detected
+0080100011128220,facade,90.0,95.0,0.0,182928.5,579562.8,"oblique photo, 0 openings on wall 2",detected
+0080100011133355,facade,90.0,88.0,0.0,182906.4,579733.6,"oblique photo, 0 openings on wall 1",detected
+0080100011133357,facade,90.0,95.0,0.0,182919.2,579668.2,"oblique photo, 0 openings on wall 1",detected
+0080100011133358,facade,90.0,88.0,0.2,182939.9,579695.0,"oblique photo, 1 openings on wall 2",detected
+0080100011139501,facade,90.0,95.0,0.0,182867.4,579564.8,"oblique photo, 0 openings on wall 4",detected
+0080100011139503,facade,90.0,99.0,0.0,182834.5,579527.2,"oblique photo, 0 openings on wall 2",detected
+0080100011139512,facade,90.0,97.0,0.0,182991.5,579437.7,"oblique photo, 0 openings on wall 5",detected
+0080100011150371,facade,90.0,97.0,0.0,182834.1,579451.7,"oblique photo, 0 openings on wall 5",detected
+0080100000336117,facade,90.0,275.0,4.4,182965.8,579672.4,"oblique photo, 2 openings on wall 84",detected
+0080100000336117,facade,90.0,275.0,0.0,182966.7,579680.2,"oblique photo, 0 openings on wall 86",detected
+0080100000336117,facade,90.0,275.0,0.0,182944.2,579677.6,"oblique photo, 0 openings on wall 104",detected
+0080100000336117,facade,90.0,280.0,0.0,182944.5,579679.8,"oblique photo, 0 openings on wall 109",detected
+0080100000336117,facade,90.0,275.0,26.7,182943.7,579672.7,"oblique photo, 11 openings on wall 121",detected
+0080100000336117,facade,90.0,275.0,0.0,182928.5,579667.1,"oblique photo, 0 openings on wall 124",detected
+0080100000336117,facade,90.0,275.0,35.5,182945.6,579665.2,"oblique photo, 14 openings on wall 300",detected
+0080100000336117,facade,90.0,276.0,12.6,182965.1,579665.7,"oblique photo, 7 openings on wall 326",detected
+0080100000336217,facade,90.0,268.0,0.0,182929.3,579735.6,"oblique photo, 0 openings on wall 1",detected
+0080100000336218,facade,90.0,268.0,0.0,182929.3,579737.7,"oblique photo, 0 openings on wall 1",detected
+0080100000336223,facade,90.0,268.0,2.6,182970.4,579738.4,"oblique photo, 2 openings on wall 3",detected
+0080100000336224,facade,90.0,268.0,0.0,182970.5,579736.3,"oblique photo, 0 openings on wall 4",detected
+0080100000336226,facade,90.0,269.0,1.9,182970.7,579724.5,"oblique photo, 1 openings on wall 4",detected
+0080100000336227,facade,90.0,268.0,0.0,182970.7,579726.6,"oblique photo, 0 openings on wall 3",detected
+0080100000336232,facade,90.0,256.0,0.0,182908.0,579733.6,"oblique photo, 0 openings on wall 2",detected
+0080100000337002,facade,90.0,269.0,2.1,182970.1,579748.4,"oblique photo, 1 openings on wall 3",detected
+0080100000337038,facade,90.0,276.0,0.0,182917.5,579677.3,"oblique photo, 0 openings on wall 3",detected
+0080100000337039,facade,90.0,268.0,0.0,182925.8,579692.1,"oblique photo, 0 openings on wall 2",detected
+0080100000337049,facade,90.0,269.0,0.0,182974.5,579736.5,"oblique photo, 0 openings on wall 3",detected
+0080100000337050,facade,90.0,269.0,0.0,182974.9,579724.6,"oblique photo, 0 openings on wall 3",detected
+0080100000337051,facade,90.0,269.0,0.0,182974.2,579748.4,"oblique photo, 0 openings on wall 3",detected
+0080100000337052,facade,90.0,268.0,0.0,182971.4,579693.0,"oblique photo, 0 openings on wall 5",detected
+0080100000337063,facade,90.0,269.0,1.8,182970.0,579750.4,"oblique photo, 1 openings on wall 3",detected
+0080100000337066,facade,90.0,275.0,7.3,182876.4,579692.1,"oblique photo, 9 openings on wall 15",detected
+0080100000337068,facade,90.0,268.0,0.0,182928.9,579747.6,"oblique photo, 0 openings on wall 4",detected
+0080100000337069,facade,90.0,268.0,0.0,182928.8,579749.7,"oblique photo, 0 openings on wall 4",detected
+0080100000337073,facade,90.0,268.0,0.0,182937.9,579692.3,"oblique photo, 0 openings on wall 2",detected
+0080100000337081,facade,90.0,268.0,0.0,182981.4,579693.2,"oblique photo, 0 openings on wall 2",detected
+0080100000337082,facade,90.0,269.0,0.0,182987.2,579662.6,"oblique photo, 0 openings on wall 2",detected
+0080100000337083,facade,90.0,269.0,0.0,182968.8,579758.1,"oblique photo, 0 openings on wall 4",detected
+0080100000338689,facade,90.0,278.0,0.0,182851.5,579446.1,"oblique photo, 0 openings on wall 3",detected
+0080100000338692,facade,90.0,278.0,0.0,182851.1,579487.4,"oblique photo, 0 openings on wall 1",detected
+0080100000338693,facade,90.0,278.0,0.0,182849.3,579431.5,"oblique photo, 0 openings on wall 1",detected
+0080100000338698,facade,90.0,278.0,0.0,182851.8,579448.3,"oblique photo, 0 openings on wall 3",detected
+0080100000338700,facade,90.0,278.0,0.0,182853.2,579457.6,"oblique photo, 0 openings on wall 3",detected
+0080100000338702,facade,90.0,278.0,12.8,182863.0,579454.1,"oblique photo, 5 openings on wall 3",detected
+0080100000338702,facade,90.0,279.0,2.1,182867.1,579458.8,"oblique photo, 1 openings on wall 13",detected
+0080100000338761,facade,90.0,277.0,0.0,182956.0,579473.1,"oblique photo, 0 openings on wall 2",detected
+0080100000338827,facade,90.0,278.0,0.0,182850.1,579437.0,"oblique photo, 0 openings on wall 1",detected
+0080100000338873,facade,90.0,277.0,0.0,182912.5,579478.2,"oblique photo, 0 openings on wall 1",detected
+0080100000338874,facade,90.0,276.0,0.0,182840.0,579466.3,"oblique photo, 0 openings on wall 9",detected
+0080100000338874,facade,90.0,277.0,4.9,182840.4,579469.8,"oblique photo, 2 openings on wall 23",detected
+0080100000338875,facade,90.0,278.0,0.3,182867.0,579478.3,"oblique photo, 1 openings on wall 8",detected
+0080100000338875,facade,90.0,278.0,4.3,182870.8,579474.9,"oblique photo, 3 openings on wall 13",detected
+0080100000339570,facade,90.0,277.0,5.2,182970.4,579535.3,"oblique photo, 3 openings on wall 5",detected
+0080100000339633,facade,90.0,278.0,0.0,182862.8,579481.2,"oblique photo, 0 openings on wall 3",detected
+0080100000339633,facade,90.0,279.0,6.3,182872.1,579482.8,"oblique photo, 1 openings on wall 11",detected
+0080100000339650,facade,90.0,276.0,0.0,182962.7,579480.3,"oblique photo, 0 openings on wall 7",detected
+0080100000339650,facade,90.0,277.0,6.6,182965.3,579482.6,"oblique photo, 2 openings on wall 16",detected
+0080100000339651,facade,90.0,276.0,0.0,182916.6,579484.0,"oblique photo, 0 openings on wall 1",detected
+0080100000339651,facade,90.0,275.0,6.9,182921.4,579485.8,"oblique photo, 3 openings on wall 11",detected
+0080100000339665,facade,90.0,276.0,0.2,182946.5,579447.0,"oblique photo, 1 openings on wall 1",detected
+0080100000339678,facade,90.0,278.0,10.9,182858.7,579426.0,"oblique photo, 4 openings on wall 7",detected
+0080100000339679,facade,90.0,278.0,10.4,182859.6,579431.6,"oblique photo, 3 openings on wall 3",detected
+0080100000339680,facade,90.0,278.0,8.1,182860.4,579437.2,"oblique photo, 3 openings on wall 4",detected
+0080100000339681,facade,90.0,278.0,10.5,182861.3,579442.9,"oblique photo, 3 openings on wall 4",detected
+0080100000339682,facade,90.0,278.0,9.7,182862.1,579448.5,"oblique photo, 4 openings on wall 3",detected
+0080100000339685,facade,90.0,276.0,4.6,182969.2,579524.6,"oblique photo, 7 openings on wall 9",detected
+0080100000339698,facade,90.0,277.0,3.4,182828.1,579448.5,"oblique photo, 2 openings on wall 2",detected
+0080100000339698,facade,90.0,277.0,5.2,182827.0,579444.3,"oblique photo, 5 openings on wall 3",detected
+0080100000339698,facade,90.0,277.0,6.9,182827.0,579439.9,"oblique photo, 2 openings on wall 5",detected
+0080100000340020,facade,90.0,278.0,17.6,182816.8,579568.2,"oblique photo, 3 openings on wall 6",detected
+0080100000340038,facade,90.0,278.0,31.6,182794.5,579424.7,"oblique photo, 11 openings on wall 15",detected
+0080100000340038,facade,90.0,278.0,0.2,182795.6,579430.9,"oblique photo, 1 openings on wall 18",detected
+0080100000340058,facade,90.0,278.0,0.0,182807.1,579505.7,"oblique photo, 0 openings on wall 6",detected
+0080100000340059,facade,90.0,278.0,0.3,182872.3,579512.9,"oblique photo, 1 openings on wall 7",detected
+0080100000340059,facade,90.0,278.0,4.5,182877.0,579515.0,"oblique photo, 1 openings on wall 15",detected
+0080100000340060,facade,90.0,278.0,1.8,182887.7,579576.1,"oblique photo, 2 openings on wall 3",detected
+0080100000340171,facade,90.0,277.0,0.0,182939.9,579482.9,"oblique photo, 0 openings on wall 6",detected
+0080100000340172,facade,90.0,279.0,4.8,182891.6,579458.6,"oblique photo, 6 openings on wall 4",detected
+0080100000340177,facade,90.0,277.0,0.0,182960.4,579507.6,"oblique photo, 0 openings on wall 3",detected
+0080100000340195,facade,90.0,279.0,1.3,182940.3,579416.5,"oblique photo, 1 openings on wall 18",detected
+0080100000340204,facade,90.0,278.0,0.0,182883.8,579563.8,"oblique photo, 0 openings on wall 6",detected
+0080100000340207,facade,90.0,278.0,20.3,182822.3,579603.6,"oblique photo, 4 openings on wall 18",detected
+0080100000340208,facade,90.0,278.0,6.2,182812.9,579542.2,"oblique photo, 2 openings on wall 7",detected
+0080100000340208,facade,90.0,281.0,5.3,182813.7,579546.5,"oblique photo, 1 openings on wall 44",detected
+0080100000340209,facade,90.0,276.0,1.0,182941.0,579425.2,"oblique photo, 1 openings on wall 4",detected
+0080100000340232,facade,90.0,278.0,17.0,182827.5,579636.4,"oblique photo, 2 openings on wall 14",detected
+0080100000340234,facade,90.0,261.0,0.6,182874.8,579575.5,"oblique photo, 1 openings on wall 26",detected
+0080100000340235,facade,90.0,278.0,0.0,182856.6,579584.1,"oblique photo, 0 openings on wall 6",detected
+0080100000340409,facade,90.0,277.0,0.0,182943.6,579511.5,"oblique photo, 0 openings on wall 1",detected
+0080100000340992,facade,90.0,277.0,0.0,182942.3,579501.9,"oblique photo, 0 openings on wall 8",detected
+0080100000352313,facade,90.0,268.0,0.0,182937.8,579721.7,"oblique photo, 0 openings on wall 2",detected
+0080100000352329,facade,90.0,268.0,1.9,182937.1,579751.9,"oblique photo, 3 openings on wall 3",detected
+0080100000352330,facade,90.0,288.0,3.9,182938.7,579762.9,"oblique photo, 5 openings on wall 6",detected
+0080100000352331,facade,90.0,268.0,4.4,182983.1,579752.8,"oblique photo, 3 openings on wall 4",detected
+0080100000352344,facade,90.0,287.0,4.5,182843.3,579701.8,"oblique photo, 6 openings on wall 5",detected
+0080100000352344,facade,90.0,287.0,4.5,182844.6,579705.7,"oblique photo, 6 openings on wall 13",detected
+0080100000352345,facade,90.0,268.0,0.0,182947.0,579701.3,"oblique photo, 0 openings on wall 1",detected
+0080100000352366,facade,90.0,268.0,0.0,182909.4,579706.2,"oblique photo, 0 openings on wall 2",detected
+0080100000352366,facade,90.0,268.0,0.0,182909.5,579702.5,"oblique photo, 0 openings on wall 4",detected
+0080100000352367,facade,90.0,279.0,0.0,182870.4,579722.2,"oblique photo, 0 openings on wall 5",detected
+0080100000352370,facade,90.0,275.0,1.2,182875.7,579684.2,"oblique photo, 6 openings on wall 46",detected
+0080100000352372,facade,90.0,268.0,0.0,182891.9,579725.3,"oblique photo, 0 openings on wall 2",detected
+0080100000352372,facade,90.0,268.0,0.0,182892.0,579721.5,"oblique photo, 0 openings on wall 4",detected
+0080100000352377,facade,90.0,288.0,0.0,182963.3,579775.1,"oblique photo, 0 openings on wall 6",detected
+0080100000352377,facade,90.0,288.0,1.5,182962.1,579771.6,"oblique photo, 2 openings on wall 8",detected
+0080100000354091,facade,90.0,283.0,8.6,182838.2,579667.5,"oblique photo, 2 openings on wall 11",detected
+0080100000356937,facade,90.0,288.0,3.3,182944.4,579780.1,"oblique photo, 1 openings on wall 5",detected
+0080100000356938,facade,90.0,288.0,4.1,182942.5,579774.3,"oblique photo, 3 openings on wall 2",detected
+0080100000356939,facade,90.0,285.0,4.9,182842.0,579697.2,"oblique photo, 3 openings on wall 14",detected
+0080100000357319,facade,90.0,288.0,5.7,182940.6,579768.6,"oblique photo, 2 openings on wall 3",detected
+0080100000357321,facade,90.0,268.0,5.2,182937.4,579739.8,"oblique photo, 3 openings on wall 4",detected
+0080100000357322,facade,90.0,268.0,5.9,182937.5,579733.8,"oblique photo, 4 openings on wall 4",detected
+0080100000357323,facade,90.0,268.0,5.3,182937.7,579727.8,"oblique photo, 3 openings on wall 4",detected
+0080100000357324,facade,90.0,268.0,6.6,182957.3,579722.8,"oblique photo, 1 openings on wall 14",detected
+0080100000357325,facade,90.0,268.0,5.0,182957.1,579728.2,"oblique photo, 4 openings on wall 3",detected
+0080100000357326,facade,90.0,268.0,4.5,182957.0,579734.2,"oblique photo, 4 openings on wall 3",detected
+0080100000357327,facade,90.0,268.0,0.0,182956.9,579738.2,"oblique photo, 0 openings on wall 2",detected
+0080100000357327,facade,90.0,269.0,2.7,182956.9,579741.2,"oblique photo, 1 openings on wall 3",detected
+0080100000357330,facade,90.0,268.0,4.2,182983.6,579728.7,"oblique photo, 5 openings on wall 3",detected
+0080100000357331,facade,90.0,268.0,5.8,182983.5,579734.7,"oblique photo, 4 openings on wall 3",detected
+0080100000357332,facade,90.0,268.0,2.5,182983.4,579740.7,"oblique photo, 2 openings on wall 3",detected
+0080100000357333,facade,90.0,268.0,2.9,182983.3,579746.7,"oblique photo, 1 openings on wall 3",detected
+0080100000357704,facade,90.0,262.0,0.0,182761.7,579764.7,"oblique photo, 0 openings on wall 18",detected
+0080100000358221,facade,90.0,278.0,6.9,182820.2,579591.3,"oblique photo, 2 openings on wall 12",detected
+0080100000358222,facade,90.0,280.0,8.0,182877.1,579518.8,"oblique photo, 2 openings on wall 9",detected
+0080100000358222,facade,90.0,278.0,0.0,182873.2,579522.5,"oblique photo, 0 openings on wall 21",detected
+0080100000358229,facade,90.0,276.0,8.4,182898.6,579614.4,"oblique photo, 2 openings on wall 23",detected
+0080100000358232,facade,90.0,276.0,11.1,182968.1,579504.2,"oblique photo, 2 openings on wall 7",detected
+0080100000358232,facade,90.0,276.0,0.0,182965.8,579506.9,"oblique photo, 0 openings on wall 9",detected
+0080100000358449,facade,90.0,278.0,5.0,182899.2,579507.6,"oblique photo, 2 openings on wall 2",detected
+0080100000358450,facade,90.0,278.0,4.7,182903.5,579536.1,"oblique photo, 6 openings on wall 4",detected
+0080100000358451,facade,90.0,278.0,1.6,182902.1,579526.6,"oblique photo, 4 openings on wall 3",detected
+0080100000358452,facade,90.0,277.0,0.0,182922.6,579512.3,"oblique photo, 0 openings on wall 3",detected
+0080100000358452,facade,90.0,276.0,7.4,182925.2,579514.4,"oblique photo, 5 openings on wall 12",detected
+0080100000358453,facade,90.0,277.0,0.0,182919.7,579491.3,"oblique photo, 0 openings on wall 4",detected
+0080100000358453,facade,90.0,275.0,4.4,182921.6,579488.5,"oblique photo, 3 openings on wall 16",detected
+0080100000358454,facade,90.0,277.0,4.4,182923.9,579504.9,"oblique photo, 3 openings on wall 12",detected
+0080100000358455,facade,90.0,277.0,4.4,182924.2,579507.5,"oblique photo, 3 openings on wall 4",detected
+0080100000358455,facade,90.0,277.0,0.0,182922.3,579510.2,"oblique photo, 0 openings on wall 5",detected
+0080100000358477,facade,90.0,277.0,0.2,182760.6,579619.0,"oblique photo, 1 openings on wall 1",detected
+0080100000358545,facade,90.0,279.0,3.8,182889.9,579447.7,"oblique photo, 3 openings on wall 37",detected
+0080100000358593,facade,90.0,279.0,14.1,182798.8,579453.3,"oblique photo, 5 openings on wall 5",detected
+0080100000358594,facade,90.0,279.0,13.5,182796.6,579439.2,"oblique photo, 2 openings on wall 27",detected
+0080100000358594,facade,90.0,279.0,7.8,182797.3,579443.6,"oblique photo, 2 openings on wall 38",detected
+0080100000358616,facade,90.0,277.0,0.0,182939.9,579449.4,"oblique photo, 0 openings on wall 2",detected
+0080100000358617,facade,90.0,277.0,3.3,182957.8,579449.0,"oblique photo, 3 openings on wall 5",detected
+0080100000358906,facade,90.0,278.0,8.5,182818.9,579581.5,"oblique photo, 6 openings on wall 9",detected
+0080100000358907,facade,90.0,278.0,5.2,182817.9,579575.4,"oblique photo, 3 openings on wall 2",detected
+0080100000358908,facade,90.0,270.0,0.5,182882.2,579575.2,"oblique photo, 1 openings on wall 5",detected
+0080100000358937,facade,90.0,272.0,0.0,182932.2,579573.3,"oblique photo, 0 openings on wall 12",detected
+0080100000358937,facade,90.0,272.0,0.0,182931.9,579565.3,"oblique photo, 0 openings on wall 20",detected
+0080100000358938,facade,90.0,277.0,0.0,182942.8,579505.5,"oblique photo, 0 openings on wall 8",detected
+0080100000358939,facade,90.0,276.0,0.0,182964.9,579499.4,"oblique photo, 0 openings on wall 2",detected
+0080100000358939,facade,90.0,276.0,2.7,182967.8,579501.3,"oblique photo, 1 openings on wall 17",detected
+0080100000358940,facade,90.0,276.0,0.5,182986.5,579501.6,"oblique photo, 1 openings on wall 8",detected
+0080100000358976,facade,90.0,278.0,0.0,182923.5,579406.8,"oblique photo, 0 openings on wall 5",detected
+0080100000358976,facade,90.0,278.0,3.1,182924.3,579412.3,"oblique photo, 2 openings on wall 31",detected
+0080100000360514,facade,90.0,278.0,30.5,182805.8,579497.7,"oblique photo, 8 openings on wall 3",detected
+0080100000360514,facade,90.0,278.0,27.3,182804.4,579488.8,"oblique photo, 9 openings on wall 26",detected
+0080100000360547,facade,90.0,279.0,5.9,182891.0,579455.0,"oblique photo, 6 openings on wall 1",detected
+0080100000360677,facade,90.0,278.0,4.0,182927.9,579535.8,"oblique photo, 4 openings on wall 12",detected
+0080100000360678,facade,90.0,272.0,4.8,182928.6,579542.9,"oblique photo, 3 openings on wall 10",detected
+0080100000360679,facade,90.0,272.0,2.4,182928.9,579552.3,"oblique photo, 1 openings on wall 7",detected
+0080100000360679,facade,90.0,271.0,0.0,182926.5,579550.2,"oblique photo, 0 openings on wall 8",detected
+0080100000360683,facade,90.0,276.0,2.9,182984.6,579486.0,"oblique photo, 1 openings on wall 7",detected
+0080100000360684,facade,90.0,276.0,0.0,182985.3,579492.0,"oblique photo, 0 openings on wall 1",detected
+0080100000360685,facade,90.0,276.0,0.6,182985.8,579495.6,"oblique photo, 1 openings on wall 4",detected
+0080100000360989,facade,90.0,271.0,0.2,182926.1,579575.7,"oblique photo, 1 openings on wall 5",detected
+0080100000361692,facade,90.0,277.0,3.5,182941.1,579492.4,"oblique photo, 1 openings on wall 3",detected
+0080100000361749,facade,90.0,276.0,0.0,182964.7,579497.3,"oblique photo, 0 openings on wall 7",detected
+0080100000361749,facade,90.0,277.0,6.9,182966.9,579494.7,"oblique photo, 3 openings on wall 15",detected
+0080100000361750,facade,90.0,277.0,5.9,182966.5,579492.1,"oblique photo, 4 openings on wall 3",detected
+0080100000361750,facade,90.0,277.0,2.0,182958.5,579490.5,"oblique photo, 1 openings on wall 8",detected
+0080100000361751,facade,90.0,278.0,2.4,182896.3,579488.5,"oblique photo, 3 openings on wall 4",detected
+0080100000361752,facade,90.0,278.0,4.8,182900.7,579517.1,"oblique photo, 5 openings on wall 2",detected
+0080100000361753,facade,90.0,278.0,4.1,182898.3,579501.7,"oblique photo, 4 openings on wall 4",detected
+0080100000361754,facade,90.0,276.0,0.0,182976.5,579416.9,"oblique photo, 0 openings on wall 5",detected
+0080100000362083,facade,90.0,277.0,3.5,182971.6,579545.5,"oblique photo, 5 openings on wall 12",detected
+0080100000362084,facade,90.0,277.0,9.6,182969.9,579531.2,"oblique photo, 4 openings on wall 9",detected
+0080100000362085,facade,90.0,277.0,0.0,182965.2,579518.3,"oblique photo, 0 openings on wall 1",detected
+0080100000362085,facade,90.0,276.0,5.8,182968.7,579520.5,"oblique photo, 4 openings on wall 7",detected
+0080100000362130,facade,90.0,277.0,0.6,182937.0,579449.9,"oblique photo, 1 openings on wall 2",detected
+0080100000362132,facade,90.0,271.0,0.0,182920.5,579576.1,"oblique photo, 0 openings on wall 11",detected
+0080100000362453,facade,90.0,278.0,1.6,182902.7,579530.2,"oblique photo, 3 openings on wall 5",detected
+0080100000362798,facade,90.0,277.0,0.8,182872.7,579533.5,"oblique photo, 1 openings on wall 1",detected
+0080100000362798,facade,90.0,278.0,5.9,182878.7,579529.5,"oblique photo, 5 openings on wall 23",detected
+0080100000363439,facade,90.0,275.0,0.5,182928.8,579454.7,"oblique photo, 1 openings on wall 7",detected
+0080100000363441,facade,90.0,276.0,0.0,182976.8,579419.6,"oblique photo, 0 openings on wall 5",detected
+0080100000363442,facade,90.0,278.0,3.9,182897.8,579498.1,"oblique photo, 5 openings on wall 1",detected
+0080100000363871,facade,90.0,276.0,1.5,182919.1,579454.4,"oblique photo, 1 openings on wall 9",detected
+0080100000363871,facade,90.0,277.0,2.0,182918.5,579449.8,"oblique photo, 3 openings on wall 11",detected
+0080100000365242,facade,90.0,277.0,10.6,182799.7,579459.1,"oblique photo, 4 openings on wall 8",detected
+0080100000365245,facade,90.0,277.0,0.0,182971.2,579509.4,"oblique photo, 0 openings on wall 6",detected
+0080100000365245,facade,90.0,276.0,3.0,182967.7,579512.7,"oblique photo, 1 openings on wall 14",detected
+0080100000365245,facade,90.0,277.0,0.0,182964.9,579516.0,"oblique photo, 0 openings on wall 20",detected
+0080100000365577,facade,90.0,279.0,17.3,182814.4,579552.0,"oblique photo, 2 openings on wall 14",detected
+0080100000365580,facade,90.0,273.0,1.1,182846.7,579589.8,"oblique photo, 1 openings on wall 13",detected
+0080100000365581,facade,90.0,279.0,0.0,182868.5,579536.2,"oblique photo, 0 openings on wall 4",detected
+0080100000365581,facade,90.0,280.0,5.5,182879.9,579537.3,"oblique photo, 1 openings on wall 21",detected
+0080100000365620,facade,90.0,278.0,4.1,182904.1,579539.7,"oblique photo, 5 openings on wall 5",detected
+0080100000365621,facade,90.0,277.0,0.2,182944.8,579521.1,"oblique photo, 1 openings on wall 2",detected
+0080100000365629,facade,90.0,278.0,6.6,182815.8,579561.3,"oblique photo, 3 openings on wall 12",detected
+0080100000365629,facade,90.0,278.0,12.5,182815.3,579557.8,"oblique photo, 4 openings on wall 16",detected
+0080100000365650,facade,90.0,278.0,4.7,182907.0,579558.6,"oblique photo, 7 openings on wall 4",detected
+0080100000365651,facade,90.0,277.0,0.0,182908.5,579582.4,"oblique photo, 0 openings on wall 1",detected
+0080100000365651,facade,90.0,278.0,0.0,182907.8,579577.0,"oblique photo, 0 openings on wall 11",detected
+0080100000365950,facade,90.0,277.0,1.2,182949.8,579449.4,"oblique photo, 1 openings on wall 8",detected
+0080100000365950,facade,90.0,275.0,0.0,182951.6,579448.0,"oblique photo, 0 openings on wall 12",detected
+0080100000365951,facade,90.0,277.0,0.0,182962.6,579458.3,"oblique photo, 0 openings on wall 8",detected
+0080100000365952,facade,90.0,279.0,13.8,182869.9,579465.5,"oblique photo, 5 openings on wall 11",detected
+0080100000365962,facade,90.0,277.0,0.0,182930.4,579450.9,"oblique photo, 0 openings on wall 8",detected
+0080100000365963,facade,90.0,278.0,0.0,182907.4,579460.2,"oblique photo, 0 openings on wall 2",detected
+0080100000365963,facade,90.0,278.0,0.0,182907.8,579463.3,"oblique photo, 0 openings on wall 7",detected
+0080100000365963,facade,90.0,277.0,0.0,182908.2,579465.9,"oblique photo, 0 openings on wall 10",detected
+0080100000365964,facade,90.0,276.0,1.1,182958.1,579451.7,"oblique photo, 1 openings on wall 7",detected
+0080100000365965,facade,90.0,277.0,0.4,182982.6,579447.2,"oblique photo, 1 openings on wall 1",detected
+0080100000365965,facade,90.0,276.0,2.7,182980.9,579455.6,"oblique photo, 3 openings on wall 7",detected
+0080100000365965,facade,90.0,276.0,0.5,182980.4,579451.4,"oblique photo, 1 openings on wall 11",detected
+0080100000365966,facade,90.0,277.0,3.5,182978.1,579431.8,"oblique photo, 2 openings on wall 9",detected
+0080100000367154,facade,90.0,278.0,1.5,182899.8,579511.2,"oblique photo, 4 openings on wall 5",detected
+0080100000367155,facade,90.0,278.0,5.4,182906.4,579555.0,"oblique photo, 5 openings on wall 1",detected
+0080100000367156,facade,90.0,277.0,2.4,182926.7,579526.6,"oblique photo, 1 openings on wall 14",detected
+0080100000367157,facade,90.0,272.0,0.0,182926.7,579557.8,"oblique photo, 0 openings on wall 12",detected
+0080100000367157,facade,90.0,272.0,4.5,182929.0,579555.3,"oblique photo, 3 openings on wall 16",detected
+0080100000367442,facade,90.0,275.0,0.4,182947.9,579452.0,"oblique photo, 1 openings on wall 14",detected
+0080100000367444,facade,90.0,277.0,0.0,182970.0,579566.7,"oblique photo, 0 openings on wall 1",detected
+0080100000367445,facade,90.0,277.0,0.0,182940.3,579486.5,"oblique photo, 0 openings on wall 1",detected
+0080100000367446,facade,90.0,277.0,0.0,182920.9,579500.8,"oblique photo, 0 openings on wall 6",detected
+0080100000367446,facade,90.0,276.0,2.3,182922.8,579498.3,"oblique photo, 1 openings on wall 13",detected
+0080100000367447,facade,90.0,278.0,5.8,182905.0,579545.6,"oblique photo, 3 openings on wall 2",detected
+0080100000367479,facade,90.0,271.0,15.2,182965.1,579601.8,"oblique photo, 6 openings on wall 26",detected
+0080100000367480,facade,90.0,274.0,0.0,182863.7,579616.7,"oblique photo, 0 openings on wall 31",detected
+0080100000367480,facade,90.0,276.0,0.0,182862.4,579606.8,"oblique photo, 0 openings on wall 43",detected
+0080100000367481,facade,90.0,278.0,1.7,182854.8,579609.4,"oblique photo, 4 openings on wall 6",detected
+0080100000367481,facade,90.0,280.0,0.0,182851.9,579605.1,"oblique photo, 0 openings on wall 12",detected
+0080100000368091,facade,90.0,276.0,0.6,182982.7,579470.5,"oblique photo, 1 openings on wall 8",detected
+0080100000368091,facade,90.0,276.0,0.0,182983.1,579473.5,"oblique photo, 0 openings on wall 9",detected
+0080100000368091,facade,90.0,276.0,1.1,182983.4,579476.0,"oblique photo, 1 openings on wall 10",detected
+0080100000368091,facade,90.0,276.0,2.1,182986.8,579480.4,"oblique photo, 3 openings on wall 15",detected
+0080100000368169,facade,90.0,277.0,0.0,182925.0,579531.3,"oblique photo, 0 openings on wall 9",detected
+0080100000368169,facade,90.0,278.0,4.6,182927.6,579533.4,"oblique photo, 3 openings on wall 17",detected
+0080100000368170,facade,90.0,277.0,2.3,182926.4,579523.8,"oblique photo, 1 openings on wall 7",detected
+0080100000368170,facade,90.0,277.0,0.0,182923.7,579521.8,"oblique photo, 0 openings on wall 9",detected
+0080100000368171,facade,90.0,278.0,8.7,182875.4,579504.2,"oblique photo, 2 openings on wall 18",detected
+0080100000368466,facade,90.0,276.0,6.0,182956.7,579418.1,"oblique photo, 1 openings on wall 12",detected
+0080100000368466,facade,90.0,277.0,2.2,182954.0,579423.1,"oblique photo, 7 openings on wall 18",detected
+0080100000368467,facade,90.0,276.0,0.0,182977.2,579422.9,"oblique photo, 0 openings on wall 4",detected
+0080100000368494,facade,90.0,276.0,0.0,182976.2,579414.2,"oblique photo, 0 openings on wall 12",detected
+0080100000368496,facade,90.0,276.0,0.0,182977.8,579427.6,"oblique photo, 0 openings on wall 7",detected
+0080100000368497,facade,90.0,279.0,0.6,182801.5,579469.3,"oblique photo, 1 openings on wall 39",detected
+0080100000368499,facade,90.0,279.0,0.0,182892.4,579463.6,"oblique photo, 0 openings on wall 4",detected
+0080100000368500,facade,90.0,277.0,0.8,182918.5,579481.7,"oblique photo, 2 openings on wall 3",detected
+0080100000368500,facade,90.0,277.0,4.3,182920.7,579478.6,"oblique photo, 3 openings on wall 10",detected
+0080100000368501,facade,90.0,277.0,0.0,182939.1,579476.9,"oblique photo, 0 openings on wall 5",detected
+0080100000368502,facade,90.0,278.0,4.1,182895.4,579482.6,"oblique photo, 4 openings on wall 4",detected
+0080100000368507,facade,90.0,277.0,0.0,182958.2,579488.3,"oblique photo, 0 openings on wall 5",detected
+0080100000368507,facade,90.0,276.0,2.2,182965.6,579485.2,"oblique photo, 1 openings on wall 7",detected
+0080100000368541,facade,90.0,277.0,2.4,182964.4,579473.0,"oblique photo, 3 openings on wall 5",detected
+0080100000368541,facade,90.0,278.0,0.9,182962.3,579476.9,"oblique photo, 2 openings on wall 10",detected
+0080100000368864,facade,90.0,278.0,4.7,182905.5,579549.2,"oblique photo, 5 openings on wall 7",detected
+0080100000368865,facade,90.0,271.0,0.0,182926.5,579548.2,"oblique photo, 0 openings on wall 6",detected
+0080100000368865,facade,90.0,271.0,4.9,182928.6,579545.6,"oblique photo, 3 openings on wall 11",detected
+0080100000368866,facade,90.0,277.0,0.0,182872.0,579510.6,"oblique photo, 0 openings on wall 8",detected
+0080100000368866,facade,90.0,278.0,3.5,182875.9,579507.3,"oblique photo, 4 openings on wall 17",detected
+0080100000369238,facade,90.0,278.0,0.8,182870.7,579494.0,"oblique photo, 3 openings on wall 9",detected
+0080100000369238,facade,90.0,278.0,0.0,182869.0,579491.6,"oblique photo, 0 openings on wall 11",detected
+0080100000369239,facade,90.0,278.0,4.4,182896.9,579492.2,"oblique photo, 5 openings on wall 10",detected
+0080100000369240,facade,90.0,277.0,4.5,182922.5,579495.5,"oblique photo, 3 openings on wall 12",detected
+0080100000369241,facade,90.0,277.0,0.0,182923.5,579519.8,"oblique photo, 0 openings on wall 5",detected
+0080100000369241,facade,90.0,276.0,4.1,182925.5,579517.1,"oblique photo, 3 openings on wall 11",detected
+0080100000369242,facade,90.0,278.0,3.2,182901.2,579520.7,"oblique photo, 6 openings on wall 6",detected
+0080100000369243,facade,90.0,277.0,0.0,182941.6,579496.0,"oblique photo, 0 openings on wall 5",detected
+0080100000369244,facade,90.0,277.0,0.0,182944.0,579515.1,"oblique photo, 0 openings on wall 2",detected
+0080100000369245,facade,90.0,277.0,0.0,182967.5,579559.3,"oblique photo, 0 openings on wall 4",detected
+0080100000369245,facade,90.0,277.0,4.3,182972.9,579556.1,"oblique photo, 4 openings on wall 12",detected
+0080100000369246,facade,90.0,278.0,0.0,182970.9,579575.1,"oblique photo, 0 openings on wall 17",detected
+0080100000369247,facade,90.0,277.0,1.5,182972.5,579553.1,"oblique photo, 1 openings on wall 3",detected
+0080100000487743,facade,90.0,280.0,0.0,182853.1,579480.4,"oblique photo, 0 openings on wall 3",detected
+0080100000488226,facade,90.0,266.0,0.0,182768.4,579791.5,"oblique photo, 0 openings on wall 6",detected
+0080100000494444,facade,90.0,278.0,0.0,182822.7,579434.1,"oblique photo, 0 openings on wall 3",detected
+0080100000494452,facade,90.0,278.0,5.4,182795.9,579434.8,"oblique photo, 2 openings on wall 8",detected
+0080100000495044,facade,90.0,278.0,0.0,182861.0,579545.7,"oblique photo, 0 openings on wall 2",detected
+0080100000495049,facade,90.0,278.0,0.0,182851.6,579490.5,"oblique photo, 0 openings on wall 2",detected
+0080100000495050,facade,90.0,278.0,0.0,182852.0,579493.6,"oblique photo, 0 openings on wall 2",detected
+0080100000495051,facade,90.0,278.0,0.0,182852.5,579496.6,"oblique photo, 0 openings on wall 2",detected
+0080100000495052,facade,90.0,278.0,0.0,182853.0,579499.7,"oblique photo, 0 openings on wall 2",detected
+0080100000495054,facade,90.0,278.0,0.0,182853.4,579502.8,"oblique photo, 0 openings on wall 1",detected
+0080100000495055,facade,90.0,278.0,0.0,182853.9,579505.9,"oblique photo, 0 openings on wall 2",detected
+0080100000495056,facade,90.0,278.0,0.0,182854.3,579508.9,"oblique photo, 0 openings on wall 4",detected
+0080100000495057,facade,90.0,278.0,0.0,182854.8,579512.0,"oblique photo, 0 openings on wall 3",detected
+0080100000495058,facade,90.0,278.0,0.0,182855.3,579515.1,"oblique photo, 0 openings on wall 2",detected
+0080100000495059,facade,90.0,278.0,0.0,182855.7,579518.2,"oblique photo, 0 openings on wall 2",detected
+0080100000496598,facade,90.0,272.0,0.0,182982.2,579595.3,"oblique photo, 0 openings on wall 7",detected
+0080100000496598,facade,90.0,273.0,0.1,182982.4,579598.7,"oblique photo, 1 openings on wall 16",detected
+0080100000496598,facade,90.0,273.0,0.0,182982.6,579602.8,"oblique photo, 0 openings on wall 18",detected
+0080100000501452,facade,90.0,268.0,0.0,182951.2,579692.6,"oblique photo, 0 openings on wall 3",detected
+0080100000501453,facade,90.0,268.0,0.0,182966.7,579692.9,"oblique photo, 0 openings on wall 3",detected
+0080100000501470,facade,90.0,268.0,0.0,182970.2,579719.9,"oblique photo, 0 openings on wall 3",detected
+0080100010085152,facade,90.0,269.0,0.0,182962.5,579757.9,"oblique photo, 0 openings on wall 4",detected
+0080100010088232,facade,90.0,269.0,1.8,182987.2,579665.1,"oblique photo, 2 openings on wall 2",detected
+0080100010088233,facade,90.0,269.0,0.0,182987.1,579667.6,"oblique photo, 0 openings on wall 2",detected
+0080100010098762,facade,90.0,266.0,6.3,182771.3,579785.0,"oblique photo, 3 openings on wall 72",detected
+0080100011115178,facade,90.0,279.0,0.0,182934.7,579445.9,"oblique photo, 0 openings on wall 6",detected
+0080100011115179,facade,90.0,277.0,0.0,182930.6,579446.7,"oblique photo, 0 openings on wall 4",detected
+0080100011115811,facade,90.0,279.0,0.0,182919.9,579529.8,"oblique photo, 0 openings on wall 1",detected
+0080100011115812,facade,90.0,279.0,0.0,182920.3,579531.9,"oblique photo, 0 openings on wall 4",detected
+0080100011115826,facade,90.0,278.0,0.0,182869.3,579513.3,"oblique photo, 0 openings on wall 4",detected
+0080100011117794,facade,90.0,276.0,0.0,182910.3,579485.8,"oblique photo, 0 openings on wall 2",detected
+0080100011119160,facade,90.0,268.0,0.7,182929.4,579732.5,"oblique photo, 1 openings on wall 3",detected
+0080100011121790,facade,90.0,276.0,0.0,182917.1,579672.9,"oblique photo, 0 openings on wall 5",detected
+0080100011121799,facade,90.0,276.0,0.0,182921.5,579669.9,"oblique photo, 0 openings on wall 4",detected
+0080100011127870,facade,90.0,271.0,0.0,182926.0,579567.0,"oblique photo, 0 openings on wall 2",detected
+0080100011128124,facade,90.0,277.0,0.0,182910.9,579450.4,"oblique photo, 0 openings on wall 3",detected
+0080100011128125,facade,90.0,278.0,0.0,182905.9,579451.1,"oblique photo, 0 openings on wall 1",detected
+0080100011128131,facade,90.0,275.0,0.0,182997.1,579483.6,"oblique photo, 0 openings on wall 4",detected
+0080100011128138,facade,90.0,278.0,0.0,182916.4,579528.8,"oblique photo, 0 openings on wall 2",detected
+0080100011128139,facade,90.0,278.0,0.0,182915.7,579523.9,"oblique photo, 0 openings on wall 2",detected
+0080100011128140,facade,90.0,277.0,1.6,182911.7,579500.2,"oblique photo, 3 openings on wall 4",detected
+0080100011128141,facade,90.0,278.0,0.0,182857.6,579477.9,"oblique photo, 0 openings on wall 4",detected
+0080100011128145,facade,90.0,278.0,0.0,182856.7,579524.9,"oblique photo, 0 openings on wall 3",detected
+0080100011133355,facade,90.0,268.0,0.0,182904.3,579733.5,"oblique photo, 0 openings on wall 3",detected
+0080100011133358,facade,90.0,268.0,0.0,182937.9,579694.9,"oblique photo, 0 openings on wall 4",detected
+0080100011139501,facade,90.0,275.0,0.0,182860.7,579565.5,"oblique photo, 0 openings on wall 1",detected
+0080100011139505,facade,90.0,277.0,0.0,182967.3,579561.7,"oblique photo, 0 openings on wall 3",detected
+0080100011139509,facade,90.0,279.0,0.0,182926.5,579446.6,"oblique photo, 0 openings on wall 3",detected
+0080100000336117,facade,90.0,185.0,3.5,182928.7,579653.3,"oblique photo, 6 openings on wall 127",detected
+0080100000336117,facade,90.0,185.0,11.4,182940.4,579652.1,"oblique photo, 15 openings on wall 134",detected
+0080100000336117,facade,90.0,185.0,7.1,182960.5,579650.0,"oblique photo, 10 openings on wall 168",detected
+0080100000336117,facade,90.0,178.0,8.5,182979.8,579649.1,"oblique photo, 12 openings on wall 183",detected
+0080100000336117,facade,90.0,178.0,8.9,182987.1,579649.3,"oblique photo, 12 openings on wall 194",detected
+0080100000336117,facade,90.0,185.0,6.1,182954.2,579650.7,"oblique photo, 13 openings on wall 199",detected
+0080100000336117,facade,90.0,185.0,7.2,182965.6,579649.5,"oblique photo, 7 openings on wall 206",detected
+0080100000336117,facade,90.0,185.0,11.3,182933.1,579652.8,"oblique photo, 14 openings on wall 277",detected
+0080100000336117,facade,90.0,178.0,6.0,182972.5,579649.0,"oblique photo, 9 openings on wall 283",detected
+0080100000336117,facade,90.0,185.0,6.2,182946.9,579651.4,"oblique photo, 11 openings on wall 285",detected
+0080100000336221,facade,90.0,178.0,0.6,182971.9,579756.7,"oblique photo, 1 openings on wall 1",detected
+0080100000336224,facade,90.0,178.0,0.0,182971.9,579735.3,"oblique photo, 0 openings on wall 1",detected
+0080100000336226,facade,90.0,179.0,0.0,182972.2,579723.5,"oblique photo, 0 openings on wall 1",detected
+0080100000336235,facade,90.0,207.0,3.5,182881.0,579737.8,"oblique photo, 3 openings on wall 1",detected
+0080100000336995,facade,90.0,186.0,25.7,182896.5,579656.6,"oblique photo, 7 openings on wall 24",detected
+0080100000337029,facade,90.0,196.0,17.2,182773.8,579676.2,"oblique photo, 4 openings on wall 19",detected
+0080100000337035,facade,90.0,178.0,0.0,182930.9,579722.6,"oblique photo, 0 openings on wall 1",detected
+0080100000337039,facade,90.0,178.0,0.3,182926.9,579690.7,"oblique photo, 1 openings on wall 1",detected
+0080100000337049,facade,90.0,179.0,0.0,182975.9,579735.4,"oblique photo, 0 openings on wall 4",detected
+0080100000337050,facade,90.0,179.0,0.0,182976.3,579723.6,"oblique photo, 0 openings on wall 4",detected
+0080100000337071,facade,90.0,187.0,10.3,182871.7,579659.5,"oblique photo, 8 openings on wall 9",detected
+0080100000337071,facade,90.0,187.0,3.9,182869.0,579659.9,"oblique photo, 4 openings on wall 13",detected
+0080100000337072,facade,90.0,178.0,0.3,182914.8,579690.5,"oblique photo, 1 openings on wall 1",detected
+0080100000337073,facade,90.0,178.0,0.0,182939.0,579691.0,"oblique photo, 0 openings on wall 1",detected
+0080100000337081,facade,90.0,178.0,0.0,182982.5,579691.7,"oblique photo, 0 openings on wall 1",detected
+0080100000337083,facade,90.0,178.0,0.0,182969.8,579756.6,"oblique photo, 0 openings on wall 1",detected
+0080100000338689,facade,90.0,188.0,0.0,182853.8,579444.7,"oblique photo, 0 openings on wall 4",detected
+0080100000338692,facade,90.0,188.0,0.0,182853.9,579485.4,"oblique photo, 0 openings on wall 3",detected
+0080100000338700,facade,90.0,188.0,0.0,182855.6,579456.1,"oblique photo, 0 openings on wall 2",detected
+0080100000338761,facade,90.0,187.0,0.0,182958.3,579470.9,"oblique photo, 0 openings on wall 3",detected
+0080100000338825,facade,90.0,188.0,6.6,182844.4,579412.5,"oblique photo, 2 openings on wall 5",detected
+0080100000338827,facade,90.0,188.0,0.0,182852.4,579435.6,"oblique photo, 0 openings on wall 3",detected
+0080100000338873,facade,90.0,187.0,0.0,182915.2,579476.8,"oblique photo, 0 openings on wall 3",detected
+0080100000338874,facade,90.0,187.0,0.0,182843.8,579464.4,"oblique photo, 0 openings on wall 2",detected
+0080100000338874,facade,90.0,187.0,0.0,182859.7,579462.5,"oblique photo, 0 openings on wall 42",detected
+0080100000338874,facade,90.0,186.0,0.0,182850.9,579463.5,"oblique photo, 0 openings on wall 43",detected
+0080100000339447,facade,90.0,190.0,0.9,182870.6,579487.3,"oblique photo, 2 openings on wall 15",detected
+0080100000339562,facade,90.0,187.0,4.5,182915.6,579457.5,"oblique photo, 2 openings on wall 12",detected
+0080100000339633,facade,90.0,188.0,0.0,182864.9,579479.5,"oblique photo, 0 openings on wall 1",detected
+0080100000339651,facade,90.0,188.0,0.3,182917.6,579482.8,"oblique photo, 1 openings on wall 2",detected
+0080100000339665,facade,90.0,187.0,0.0,182947.8,579445.8,"oblique photo, 0 openings on wall 3",detected
+0080100000339671,facade,90.0,188.0,15.0,182839.0,579413.3,"oblique photo, 3 openings on wall 3",detected
+0080100000339672,facade,90.0,188.0,7.8,182833.6,579414.1,"oblique photo, 3 openings on wall 4",detected
+0080100000339673,facade,90.0,188.0,14.5,182828.9,579414.8,"oblique photo, 3 openings on wall 3",detected
+0080100000339674,facade,90.0,188.0,6.6,182823.8,579415.6,"oblique photo, 3 openings on wall 5",detected
+0080100000339675,facade,90.0,188.0,14.2,182818.8,579416.4,"oblique photo, 3 openings on wall 4",detected
+0080100000339676,facade,90.0,188.0,13.5,182859.6,579414.2,"oblique photo, 2 openings on wall 5",detected
+0080100000339698,facade,90.0,187.0,0.0,182828.8,579437.8,"oblique photo, 0 openings on wall 6",detected
+0080100000339698,facade,90.0,187.0,0.0,182833.1,579437.2,"oblique photo, 0 openings on wall 10",detected
+0080100000339871,facade,90.0,188.0,6.4,182813.7,579417.1,"oblique photo, 2 openings on wall 4",detected
+0080100000340020,facade,90.0,187.0,0.5,182833.7,579553.1,"oblique photo, 1 openings on wall 27",detected
+0080100000340022,facade,90.0,186.0,6.6,182907.1,579610.6,"oblique photo, 9 openings on wall 2",detected
+0080100000340022,facade,90.0,186.0,7.5,182911.3,579610.2,"oblique photo, 9 openings on wall 10",detected
+0080100000340038,facade,90.0,188.0,59.2,182802.3,579418.9,"oblique photo, 29 openings on wall 40",detected
+0080100000340060,facade,90.0,187.0,3.0,182888.7,579573.5,"oblique photo, 2 openings on wall 4",detected
+0080100000340062,facade,90.0,181.0,0.0,182917.1,579597.7,"oblique photo, 0 openings on wall 6",detected
+0080100000340062,facade,90.0,181.0,0.5,182914.2,579597.5,"oblique photo, 2 openings on wall 10",detected
+0080100000340062,facade,90.0,181.0,0.0,182920.9,579597.3,"oblique photo, 0 openings on wall 19",detected
+0080100000340074,facade,90.0,187.0,2.5,182990.5,579467.8,"oblique photo, 1 openings on wall 15",detected
+0080100000340154,facade,90.0,184.0,1.5,182918.0,579562.1,"oblique photo, 1 openings on wall 2",detected
+0080100000340158,facade,90.0,183.0,8.3,182957.0,579611.4,"oblique photo, 7 openings on wall 10",detected
+0080100000340160,facade,90.0,181.0,0.0,182961.4,579595.0,"oblique photo, 0 openings on wall 6",detected
+0080100000340177,facade,90.0,187.0,1.4,182963.0,579506.1,"oblique photo, 2 openings on wall 2",detected
+0080100000340195,facade,90.0,188.0,6.2,182939.4,579403.0,"oblique photo, 3 openings on wall 1",detected
+0080100000340195,facade,90.0,188.0,13.3,182942.1,579402.7,"oblique photo, 3 openings on wall 3",detected
+0080100000340198,facade,90.0,180.0,4.2,182990.3,579609.6,"oblique photo, 2 openings on wall 3",detected
+0080100000340204,facade,90.0,187.0,0.8,182886.8,579561.1,"oblique photo, 2 openings on wall 1",detected
+0080100000340207,facade,90.0,182.0,2.7,182835.3,579599.6,"oblique photo, 3 openings on wall 27",detected
+0080100000340207,facade,90.0,182.0,12.5,182843.4,579599.3,"oblique photo, 10 openings on wall 37",detected
+0080100000340208,facade,90.0,189.0,0.0,182857.3,579531.4,"oblique photo, 0 openings on wall 36",detected
+0080100000340208,facade,90.0,189.0,6.7,182829.4,579534.1,"oblique photo, 5 openings on wall 47",detected
+0080100000340208,facade,90.0,189.0,0.0,182837.1,579529.2,"oblique photo, 0 openings on wall 52",detected
+0080100000340208,facade,90.0,189.0,12.7,182848.0,579527.4,"oblique photo, 6 openings on wall 54",detected
+0080100000340209,facade,90.0,187.0,5.4,182944.3,579423.1,"oblique photo, 2 openings on wall 1",detected
+0080100000340234,facade,90.0,182.0,11.7,182872.4,579579.2,"oblique photo, 3 openings on wall 2",detected
+0080100000340234,facade,90.0,183.0,0.0,182876.8,579573.4,"oblique photo, 0 openings on wall 4",detected
+0080100000340236,facade,90.0,182.0,8.3,182866.5,579580.2,"oblique photo, 5 openings on wall 3",detected
+0080100000340237,facade,90.0,186.0,28.7,182893.6,579616.5,"oblique photo, 22 openings on wall 4",detected
+0080100000340283,facade,90.0,187.0,0.0,182992.8,579441.9,"oblique photo, 0 openings on wall 4",detected
+0080100000340283,facade,90.0,186.0,7.9,182996.4,579445.7,"oblique photo, 6 openings on wall 7",detected
+0080100000340283,facade,90.0,187.0,2.0,182991.3,579447.9,"oblique photo, 4 openings on wall 15",detected
+0080100000352313,facade,90.0,178.0,1.3,182939.7,579718.7,"oblique photo, 1 openings on wall 5",detected
+0080100000352313,facade,90.0,178.0,0.0,182943.4,579718.8,"oblique photo, 0 openings on wall 6",detected
+0080100000352314,facade,90.0,185.0,0.0,182888.4,579657.5,"oblique photo, 0 openings on wall 1",detected
+0080100000352314,facade,90.0,186.0,0.0,182884.4,579658.0,"oblique photo, 0 openings on wall 13",detected
+0080100000352315,facade,90.0,185.0,16.2,182897.0,579670.9,"oblique photo, 6 openings on wall 3",detected
+0080100000352315,facade,90.0,185.0,6.6,182901.2,579670.6,"oblique photo, 2 openings on wall 4",detected
+0080100000352315,facade,90.0,185.0,6.0,182892.6,579671.3,"oblique photo, 2 openings on wall 12",detected
+0080100000352316,facade,90.0,178.0,6.2,182925.2,579720.4,"oblique photo, 4 openings on wall 1",detected
+0080100000352320,facade,90.0,177.0,2.6,182966.9,579700.9,"oblique photo, 3 openings on wall 4",detected
+0080100000352320,facade,90.0,178.0,6.7,182963.4,579701.4,"oblique photo, 3 openings on wall 6",detected
+0080100000352322,facade,90.0,185.0,7.6,182911.4,579655.0,"oblique photo, 9 openings on wall 7",detected
+0080100000352323,facade,90.0,185.0,8.6,182918.6,579654.3,"oblique photo, 8 openings on wall 17",detected
+0080100000352324,facade,90.0,185.0,9.7,182925.9,579653.5,"oblique photo, 13 openings on wall 4",detected
+0080100000352345,facade,90.0,178.0,7.5,182950.3,579699.4,"oblique photo, 3 openings on wall 3",detected
+0080100000352346,facade,90.0,178.0,2.1,182972.5,579699.8,"oblique photo, 2 openings on wall 6",detected
+0080100000352347,facade,90.0,178.0,6.0,182985.8,579700.1,"oblique photo, 5 openings on wall 1",detected
+0080100000352348,facade,90.0,192.0,2.1,182888.1,579735.6,"oblique photo, 4 openings on wall 7",detected
+0080100000352348,facade,90.0,192.0,5.4,182884.5,579736.4,"oblique photo, 5 openings on wall 10",detected
+0080100000352348,facade,90.0,192.0,0.0,182892.0,579734.8,"oblique photo, 0 openings on wall 12",detected
+0080100000352365,facade,90.0,192.0,3.5,182836.6,579672.3,"oblique photo, 2 openings on wall 7",detected
+0080100000352366,facade,90.0,178.0,1.8,182912.6,579700.7,"oblique photo, 1 openings on wall 3",detected
+0080100000352367,facade,90.0,183.0,0.0,182871.9,579720.2,"oblique photo, 0 openings on wall 6",detected
+0080100000352367,facade,90.0,205.0,0.0,182867.2,579725.8,"oblique photo, 0 openings on wall 13",detected
+0080100000352368,facade,90.0,186.0,16.9,182856.9,579661.4,"oblique photo, 4 openings on wall 11",detected
+0080100000352369,facade,90.0,187.0,6.0,182865.8,579660.5,"oblique photo, 5 openings on wall 19",detected
+0080100000352369,facade,90.0,187.0,2.4,182863.4,579660.8,"oblique photo, 1 openings on wall 20",detected
+0080100000352370,facade,90.0,186.0,6.0,182879.5,579658.6,"oblique photo, 3 openings on wall 26",detected
+0080100000352371,facade,90.0,186.0,6.4,182906.5,579655.5,"oblique photo, 5 openings on wall 1",detected
+0080100000352371,facade,90.0,186.0,3.2,182903.7,579655.8,"oblique photo, 2 openings on wall 7",detected
+0080100000352372,facade,90.0,178.0,4.1,182895.1,579719.7,"oblique photo, 1 openings on wall 3",detected
+0080100000352596,facade,90.0,192.0,0.0,182862.7,579618.4,"oblique photo, 0 openings on wall 10",detected
+0080100000352596,facade,90.0,192.0,1.1,182860.3,579618.9,"oblique photo, 1 openings on wall 27",detected
+0080100000352597,facade,90.0,188.0,16.9,182880.2,579617.6,"oblique photo, 6 openings on wall 1",detected
+0080100000354092,facade,90.0,186.0,13.3,182845.7,579662.7,"oblique photo, 4 openings on wall 3",detected
+0080100000354092,facade,90.0,186.0,10.3,182849.1,579662.3,"oblique photo, 5 openings on wall 10",detected
+0080100000356930,facade,90.0,178.0,5.6,182957.4,579701.2,"oblique photo, 5 openings on wall 1",detected
+0080100000356931,facade,90.0,178.0,6.3,182978.7,579700.0,"oblique photo, 3 openings on wall 1",detected
+0080100000356935,facade,90.0,178.0,7.4,182924.7,579700.9,"oblique photo, 3 openings on wall 1",detected
+0080100000357324,facade,90.0,178.0,1.4,182959.2,579719.1,"oblique photo, 1 openings on wall 9",detected
+0080100000357324,facade,90.0,178.0,0.0,182963.0,579719.1,"oblique photo, 0 openings on wall 10",detected
+0080100000357329,facade,90.0,178.0,1.3,182985.7,579719.6,"oblique photo, 1 openings on wall 4",detected
+0080100000357329,facade,90.0,178.0,0.2,182989.5,579719.6,"oblique photo, 1 openings on wall 6",detected
+0080100000357339,facade,90.0,178.0,5.4,182901.2,579719.9,"oblique photo, 2 openings on wall 1",detected
+0080100000357340,facade,90.0,178.0,7.4,182907.2,579720.0,"oblique photo, 4 openings on wall 1",detected
+0080100000357341,facade,90.0,178.0,0.0,182919.2,579720.3,"oblique photo, 0 openings on wall 1",detected
+0080100000357342,facade,90.0,178.0,6.4,182930.7,579701.0,"oblique photo, 4 openings on wall 1",detected
+0080100000357343,facade,90.0,178.0,7.2,182936.6,579701.1,"oblique photo, 3 openings on wall 1",detected
+0080100000357645,facade,90.0,178.0,5.2,182913.2,579720.1,"oblique photo, 4 openings on wall 1",detected
+0080100000357688,facade,90.0,197.0,7.4,182767.7,579678.1,"oblique photo, 7 openings on wall 8",detected
+0080100000358222,facade,90.0,188.0,2.1,182874.2,579521.2,"oblique photo, 3 openings on wall 20",detected
+0080100000358223,facade,90.0,182.0,14.0,182936.5,579596.6,"oblique photo, 6 openings on wall 9",detected
+0080100000358223,facade,90.0,182.0,13.1,182947.7,579596.0,"oblique photo, 6 openings on wall 22",detected
+0080100000358223,facade,90.0,182.0,6.8,182943.7,579596.1,"oblique photo, 7 openings on wall 43",detected
+0080100000358223,facade,90.0,182.0,10.4,182940.7,579596.2,"oblique photo, 8 openings on wall 44",detected
+0080100000358231,facade,90.0,182.0,8.7,182900.0,579597.0,"oblique photo, 4 openings on wall 6",detected
+0080100000358545,facade,90.0,188.0,0.7,182889.0,579411.3,"oblique photo, 1 openings on wall 1",detected
+0080100000358545,facade,90.0,188.0,0.0,182892.4,579410.9,"oblique photo, 0 openings on wall 63",detected
+0080100000358593,facade,90.0,188.0,0.0,182799.5,579446.0,"oblique photo, 0 openings on wall 10",detected
+0080100000358593,facade,90.0,188.0,20.3,182805.1,579445.1,"oblique photo, 3 openings on wall 17",detected
+0080100000358616,facade,90.0,188.0,0.0,182941.1,579446.6,"oblique photo, 0 openings on wall 1",detected
+0080100000358616,facade,90.0,187.0,2.1,182944.1,579453.8,"oblique photo, 1 openings on wall 14",detected
+0080100000358617,facade,90.0,187.0,0.7,182967.8,579444.3,"oblique photo, 1 openings on wall 7",detected
+0080100000358617,facade,90.0,187.0,0.4,182960.0,579445.3,"oblique photo, 2 openings on wall 10",detected
+0080100000358617,facade,90.0,187.0,0.6,182963.7,579444.8,"oblique photo, 1 openings on wall 16",detected
+0080100000358908,facade,90.0,182.0,0.0,182883.7,579573.4,"oblique photo, 0 openings on wall 8",detected
+0080100000358908,facade,90.0,183.0,6.1,182880.6,579578.7,"oblique photo, 5 openings on wall 26",detected
+0080100000358938,facade,90.0,187.0,2.2,182956.3,579504.3,"oblique photo, 2 openings on wall 1",detected
+0080100000358938,facade,90.0,187.0,2.7,182952.6,579505.0,"oblique photo, 2 openings on wall 11",detected
+0080100000358976,facade,90.0,188.0,8.7,182926.2,579405.1,"oblique photo, 8 openings on wall 12",detected
+0080100000360514,facade,90.0,188.0,0.2,182824.9,579481.4,"oblique photo, 1 openings on wall 12",detected
+0080100000360514,facade,90.0,188.0,4.6,182814.5,579482.9,"oblique photo, 5 openings on wall 33",detected
+0080100000360547,facade,90.0,190.0,1.6,182892.2,579451.6,"oblique photo, 1 openings on wall 3",detected
+0080100000360547,facade,90.0,188.0,0.0,182896.6,579450.9,"oblique photo, 0 openings on wall 15",detected
+0080100000360547,facade,90.0,188.0,0.0,182900.2,579450.4,"oblique photo, 0 openings on wall 16",detected
+0080100000360677,facade,90.0,188.0,0.0,182927.0,579537.9,"oblique photo, 0 openings on wall 17",detected
+0080100000360680,facade,90.0,186.0,0.0,182922.4,579454.3,"oblique photo, 0 openings on wall 14",detected
+0080100000360680,facade,90.0,186.0,4.1,182925.3,579456.3,"oblique photo, 2 openings on wall 15",detected
+0080100000360683,facade,90.0,187.0,1.1,182994.2,579485.7,"oblique photo, 1 openings on wall 1",detected
+0080100000360683,facade,90.0,186.0,0.0,182986.9,579483.8,"oblique photo, 0 openings on wall 10",detected
+0080100000360683,facade,90.0,186.0,0.3,182990.8,579483.3,"oblique photo, 1 openings on wall 12",detected
+0080100000360685,facade,90.0,186.0,0.0,182995.2,579495.3,"oblique photo, 0 openings on wall 6",detected
+0080100000360989,facade,90.0,182.0,0.3,182927.2,579574.5,"oblique photo, 1 openings on wall 7",detected
+0080100000360989,facade,90.0,181.0,11.5,182930.5,579577.0,"oblique photo, 3 openings on wall 8",detected
+0080100000361417,facade,90.0,188.0,0.0,182871.2,579497.8,"oblique photo, 0 openings on wall 25",detected
+0080100000361692,facade,90.0,187.0,0.0,182950.8,579488.1,"oblique photo, 0 openings on wall 17",detected
+0080100000361749,facade,90.0,188.0,0.4,182965.6,579496.2,"oblique photo, 1 openings on wall 6",detected
+0080100000361750,facade,90.0,186.0,0.0,182962.4,579488.9,"oblique photo, 0 openings on wall 14",detected
+0080100000361753,facade,90.0,188.0,1.9,182908.1,579501.2,"oblique photo, 2 openings on wall 8",detected
+0080100000362130,facade,90.0,188.0,0.0,182938.1,579447.0,"oblique photo, 0 openings on wall 3",detected
+0080100000362130,facade,90.0,187.0,7.3,182937.2,579454.8,"oblique photo, 7 openings on wall 15",detected
+0080100000362132,facade,90.0,182.0,10.8,182924.6,579577.3,"oblique photo, 3 openings on wall 5",detected
+0080100000362132,facade,90.0,181.0,0.0,182921.5,579574.8,"oblique photo, 0 openings on wall 9",detected
+0080100000362453,facade,90.0,188.0,0.4,182912.4,579529.6,"oblique photo, 1 openings on wall 9",detected
+0080100000362798,facade,90.0,188.0,0.3,182874.9,579532.1,"oblique photo, 2 openings on wall 14",detected
+0080100000363439,facade,90.0,187.0,0.0,182929.9,579453.3,"oblique photo, 0 openings on wall 1",detected
+0080100000363439,facade,90.0,186.0,4.8,182927.7,579456.0,"oblique photo, 5 openings on wall 8",detected
+0080100000363442,facade,90.0,187.0,0.0,182912.0,579492.9,"oblique photo, 0 openings on wall 7",detected
+0080100000363871,facade,90.0,187.0,0.0,182919.3,579447.7,"oblique photo, 0 openings on wall 1",detected
+0080100000363871,facade,90.0,187.0,3.6,182918.3,579457.2,"oblique photo, 2 openings on wall 10",detected
+0080100000365242,facade,90.0,187.0,0.0,182820.5,579451.5,"oblique photo, 0 openings on wall 2",detected
+0080100000365245,facade,90.0,186.0,1.4,182970.2,579510.9,"oblique photo, 2 openings on wall 27",detected
+0080100000365579,facade,90.0,187.0,0.0,182851.3,579550.7,"oblique photo, 0 openings on wall 8",detected
+0080100000365580,facade,90.0,185.0,0.0,182851.5,579584.8,"oblique photo, 0 openings on wall 8",detected
+0080100000365581,facade,90.0,189.0,0.0,182870.5,579534.7,"oblique photo, 0 openings on wall 3",detected
+0080100000365581,facade,90.0,188.0,0.7,182875.3,579534.2,"oblique photo, 1 openings on wall 20",detected
+0080100000365583,facade,90.0,193.0,2.4,182848.5,579622.9,"oblique photo, 1 openings on wall 6",detected
+0080100000365583,facade,90.0,193.0,11.3,182853.9,579621.7,"oblique photo, 7 openings on wall 14",detected
+0080100000365620,facade,90.0,187.0,0.0,182913.9,579539.2,"oblique photo, 0 openings on wall 1",detected
+0080100000365648,facade,90.0,187.0,0.0,182865.2,579524.4,"oblique photo, 0 openings on wall 2",detected
+0080100000365649,facade,90.0,187.0,0.8,182892.7,579573.5,"oblique photo, 2 openings on wall 2",detected
+0080100000365649,facade,90.0,187.0,0.8,182895.7,579574.5,"oblique photo, 1 openings on wall 6",detected
+0080100000365650,facade,90.0,189.0,0.0,182916.7,579558.2,"oblique photo, 0 openings on wall 7",detected
+0080100000365652,facade,90.0,183.0,2.4,182918.4,579577.6,"oblique photo, 1 openings on wall 2",detected
+0080100000365652,facade,90.0,181.0,0.0,182915.4,579572.4,"oblique photo, 0 openings on wall 4",detected
+0080100000365653,facade,90.0,182.0,0.3,182889.7,579597.7,"oblique photo, 1 openings on wall 6",detected
+0080100000365653,facade,90.0,182.0,0.0,182892.7,579597.6,"oblique photo, 0 openings on wall 8",detected
+0080100000365654,facade,90.0,182.0,7.4,182884.6,579597.8,"oblique photo, 2 openings on wall 17",detected
+0080100000365655,facade,90.0,185.0,10.8,182927.4,579597.6,"oblique photo, 9 openings on wall 3",detected
+0080100000365950,facade,90.0,187.0,2.4,182953.6,579452.6,"oblique photo, 1 openings on wall 1",detected
+0080100000365950,facade,90.0,187.0,0.0,182950.3,579445.5,"oblique photo, 0 openings on wall 13",detected
+0080100000365952,facade,90.0,189.0,0.0,182875.6,579460.5,"oblique photo, 0 openings on wall 2",detected
+0080100000365952,facade,90.0,187.0,3.6,182871.3,579461.2,"oblique photo, 3 openings on wall 6",detected
+0080100000365962,facade,90.0,187.0,1.9,182934.3,579455.1,"oblique photo, 1 openings on wall 4",detected
+0080100000365962,facade,90.0,187.0,0.0,182931.1,579448.4,"oblique photo, 0 openings on wall 10",detected
+0080100000365963,facade,90.0,187.0,6.2,182908.5,579458.5,"oblique photo, 6 openings on wall 1",detected
+0080100000365966,facade,90.0,186.0,7.0,182984.4,579429.9,"oblique photo, 10 openings on wall 8",detected
+0080100000365970,facade,90.0,184.0,3.0,182956.7,579401.3,"oblique photo, 3 openings on wall 8",detected
+0080100000365971,facade,90.0,184.0,5.0,182947.2,579401.4,"oblique photo, 2 openings on wall 1",detected
+0080100000365971,facade,90.0,184.0,7.1,182950.0,579401.8,"oblique photo, 5 openings on wall 4",detected
+0080100000365972,facade,90.0,189.0,6.7,182933.0,579404.0,"oblique photo, 4 openings on wall 16",detected
+0080100000366708,facade,90.0,188.0,3.1,182764.8,579642.6,"oblique photo, 2 openings on wall 2",detected
+0080100000367154,facade,90.0,187.0,0.8,182909.6,579510.6,"oblique photo, 1 openings on wall 13",detected
+0080100000367156,facade,90.0,188.0,0.0,182925.7,579528.1,"oblique photo, 0 openings on wall 10",detected
+0080100000367157,facade,90.0,181.0,0.4,182927.7,579556.7,"oblique photo, 1 openings on wall 11",detected
+0080100000367442,facade,90.0,187.0,0.0,182948.8,579450.6,"oblique photo, 0 openings on wall 2",detected
+0080100000367442,facade,90.0,187.0,5.1,182946.7,579453.5,"oblique photo, 2 openings on wall 13",detected
+0080100000367444,facade,90.0,186.0,0.0,182971.8,579565.4,"oblique photo, 0 openings on wall 16",detected
+0080100000367445,facade,90.0,187.0,0.4,182950.5,579485.7,"oblique photo, 1 openings on wall 13",detected
+0080100000367446,facade,90.0,188.0,0.0,182921.9,579499.5,"oblique photo, 0 openings on wall 3",detected
+0080100000367479,facade,90.0,183.0,10.2,182967.8,579594.7,"oblique photo, 6 openings on wall 2",detected
+0080100000367479,facade,90.0,183.0,0.0,182972.1,579594.7,"oblique photo, 0 openings on wall 5",detected
+0080100000367480,facade,90.0,182.0,8.9,182872.3,579598.2,"oblique photo, 4 openings on wall 7",detected
+0080100000367480,facade,90.0,182.0,2.2,182879.0,579598.0,"oblique photo, 4 openings on wall 19",detected
+0080100000367480,facade,90.0,182.0,1.5,182881.1,579597.8,"oblique photo, 4 openings on wall 22",detected
+0080100000367480,facade,90.0,182.0,9.2,182864.4,579598.5,"oblique photo, 4 openings on wall 33",detected
+0080100000367481,facade,90.0,182.0,11.9,182856.2,579598.8,"oblique photo, 2 openings on wall 4",detected
+0080100000368091,facade,90.0,187.0,5.5,182984.4,579468.6,"oblique photo, 5 openings on wall 4",detected
+0080100000368496,facade,90.0,186.0,0.0,182996.0,579422.5,"oblique photo, 0 openings on wall 2",detected
+0080100000368496,facade,90.0,186.0,2.9,182985.9,579423.7,"oblique photo, 2 openings on wall 12",detected
+0080100000368498,facade,90.0,187.0,16.9,182829.2,579471.0,"oblique photo, 16 openings on wall 21",detected
+0080100000368498,facade,90.0,188.0,1.2,182814.9,579471.8,"oblique photo, 2 openings on wall 22",detected
+0080100000368499,facade,90.0,187.0,0.0,182901.7,579460.2,"oblique photo, 0 openings on wall 7",detected
+0080100000368499,facade,90.0,189.0,0.0,182905.0,579459.2,"oblique photo, 0 openings on wall 9",detected
+0080100000368500,facade,90.0,187.0,0.0,182924.2,579476.9,"oblique photo, 0 openings on wall 6",detected
+0080100000368500,facade,90.0,187.0,1.6,182921.8,579477.2,"oblique photo, 3 openings on wall 9",detected
+0080100000368500,facade,90.0,187.0,3.3,182927.2,579476.5,"oblique photo, 3 openings on wall 11",detected
+0080100000368501,facade,90.0,186.0,0.6,182953.7,579475.2,"oblique photo, 1 openings on wall 6",detected
+0080100000368501,facade,90.0,187.0,0.0,182949.8,579475.7,"oblique photo, 0 openings on wall 7",detected
+0080100000368501,facade,90.0,187.0,0.0,182941.3,579474.7,"oblique photo, 0 openings on wall 11",detected
+0080100000368501,facade,90.0,187.0,1.8,182944.9,579474.2,"oblique photo, 2 openings on wall 13",detected
+0080100000368502,facade,90.0,188.0,0.0,182905.3,579482.2,"oblique photo, 0 openings on wall 7",detected
+0080100000368502,facade,90.0,187.0,1.3,182902.2,579479.8,"oblique photo, 1 openings on wall 12",detected
+0080100000368502,facade,90.0,187.0,2.6,182896.9,579480.5,"oblique photo, 3 openings on wall 14",detected
+0080100000368502,facade,90.0,187.0,0.0,182899.7,579480.1,"oblique photo, 0 openings on wall 15",detected
+0080100000368507,facade,90.0,186.0,3.2,182961.9,579486.8,"oblique photo, 4 openings on wall 4",detected
+0080100000368541,facade,90.0,187.0,1.1,182970.7,579470.9,"oblique photo, 2 openings on wall 8",detected
+0080100000368541,facade,90.0,187.0,2.6,182966.7,579471.4,"oblique photo, 1 openings on wall 11",detected
+0080100000368541,facade,90.0,186.0,1.9,182963.2,579474.5,"oblique photo, 2 openings on wall 15",detected
+0080100000368864,facade,90.0,186.0,1.2,182915.3,579548.7,"oblique photo, 1 openings on wall 14",detected
+0080100000368865,facade,90.0,183.0,0.0,182927.6,579547.1,"oblique photo, 0 openings on wall 13",detected
+0080100000368866,facade,90.0,189.0,2.1,182873.9,579508.8,"oblique photo, 1 openings on wall 18",detected
+0080100000369239,facade,90.0,188.0,1.1,182906.9,579490.9,"oblique photo, 3 openings on wall 4",detected
+0080100000369241,facade,90.0,188.0,0.0,182924.4,579518.6,"oblique photo, 0 openings on wall 4",detected
+0080100000369242,facade,90.0,186.0,1.4,182911.0,579520.1,"oblique photo, 2 openings on wall 17",detected
+0080100000369243,facade,90.0,187.0,1.8,182953.7,579494.7,"oblique photo, 3 openings on wall 6",detected
+0080100000369244,facade,90.0,187.0,0.9,182953.5,579514.6,"oblique photo, 2 openings on wall 9",detected
+0080100000369245,facade,90.0,187.0,0.3,182970.0,579557.3,"oblique photo, 1 openings on wall 6",detected
+0080100000369246,facade,90.0,187.0,1.9,182972.8,579573.1,"oblique photo, 2 openings on wall 12",detected
+0080100000487743,facade,90.0,190.0,0.2,182854.0,579479.0,"oblique photo, 1 openings on wall 4",detected
+0080100000493866,facade,90.0,203.0,0.0,182906.3,579750.5,"oblique photo, 0 openings on wall 4",detected
+0080100000495044,facade,90.0,189.0,6.3,182870.3,579540.5,"oblique photo, 5 openings on wall 4",detected
+0080100000495046,facade,90.0,188.0,0.0,182842.0,579478.9,"oblique photo, 0 openings on wall 2",detected
+0080100000495047,facade,90.0,188.0,0.0,182845.1,579478.5,"oblique photo, 0 openings on wall 2",detected
+0080100000495048,facade,90.0,188.0,0.0,182848.7,579477.9,"oblique photo, 0 openings on wall 5",detected
+0080100000495588,facade,90.0,185.0,0.0,182879.8,579731.0,"oblique photo, 0 openings on wall 22",detected
+0080100000496598,facade,90.0,198.0,9.1,182993.4,579589.7,"oblique photo, 3 openings on wall 4",detected
+0080100000496598,facade,90.0,193.0,8.9,182984.5,579592.1,"oblique photo, 4 openings on wall 10",detected
+0080100000496598,facade,90.0,193.0,2.4,182988.8,579591.0,"oblique photo, 2 openings on wall 13",detected
+0080100000496599,facade,90.0,181.0,0.0,182981.5,579605.5,"oblique photo, 0 openings on wall 5",detected
+0080100000496599,facade,90.0,178.0,6.0,182979.0,579612.0,"oblique photo, 3 openings on wall 15",detected
+0080100000497456,facade,90.0,185.0,2.2,182888.9,579677.3,"oblique photo, 1 openings on wall 2",detected
+0080100000497456,facade,90.0,185.0,0.0,182886.1,579677.5,"oblique photo, 0 openings on wall 9",detected
+0080100000501449,facade,90.0,178.0,0.3,182916.8,579690.5,"oblique photo, 1 openings on wall 2",detected
+0080100000501450,facade,90.0,178.0,1.9,182928.9,579690.8,"oblique photo, 1 openings on wall 1",detected
+0080100000501451,facade,90.0,178.0,0.0,182941.1,579691.0,"oblique photo, 0 openings on wall 1",detected
+0080100000501454,facade,90.0,178.0,0.0,182984.5,579691.7,"oblique photo, 0 openings on wall 2",detected
+0080100011103035,facade,90.0,181.0,0.0,182951.8,579596.0,"oblique photo, 0 openings on wall 1",detected
+0080100011115178,facade,90.0,189.0,0.0,182935.6,579444.0,"oblique photo, 0 openings on wall 5",detected
+0080100011115179,facade,90.0,189.0,1.6,182932.4,579444.6,"oblique photo, 1 openings on wall 1",detected
+0080100011115800,facade,90.0,187.0,0.0,182953.9,579485.3,"oblique photo, 0 openings on wall 3",detected
+0080100011115802,facade,90.0,187.0,0.3,182956.2,579514.2,"oblique photo, 1 openings on wall 1",detected
+0080100011115803,facade,90.0,187.0,0.0,182918.6,579490.3,"oblique photo, 0 openings on wall 3",detected
+0080100011115811,facade,90.0,189.0,4.9,182922.1,579528.3,"oblique photo, 2 openings on wall 5",detected
+0080100011115813,facade,90.0,188.0,1.3,182924.7,579537.4,"oblique photo, 2 openings on wall 3",detected
+0080100011115815,facade,90.0,182.0,0.0,182924.2,579547.2,"oblique photo, 0 openings on wall 3",detected
+0080100011115818,facade,90.0,186.0,0.8,182919.9,579557.8,"oblique photo, 3 openings on wall 3",detected
+0080100011115819,facade,90.0,187.0,0.0,182918.9,579550.3,"oblique photo, 0 openings on wall 3",detected
+0080100011115822,facade,90.0,188.0,0.0,182917.2,579538.0,"oblique photo, 0 openings on wall 4",detected
+0080100011115823,facade,90.0,189.0,0.0,182913.6,579520.0,"oblique photo, 0 openings on wall 2",detected
+0080100011115826,facade,90.0,188.0,0.0,182870.6,579511.9,"oblique photo, 0 openings on wall 3",detected
+0080100011115827,facade,90.0,188.0,0.5,182871.6,579521.6,"oblique photo, 1 openings on wall 2",detected
+0080100011117794,facade,90.0,186.0,0.0,182911.1,579483.2,"oblique photo, 0 openings on wall 3",detected
+0080100011117795,facade,90.0,187.0,0.0,182910.5,579480.5,"oblique photo, 0 openings on wall 3",detected
+0080100011119160,facade,90.0,178.0,0.1,182930.8,579730.5,"oblique photo, 1 openings on wall 4",detected
+0080100011127867,facade,90.0,210.0,0.0,182902.8,579748.4,"oblique photo, 0 openings on wall 4",detected
+0080100011127868,facade,90.0,178.0,0.0,182931.9,579690.8,"oblique photo, 0 openings on wall 2",detected
+0080100011127869,facade,90.0,184.0,0.0,182921.3,579561.8,"oblique photo, 0 openings on wall 3",detected
+0080100011127870,facade,90.0,180.0,0.0,182927.8,579564.4,"oblique photo, 0 openings on wall 4",detected
+0080100011128124,facade,90.0,187.0,0.0,182911.9,579448.7,"oblique photo, 0 openings on wall 2",detected
+0080100011128125,facade,90.0,188.0,0.0,182906.8,579449.4,"oblique photo, 0 openings on wall 2",detected
+0080100011128131,facade,90.0,185.0,0.0,182998.0,579481.0,"oblique photo, 0 openings on wall 1",detected
+0080100011128137,facade,90.0,188.0,0.0,182917.9,579531.1,"oblique photo, 0 openings on wall 4",detected
+0080100011128138,facade,90.0,188.0,0.0,182917.2,579526.2,"oblique photo, 0 openings on wall 3",detected
+0080100011128139,facade,90.0,188.0,0.0,182916.5,579521.3,"oblique photo, 0 openings on wall 3",detected
+0080100011128140,facade,90.0,187.0,0.0,182912.8,579497.5,"oblique photo, 0 openings on wall 3",detected
+0080100011128192,facade,90.0,187.0,0.0,182860.4,579485.9,"oblique photo, 0 openings on wall 1",detected
+0080100011128220,facade,90.0,184.0,0.0,182927.0,579561.4,"oblique photo, 0 openings on wall 3",detected
+0080100011133364,facade,90.0,188.0,2.8,182963.1,579496.6,"oblique photo, 3 openings on wall 2",detected
+0080100011139498,facade,90.0,182.0,0.0,182953.9,579604.0,"oblique photo, 0 openings on wall 1",detected
+0080100011139503,facade,90.0,189.0,0.0,182832.8,579526.3,"oblique photo, 0 openings on wall 4",detected
+0080100011139505,facade,90.0,187.0,0.0,182968.2,579560.2,"oblique photo, 0 openings on wall 4",detected
+0080100011139506,facade,90.0,186.0,0.0,182964.7,579528.2,"oblique photo, 0 openings on wall 4",detected
+0080100011139507,facade,90.0,187.0,0.0,182961.7,579515.8,"oblique photo, 0 openings on wall 2",detected
+0080100011139510,facade,90.0,188.0,0.0,182956.5,579445.0,"oblique photo, 0 openings on wall 2",detected

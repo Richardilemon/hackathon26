@@ -1,0 +1,60 @@
+{
+ "buildings": 475,
+ "is_complex": 186,
+ "by_complex_flag": {
+  "False": {
+   "n": 289,
+   "roof_m2": 11502,
+   "usable_m2": 5570,
+   "usable_share_of_roof": 0.484,
+   "obstacle_share_after_edges": 0.135,
+   "edge_share": 0.278,
+   "median_obstacles_per_100m2": 0.0,
+   "roof_windows": 51,
+   "with_pv": 24
+  },
+  "True": {
+   "n": 186,
+   "roof_m2": 25965,
+   "usable_m2": 13364,
+   "usable_share_of_roof": 0.515,
+   "obstacle_share_after_edges": 0.115,
+   "edge_share": 0.248,
+   "median_obstacles_per_100m2": 1.83,
+   "roof_windows": 187,
+   "with_pv": 61
+  }
+ },
+ "by_class": {
+  "simple": {
+   "n": 153,
+   "usable_share_of_roof": 0.439,
+   "median_usable_share": 0.0
+  },
+  "medium": {
+   "n": 172,
+   "usable_share_of_roof": 0.509,
+   "median_usable_share": 0.4925
+  },
+  "complex": {
+   "n": 150,
+   "usable_share_of_roof": 0.509,
+   "median_usable_share": 0.5005
+  }
+ },
+ "glazing_where_walls_measured": {
+  "buildings": 436,
+  "facade_window_m2": 4596,
+  "roof_window_m2": 430.8
+ },
+ "roof_windows_total": {
+  "count": 238,
+  "m2": 441.0,
+  "buildings": 116
+ },
+ "free_roofs_50m2_no_pv": {
+  "n": 50,
+  "m2": 5369,
+  "complex": 35
+ }
+}

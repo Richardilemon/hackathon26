@@ -1,0 +1,48 @@
+{
+ "by_kind": [
+  {
+   "kind": "dormer_window",
+   "n": 65,
+   "buildings": 56,
+   "m2": 0.0
+  },
+  {
+   "kind": "facade",
+   "n": 1326,
+   "buildings": 436,
+   "m2": 4596.0
+  },
+  {
+   "kind": "flat_roof_light",
+   "n": 38,
+   "buildings": 27,
+   "m2": 77.9
+  },
+  {
+   "kind": "roof_window",
+   "n": 238,
+   "buildings": 116,
+   "m2": 502.8
+  }
+ ],
+ "roof_by_dir": {
+  "E": 74,
+  "N": 34,
+  "NE": 10,
+  "NW": 25,
+  "S": 54,
+  "SE": 23,
+  "SW": 13,
+  "W": 70,
+  "up": 38
+ },
+ "facade_by_dir": {
+  "E": 1239.0,
+  "N": 1201.0,
+  "NW": 112.0,
+  "S": 1081.0,
+  "SE": 37.0,
+  "SW": 4.0,
+  "W": 922.0
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "horizontal_kwh_m2": 1023,
+ "best_kwh_m2": 1197,
+ "vertical_south_summer": 353,
+ "vertical_north_summer": 197,
+ "vertical_west_summer": 368,
+ "pv_kwh_total": 3144317,
+ "pv_kwh_free50": 876879,
+ "good_share_all": 0.09,
+ "complex_False": {
+  "n": 289,
+  "kwh": 930409,
+  "kwh_per_usable_m2": 167.0,
+  "yield_spread_p10_p90": [
+   886.0,
+   1177.0
+  ]
+ },
+ "complex_True": {
+  "n": 186,
+  "kwh": 2213908,
+  "kwh_per_usable_m2": 165.7,
+  "yield_spread_p10_p90": [
+   906.5,
+   1093.5
+  ]
+ },
+ "glass_summer": {
+  "buildings": 436,
+  "facade_kwh": 1467158,
+  "roof_kwh": 191570
+ }
+}
